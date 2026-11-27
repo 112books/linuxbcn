@@ -1299,6 +1299,44 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   caché i IndexNow 200 (114 URLs). Comprovat en viu amb `?v=`: 301 de la pàgina vella, llistats CA
   i EN, adreça i any, `llms.txt` amb 52 entrades.
 
+*Search Console — export del 27/11*
+
+- Export de 8 dies (18–25 nov): **12 clics / 319 impressions, CTR 3,8 %**. El **70 % de les
+  impressions són de `cuinetes.linuxbcn.com`** (receptes), que no aporta negoci i distorsiona les
+  mitjanes. Només es veuen **25 consultes**: Google amaga les de poc volum.
+- **El filtre «16 darrers mesos» torna exactament les mateixes 8 files**: la propietat no té
+  història abans del 18/11. Si es vol la sèrie llarga, cal exportar des de la propietat de prefix
+  d'URL que ja existia.
+- Oportunitats detectades: `/en/projectes/goatcounter-dashboard/` (**18 impressions, posició
+  15,4**, la pàgina amb més impressions del domini), **«programari a mida a barcelona»** (7
+  impressions, posició 16,1, zero clics), les guies EN (posicions 11–19) i `/en/qui-som/` (5,6).
+
+*Pàgines mortes al servidor (trobades per l'export)*
+
+- `/ca/categories/`, `/en/categories/` i `/ca/tags/` retornaven **200** però eren catàlegs buits
+  (només el títol) que no existeixen al build: restes de les taxonomies antigues que el deploy no
+  esborra. **301 a la portada** afegit a `.htaccess`.
+
+*Fase A+B+C (Search Console → web)*
+
+- **A — `/serveis/web-a-mida/` (CA+EN):** `seo_title` i `description` incorporen «programari a
+  mida» i s'afegeix la secció «Programari a mida, quan el web ha de fer coses» (socis, votacions,
+  concursos, permisos; casos Taro i Votació; quan **no** cal). Enllaços interns nous des de la
+  portada (shortcode `serveis`), `/solucions/microempreses/` i `/com-treballem/`.
+- **B — enllaçat de les guies:** fins ara les guies només s'enllaçaven des del pilar de migració.
+  S'afegeix el bloc «Abans de contractar» amb les cinc guies a `/serveis/` (CA+EN) i enllaços de
+  context des de vuit fitxes de projecte (Blog de Pocallum i Pocallum → sortir de WordPress; 9
+  Barris Imatge → migrar de Blogger; Bratia, Ivan Kovačević i BBBB → web per a una banda; FAVB i
+  Carrer.cat → Hugo o WordPress).
+- **C — GoatCounter Dashboard (CA+EN):** dues seccions noves («Sense cookies, de disseny» i
+  «Comparat amb Google Analytics», amb els límits explicats) i **dues preguntes més** a
+  `data/resolt/{ca,en}.yaml` (bàner de galetes i compatibilitat amb webs existents).
+  `/serveis/analitica-i-rgpd/` enllaça explícitament el panell.
+- **Verificat:** build net, **312 blocs JSON-LD (0 errors, cap `FAQPage` duplicat)**, **2.834
+  enllaços interns (0 trencats)**, paritat 60/60, 0 descripcions > 160. Deploy `f192c82` +
+  IndexNow 200 (114 URLs) i comprovació en viu: els 301 de `categories`/`tags`, les 5 guies
+  enllaçades des de `/en/serveis/`, les seccions noves i els enllaços dels projectes.
+
 *Pendents del traspàs que ja eren fets*
 - Homepage: **1.072 paraules** (no 172) amb «El que fem» i «Com ho fem» · `/qui-som/`: 618 paraules
   amb biografia i trajectòria · **tres testimonis reals** a la portada · `/contacte/`: 443 paraules.

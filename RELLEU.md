@@ -55,6 +55,31 @@
   purga de caché, IndexNow 200 amb 114 URLs). Comprovat en viu: 301 de la pàgina vella, llistats
   CA i EN amb els 8 destacats, adreça i any de fundació, `llms.txt` amb 52 entrades.
 
+### Search Console — export del 27/11 i accions A+B+C
+
+- **Dades disponibles:** només 8 dies (18–25 nov): 12 clics, 319 impressions, CTR 3,8 %. El filtre
+  «16 darrers mesos» torna **exactament les mateixes 8 files**: la propietat no té història abans
+  del 18/11, així que la sèrie llarga s'ha de treure de la propietat de prefix d'URL antiga.
+- **Soroll:** `cuinetes.linuxbcn.com` (receptes) és el **70 % de les impressions** del domini. Per
+  analitzar el negoci, filtrar per `Pàgina conté linuxbcn.com/ca/` o `/en/`.
+- **Oportunitats:** `/en/projectes/goatcounter-dashboard/` (18 impr, posició 15,4),
+  «programari a mida a barcelona» (7 impr, posició 16,1, 0 clics), guies EN (posicions 11–19),
+  `/en/qui-som/` (5,6) i `/en/projectes/` (6,8).
+- **Pàgines mortes, ja arreglades:** `/ca/categories/`, `/en/categories/` i `/ca/tags/` retornaven
+  200 amb només un títol (restes de taxonomies al servidor) → **301 a la portada**.
+- **A — `/serveis/web-a-mida/`:** «programari a mida» al `seo_title` i a la `description`, secció
+  nova «Programari a mida, quan el web ha de fer coses» i enllaços interns des de la portada,
+  `/solucions/microempreses/` i `/com-treballem/` (CA+EN).
+- **B — guies enllaçades:** bloc «Abans de contractar» amb les cinc guies a `/serveis/` i enllaços
+  de context des de vuit fitxes de projecte (Pocallum i Blog de Pocallum, 9 Barris Imatge, Bratia,
+  Ivan Kovačević, BBBB, FAVB i Carrer.cat). Abans només les enllaçava el pilar de migració.
+- **C — GoatCounter Dashboard:** seccions «Sense cookies, de disseny» i «Comparat amb Google
+  Analytics» (CA+EN) i dues preguntes noves a `data/resolt/{ca,en}.yaml`; `/serveis/analitica-i-rgpd/`
+  l'enllaça explícitament.
+- **Verificat:** 312 blocs JSON-LD (0 errors, cap `FAQPage` duplicat), **2.834 enllaços (0
+  trencats)**, paritat 60/60, 0 descripcions > 160. Deploy `f192c82`, IndexNow 200 (114 URLs) i
+  comprovació en viu dels 301, dels enllaços nous i de les seccions.
+
 **Pendents del traspàs que ja eren fets (i per tant es poden treure de la llista):**
 - Homepage: **1.072 paraules** a `<main>` (no 172) i amb «El que fem» i «Com ho fem».
 - `/qui-som/`: **618 paraules** amb biografia de Joan «Linux» Martínez i trajectòria agrupada.
@@ -267,8 +292,10 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
 
 ## 3. Què queda (fase 5 i següents)
 
-1. **Search Console** (requereix Joan): mirar les queries amb impressions i CTR baix (5–20), i
-   confirmar que `/serveis/*` i `/guies/*` s'indexen. Enviar sitemaps si cal.
+1. **Search Console** (requereix Joan): exportar des de la propietat de prefix d'URL (la de
+   domini només té dades des del 18/11) i revisar les consultes de posició 5–20. Les accions que
+   en van sortir (A+B+C del 27/11) ja estan desplegades; caldrà tornar a mirar-ho d'aquí a 3–4
+   setmanes per veure si les posicions es mouen.
 2. **Extern (només Joan):** Google Business Profile, backlinks dels clients migrats, unificar els
    correus `joan@` i `hola@`, esborrar el token vell de GoatCounter, certificat de
    `blog.pocallum.cat` (caduca el **22/12**) i captura de `votacio-public` (l'app s'obre l'**1/12**).
