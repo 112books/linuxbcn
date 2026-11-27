@@ -17,6 +17,7 @@ draft: false
 → [LinuxBCN.com](/projectes/linuxbcn/) — consultoria digital amb criteri
 → [Bratia](/projectes/bratia/) — banda de Balkan Gypsy Jazz
 → [Machiroku](/projectes/machiroku/) — restaurant japonès al centre de Barcelona
+→ [Nau Bostik](/projectes/nau-bostik/) — espai cultural autogestionat: recuperació d'urgència i replantejament digital
 → [FAVB](/projectes/favb/) — Federació d'Associacions de Veïns i Veïnes de Barcelona
 → [Carrer.cat](/projectes/carrer/) — publicació de referència del moviment veïnal
 
