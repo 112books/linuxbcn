@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-11-19** (DeepSeek: guia 5 de l'eix músics i manteniment del servidor).
+> Última actualització: **2026-11-27** (DeepSeek: igualar destacats, retirar la pàgina òrfena de MalditasMaquinas, llms.txt al dia, correccions de fets i deploy).
 
 ---
 
@@ -23,11 +23,43 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `docs: tanca la sessio del 19 de novembre` (`a068457`) |
-| Producció | ✅ fases 2, 3, 4, 1b, 1c, navegació i correccions de fets desplegades i verificades en línia (2026-11-19, 19:46). IndexNow 200 (114 URLs) |
-| Staging | ✅ `gh-pages` al dia (`59c1f18`, 2026-11-19 19:46), amb `noindex` a totes les pàgines. Ja no està aturat |
+| Darrer commit | `content: unifica la fundacio al 1999 a portada i qui-som` (`b5f59a1`) |
+| Producció | ✅ desplegada i verificada en línia (2026-11-27): destacats CA/EN, 301 de la pàgina òrfena, llms.txt, adreça i any de fundació. IndexNow 200 (114 URLs) |
+| Staging | ⚠️ `gh-pages` encara al build del 2026-11-19 (no s'ha tornat a publicar des de llavors) |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-11-27 (DeepSeek)
+
+- **Sync:** el web ja estava al dia (0/0 amb `origin/main`); el repo privat anava **2 commits
+  per darrere** i s'ha actualitzat (correu d'accés al staging de les banderoles de carrer.cat, 26/11).
+- **Warnings de Hugo:** ja no n'hi ha cap. El build de producció surt net (el pendent era obsolet).
+- **Projectes destacats CA = EN:** 8 entrades amb el mateix ordre (per data de producció). S'hi ha
+  afegit Nau Bostik (CA) i Carrer.cat (EN), que eren la diferència.
+- **Pàgina òrfena retirada:** `content/malditasmaquinas/_index.ca.md` (`/ca/malditasmaquinas/`,
+  296 paraules, només CA, indexable, fora del sitemap i sense cap enllaç intern). Fora, i 301 des de
+  `/ca/malditasmaquinas/`, `/en/malditasmaquinas/` i l'URL antic de WordPress `/malditasmaquinas/`
+  cap a `/ca/projectes/malditasmaquinas/`. Paritat CA/EN: **60/60 pàgines**.
+- **`llms.txt` i `llms-full.txt` al dia:** de 16 a **32 projectes** (hi falten les fitxes de BBBB,
+  Ivan Kovačević, Konsento, Gestor d'hores, el theme de 112books.eu, el plugin de GoatCounter,
+  LinuxBCN.com i 9 Barris Acull). `40 anys de blues` passa d'una línia genèrica a les xifres reals
+  (148 músics, 531 formacions, 296 fotografies, QR al llibre). Data actualitzada a `humans.txt`,
+  `llms.txt` i `llms-full.txt`.
+- **Correccions de fets (indicades per Joan / verificades):** adreça de la Nau Bostik a `/qui-som/`
+  era «Ferran Turné, 10»; ara «**1-11 · 08027**» (confirmat a barcelona.cat) i **any de fundació
+  unificat al 1999** (la portada i `/qui-som/` deien 2001; el schema i els `llms` ja deien 1999).
+- **Verificat:** 312 blocs JSON-LD (0 errors), 2.794 enllaços interns (0 trencats), 60/60 pàgines
+  CA/EN, sitemap 57+57, 0 descripcions > 160 caràcters, cap pàgina amb més d'un `h1`, cap imatge
+  sense `alt` (les decoratives porten `alt` buit i `aria-hidden`).
+- **Deploy a producció:** `echo 5 | ./sync-linuxbcn.sh` (push `b5f59a1`, build, rsync, permisos,
+  purga de caché, IndexNow 200 amb 114 URLs). Comprovat en viu: 301 de la pàgina vella, llistats
+  CA i EN amb els 8 destacats, adreça i any de fundació, `llms.txt` amb 52 entrades.
+
+**Pendents del traspàs que ja eren fets (i per tant es poden treure de la llista):**
+- Homepage: **1.072 paraules** a `<main>` (no 172) i amb «El que fem» i «Com ho fem».
+- `/qui-som/`: **618 paraules** amb biografia de Joan «Linux» Martínez i trajectòria agrupada.
+- Testimonis: n'hi ha **tres** de reals a la portada (Kovačević/Bratia, 9 Barris Acull, Machiroku).
+- `/contacte/`: 443 paraules (fase 1b, 2026-11-19).
 
 ### Tancament de sessió — 2026-11-19
 
@@ -235,13 +267,18 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
 
 ## 3. Què queda (fase 5 i següents)
 
-1. **Deploy de les guies** quan Joan ho demani: `echo 5 | ./sync-linuxbcn.sh` (fa IndexNow sol).
-   Verificar `/ca/guies/` i les 4 guies amb `?v=<aleatori>` (el CDN fa caché ~15 min).
-2. **Search Console** (requereix Joan): mirar les queries amb impressions i CTR baix, i confirmar
-   que `/serveis/*` i `/guies/*` s'indexen. Enviar sitemaps si cal.
-3. **Fase 1b pendent:** pàgines primes (`favb`, `pocallum`, `112books`, `carrer`, `/contacte`) — cal dades de Joan.
-4. **Extern:** Google Business Profile i backlinks dels clients migrats (segueixen pendents del pla).
-5. ~~Opcional: guia `web-per-a-una-banda`~~ — **FET el 2026-11-19** (vegeu §1).
+1. **Search Console** (requereix Joan): mirar les queries amb impressions i CTR baix (5–20), i
+   confirmar que `/serveis/*` i `/guies/*` s'indexen. Enviar sitemaps si cal.
+2. **Extern (només Joan):** Google Business Profile, backlinks dels clients migrats, unificar els
+   correus `joan@` i `hola@`, esborrar el token vell de GoatCounter, certificat de
+   `blog.pocallum.cat` (caduca el **22/12**) i captura de `votacio-public` (l'app s'obre l'**1/12**).
+3. **Staging:** el `gh-pages` encara serveix el build del 19/11. Si es vol al dia, opció 4 del
+   `sync-linuxbcn.sh`.
+4. **Opcional (neteja):** els directoris `content/projectes/App-positivador`,
+   `LinuxBCN-Analytics-for-GoatCounter` i `112books.eu-theme` no compleixen la convenció de
+   noms (minúscules, sense punts). Els slugs del frontmatter ja són correctes, així que és només
+   renombrar carpetes.
+5. ~~Deploy de les guies / fase 1b / llista de destacats CA-EN~~ — **FETS** (2026-11-19 i 2026-11-27).
 
 ---
 
@@ -301,9 +338,10 @@ Resultat esperat a 2026-11-18: `blocs 233 errors 0`.
 
 ## 7. Altres pendents (no bloquegen la fase 2)
 
-- Fase 1b: pàgines primes (`favb`, `pocallum`, `112books`, `carrer`, `/contacte`) — **cal dades de Joan**.
-- Guia `/guies/web-per-a-una-banda/` (fase 4) i enllaçar-la des de `/solucions/musics/`.
-- Llista de destacats CA i EN no coincideix (EN té Nau Bostik, CA té Carrer.cat).
 - `votacio-public`: captura (l'app s'obre l'1/12/2026).
 - blog.pocallum.cat: certificat SSL caduca el **2026-12-22** (renovació manual).
 - Externs: Google Business Profile, backlinks dels clients migrats, Softcatalà.
+- Staging: `gh-pages` desfasat respecte de `main` (build del 19/11).
+- Opcional: renombrar els bundles amb majúscules o punts (`App-positivador`,
+  `LinuxBCN-Analytics-for-GoatCounter`, `112books.eu-theme`) a la convenció de noms.
+- ~~Fase 1b, guia de bandes i llista de destacats CA/EN~~ — **FETS** (2026-11-19 i 2026-11-27).

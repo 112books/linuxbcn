@@ -1255,7 +1255,56 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   plenament funcional i es replanteja de zero.
 - **Menú mòbil**: icona de **Serveis** (capes) i sortida de la de Cerca (el capçal ja té la lupa).
 
+## 45. Historial de tasques — 2026-11-27
+
+**Neteja editorial, correccions de fets i deploy**
+
+*Estat de partida*
+- Sincronització: el web ja estava al dia; el repo privat anava 2 commits per darrere (correu
+  d'accés al staging de les banderoles de carrer.cat, 26/11) i s'ha actualitzat.
+- Els «deprecation warnings» de Hugo que constaven com a pendents **ja no existeixen**: el build
+  de producció surt net (Hugo 0.168.0). No hi ha cap `_build` ni cap `.Site.Languages` al repo.
+
+*Contingut*
+- `content/projectes/_index.{ca,en}.md`: la llista «Projectes destacats» no coincidia entre
+  idiomes. Ara tots dos tenen **les mateixes 8 entrades i el mateix ordre** (per data de producció):
+  BBBB, Ivan Kovačević, LinuxBCN, Bratia, Machiroku, **Nau Bostik**, FAVB, **Carrer.cat**.
+- `content/malditasmaquinas/_index.ca.md`: **retirada**. Era una pàgina òrfena (296 paraules,
+  només CA, indexable, fora del sitemap, sense cap enllaç intern) que duplicava
+  `/ca/projectes/malditasmaquinas/`. L'única referència era la regla de `.htaccess`.
+- `static/.htaccess`: l'URL antic de WordPress `/malditasmaquinas/` i les noves
+  `/ca/malditasmaquinas/` i `/en/malditasmaquinas/` fan **301** a la fitxa del projecte.
+- `content/qui-som/_index.{ca,en}.md`: adreça de la Nau Bostik corregida («Ferran Turné, 10» →
+  «**1-11 · 08027**», confirmat al web de l'Ajuntament de Barcelona).
+
+*Correcció de fet — any de fundació*
+- La portada i `/qui-som/` deien «des del **2001**»; el schema.org (`foundingDate`), `llms.txt` i
+  `llms-full.txt` deien **1999**. Decisió de Joan: **1999**. Unificat a `content/_index.{ca,en}.md`
+  i a `/qui-som/`; els texts passen a «més de vint-i-cinc anys» per no donar una xifra fràgil.
+
+*SEO / GEO*
+- `static/llms.txt`: l'apartat «Projectes destacats» (16 fitxes) passa a **«Projectes» amb 32
+  fitxes** en ordre de producció, amb les que hi faltaven (Barcelona Big Blues Band, Ivan
+  Kovačević, Konsento, Gestor d'hores, el theme de 112books.eu, LinuxBCN Analytics for GoatCounter,
+  LinuxBCN.com, 9 Barris Acull…). Totes les URLs validades contra el build (73, cap trencada).
+- `static/llms-full.txt`: mateixes altes en prosa i `40 anys de blues` amb les xifres reals
+  (148 músics, 531 formacions, 296 fotografies, hipervinculació, QR al llibre, tres idiomes).
+- Data d'actualització a `llms.txt`, `llms-full.txt` i `humans.txt` → 2026-11-27.
+
+*Verificació*
+- Build de producció net. **312 blocs JSON-LD (0 errors)**, **2.794 enllaços interns (0 trencats)**,
+  paritat **60/60 pàgines CA/EN**, sitemap **57 + 57**, 0 descripcions > 160 caràcters, un sol `h1`
+  per pàgina, cap imatge sense `alt` (les decoratives, `alt` buit + `aria-hidden`).
+- **Deploy** (`echo 5 | ./sync-linuxbcn.sh`): push `b5f59a1`, build, rsync, permisos, purga de
+  caché i IndexNow 200 (114 URLs). Comprovat en viu amb `?v=`: 301 de la pàgina vella, llistats CA
+  i EN, adreça i any, `llms.txt` amb 52 entrades.
+
+*Pendents del traspàs que ja eren fets*
+- Homepage: **1.072 paraules** (no 172) amb «El que fem» i «Com ho fem» · `/qui-som/`: 618 paraules
+  amb biografia i trajectòria · **tres testimonis reals** a la portada · `/contacte/`: 443 paraules.
+- Staging: el `gh-pages` continua amb el build del 19/11 (opció 4 del script si es vol al dia).
+
 ---
 
-*Última actualització: 2026-11-19*
+*Última actualització: 2026-11-27*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
