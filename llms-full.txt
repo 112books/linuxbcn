@@ -4,7 +4,7 @@
 > estructurat per facilitar la comprensió i citació per part de models de llenguatge,
 > cercadors d'IA i agents automatitzats.
 > Índex breu: https://linuxbcn.com/llms.txt
-> Updated: 2026-09-29
+> Updated: 2026-11-27
 
 ---
 
@@ -134,7 +134,23 @@ LinuxBCN publica cinc guies pensades perquè el lector pugui decidir, amb nosalt
 
 **Terra i Foc** — Web estàtica bilingüe per a un obrador de ceràmica artesanal del Penedès. Hugo + GitHub Pages + GoatCounter sense cookies.
 
-**40 Anys de Blues** — Web de presentació i suport del llibre del mateix nom.
+**40 anys de blues a Barcelona** — Arxiu fotogràfic i biogràfic de l'escena del blues barcelonina: 148 músics, 531 formacions i 296 fotografies, amb hipervinculació entre músics, bandes i instruments. Tres idiomes, portada que mostra un músic diferent a cada visita, canal de Telegram i estadístiques públiques. Cada exemplar del llibre porta un codi QR que porta al web.
+
+**Barcelona Big Blues Band** — Web de la big band de rhythm & blues de Barcelona, migrada de WordPress a Hugo: trilingüe, agenda automàtica de concerts, discografia i dossier de contractació per a programadors.
+
+**Ivan Kovačević** — Web del contrabaixista, migrat de WordPress a Hugo: quatre idiomes, una sola agenda que unifica tots els seus projectes i discografia completa.
+
+**Konsento** — Aplicació web de governança assembleària per a col·lectius, cooperatives i espais autogestionats: propostes, debat i decisions amb traçabilitat, sense dependre de plataformes externes.
+
+**Gestor d'hores** — Eina de seguiment de temps per a projectes de client, integrada al flux de treball amb Claude Code: registre automàtic per sessió i informes visuals per facturar sense quadrar números a mà.
+
+**El nou theme de 112books.eu** — Redisseny complet d'una editorial de fotografia: nova arquitectura d'informació i tema bloc de WordPress FSE construït des de zero.
+
+**LinuxBCN Analytics for GoatCounter** — Plugin de WordPress de codi obert que integra GoatCounter: analítica sense cookies amb panell d'estadístiques dins del tauler d'administració.
+
+**LinuxBCN.com** — El web que estàs llegint: de WordPress acumulatiu a Hugo fet a mida, bilingüe, sense dependències i amb la mateixa disciplina que apliquem als projectes de clients.
+
+**9 Barris Acull** — Aplicació web amb Drupal per a la gestió de tràmits d'usuaris, compliment RGPD i estadístiques sobre immigració per a una entitat del districte de Nou Barris.
 
 **Family Art Tattoo** — Estudi de tatuatge a Barcelona.
 
@@ -166,4 +182,4 @@ Formulari de contacte i diagnosi inicial: https://linuxbcn.com/ca/contacte/
 ---
 
 Llicència de contingut: CC BY-SA 4.0
-Updated: 2026-09-29
+Updated: 2026-11-27

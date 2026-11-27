@@ -41,24 +41,42 @@ Idiomes: Català (principal), Anglès
 - [Migrar de Blogger a una web pròpia](https://linuxbcn.com/ca/guies/migrar-de-blogger/) — [EN](https://linuxbcn.com/en/guies/migrar-de-blogger/): Per què les imatges s'han de baixar de Google i com conservar adreces i comentaris.
 - [Què ha de tenir el web d'una banda](https://linuxbcn.com/ca/guies/web-per-a-una-banda/) — [EN](https://linuxbcn.com/en/guies/web-per-a-una-banda/): Les quatre preguntes que es fa qui arriba, què no cal posar-hi i quan encara et convé una plantilla.
 
-## Projectes destacats
+## Projectes
 
+Cada projecte té versió en anglès sota /en/projectes/ amb el mateix slug.
+
+- [40 anys de blues a Barcelona](https://linuxbcn.com/ca/projectes/40anysblues/): Arxiu fotogràfic i biogràfic de l'escena del blues barcelonina —148 músics, 531 formacions i 296 fotografies— en tres idiomes, amb codi QR a cada exemplar del llibre.
+- [Barcelona Big Blues Band](https://linuxbcn.com/ca/projectes/barcelona-big-blues-band/): Web de la big band de rhythm & blues, migrada de WordPress a Hugo: trilingüe, agenda automàtica, discografia i dossier de contractació.
+- [Ivan Kovačević](https://linuxbcn.com/ca/projectes/ivan-kovacevic/): Web del contrabaixista, migrada de WordPress a Hugo: quatre idiomes, agenda unificada dels seus projectes i discografia completa.
+- [9 Barris Imatge — de Blogger a Taro Photo App](https://linuxbcn.com/ca/projectes/migracio-blogger-9barrisimatge/): 3.006 articles des del 2008 portats de Blogger a una web pròpia, amb zero errors i les URLs conservades.
+- [Votació del públic](https://linuxbcn.com/ca/projectes/votacio-public/): Aplicació web de vot anònim i presencial per a exposicions i concursos: un vot per obra i mòbil, només dins de la sala, sense dades personals.
 - [Taro Photo App](https://linuxbcn.com/ca/projectes/taro-photo-app/): Web, gestor de continguts i mòduls de votació i formularis per a col·lectius fotogràfics. Programari lliure (AGPL-3.0) en producció a 9barrisimatge.org.
-- [Votació del públic](https://linuxbcn.com/ca/projectes/votacio-public/): Aplicació web de vot anònim i presencial per a exposicions i concursos. Un vot per obra i mòbil, només dins de la sala, sense dades personals.
-- [Bratia](https://linuxbcn.com/ca/projectes/bratia/): Web per a la banda de Balkan Gypsy Jazz Bratia. Hugo, multilingüe, portfolio musical.
+- [Blog de Pocallum](https://linuxbcn.com/ca/projectes/blog-pocallum/): Migració d'un blog de 15 anys (Blogger → WordPress → Hugo): 2.353 articles, 137.000 paraules i paritat total d'URLs.
+- [Konsento](https://linuxbcn.com/ca/projectes/konsento/): Governança assembleària per a col·lectius, cooperatives i espais autogestionats: propostes, debat i decisions transparents.
+- [Gestor d'hores](https://linuxbcn.com/ca/projectes/gestor-hores/): Seguiment de temps per a projectes de client, integrat a Claude Code, amb registre per sessió i informes visuals.
+- [Terra i Foc](https://linuxbcn.com/ca/projectes/terra-i-foc/): Web estàtica bilingüe per a un obrador de ceràmica artesanal del Penedès. Hugo, GitHub Pages i GoatCounter sense cookies.
+- [El nou theme de 112books.eu](https://linuxbcn.com/ca/projectes/112books-theme/): Nova arquitectura d'informació i tema bloc WordPress FSE construït des de zero per a una editorial de fotografia.
+- [LinuxBCN Analytics for GoatCounter](https://linuxbcn.com/ca/projectes/linuxbcn-analytics-for-goatcounter/): Plugin de WordPress de codi obert per integrar GoatCounter: analítica sense cookies amb panell al tauler d'administració.
+- [Ressona](https://linuxbcn.com/ca/projectes/ressona/): Plataforma d'identitat digital per a artistes: web, press kit i comunicació. Hugo, multilingüe, galeria integrada.
 - [Cuida](https://linuxbcn.com/ca/projectes/cuida/): App de coordinació familiar per a malalts a casa. React, backend distribuït, WCAG AA.
-- [FAVB](https://linuxbcn.com/ca/projectes/favb/): Federació d'Associacions de Veïns i Veïnes de Barcelona. Web i comunicació.
-- [Carrer.cat](https://linuxbcn.com/ca/projectes/carrer/): Publicació de referència del moviment veïnal barceloní.
-- [Machiroku](https://linuxbcn.com/ca/projectes/machiroku/): Restaurant japonès al centre de Barcelona. Redisseny web complet.
-- [MalditasMaquinas](https://linuxbcn.com/ca/projectes/malditasmaquinas/): Consultoria tecnològica. WebApp SPA vanilla JS + backend distribuït.
-- [Ressona](https://linuxbcn.com/ca/projectes/ressona/): Plataforma d'identitat digital per a artistes (web, press kit, comunicació). Hugo, multilingüe, galeria integrada. — [EN](https://linuxbcn.com/en/projectes/ressona/)
-- [112Books](https://linuxbcn.com/ca/projectes/112books/): Editorial independent de fotografia.
-- [Estenop](https://linuxbcn.com/ca/projectes/app-estenop/): Calculadora d'exposició per a càmeres estenopeiques (pinhole). App mòbil offline, 20+ emulsions.
-- [Positivador WebApp](https://linuxbcn.com/ca/projectes/app-positivador/): Eina web per a fotografia analògica (invertir negatius en temps real).
-- [Pocallum Estàtic](https://linuxbcn.com/ca/projectes/pocallum-estatic/): Migració de WordPress a Hugo. Resultat: zero dependències, càrrega instantània.
-- [Blog de Pocallum](https://linuxbcn.com/ca/projectes/blog-pocallum/): Migració d'un blog de 15 anys (Blogger → WordPress → Hugo). 2.353 articles, URLs conservades.
-- [Terra i Foc](https://linuxbcn.com/ca/projectes/terra-i-foc/): Web estàtica bilingüe per a un obrador de ceràmica artesanal del Penedès.
-- [GoatCounter Dashboard](https://linuxbcn.com/ca/projectes/goatcounter-dashboard/): Dashboard d'analítica self-hosted sense cookies.
+- [Pocallum — presència digital renovada](https://linuxbcn.com/ca/projectes/pocallum-estatic/): Migració de WordPress a Hugo per a una agència de fotografia cultural: zero dependències i càrrega instantània.
+- [GoatCounter Dashboard](https://linuxbcn.com/ca/projectes/goatcounter-dashboard/): Panell d'analítica self-hosted sense cookies, construït sobre l'API de GoatCounter.
+- [Estenop](https://linuxbcn.com/ca/projectes/app-estenop/): Calculadora d'exposició per a càmeres estenopeiques (pinhole), offline, amb correcció de reciprocitat per a més de 20 emulsions.
+- [Llumàtics](https://linuxbcn.com/ca/projectes/llumatics/): Web per a un projecte d'educació i fotografia analítica i experimental.
+- [Positivador WebApp](https://linuxbcn.com/ca/projectes/app-positivador/): Eina web per a fotografia analògica que inverteix negatius en temps real amb la càmera del dispositiu.
+- [LinuxBCN.com](https://linuxbcn.com/ca/projectes/linuxbcn-arquitectura-sistema-digital/): Aquest mateix web: de WordPress acumulatiu a Hugo fet a mida, bilingüe i sense dependències.
+- [Bratia](https://linuxbcn.com/ca/projectes/bratia/): Web per a la banda de Balkan Gypsy Jazz Bratia. Hugo, multilingüe, portfolio musical, discografia i agenda.
+- [Machiroku](https://linuxbcn.com/ca/projectes/machiroku/): Redisseny web complet per a un restaurant japonès al centre de Barcelona.
+- [Nau Bostik](https://linuxbcn.com/ca/projectes/nau-bostik/): Recuperació d'urgència del web d'un espai cultural autogestionat de la Sagrera i replantejament digital en curs.
+- [112Books](https://linuxbcn.com/ca/projectes/112books/): Editorial independent de fotografia: web i identitat digital.
+- [112 Revelats](https://linuxbcn.com/ca/projectes/112revelats/): Projecte de fotografia analògica amb web lleuger allotjat a GitHub Pages, sense dependències.
+- [MalditasMaquinas](https://linuxbcn.com/ca/projectes/malditasmaquinas/): Consultoria tecnològica per hores: SPA en vanilla JS, backend distribuït, Stripe i Telegram, multidioma, WCAG AA.
+- [Pocallum](https://linuxbcn.com/ca/projectes/pocallum/): Serveis fotogràfics i fotografia cultural: web, arxiu i migració a Hugo.
+- [A.W.P.C.P.](https://linuxbcn.com/ca/projectes/awpcp/): Web per a Around World Pinhole Crazy People, comunitat internacional de fotografia estenopeica. Allotjada a GitHub Pages.
+- [Carrer.cat](https://linuxbcn.com/ca/projectes/carrer/): Revista del moviment veïnal de Barcelona: arxiu digital complet en PDF, publicació d'articles i model híbrid entre paper i web.
+- [FAVB](https://linuxbcn.com/ca/projectes/favb/): Web i comunicació de la Federació d'Associacions de Veïns i Veïnes de Barcelona.
+- [Family Art Tattoo](https://linuxbcn.com/ca/projectes/family-art-tattoo/): Tema WordPress a mida, continguts, SEO i integració amb Instagram per a un estudi de tatuatge de Barcelona.
+- [9 Barris Acull](https://linuxbcn.com/ca/projectes/9-barris-acull/): Aplicació web amb Drupal per a la gestió de tràmits d'usuaris, compliment RGPD i estadístiques sobre immigració.
 
 ## Principis tecnològics
 
@@ -76,5 +94,5 @@ Idiomes: Català (principal), Anglès
 - Contacte: https://linuxbcn.com/ca/contacte/
 - Instagram: https://www.instagram.com/linuxbcn_oficial/
 
-Updated: 2026-09-29
+Updated: 2026-11-27
 Llicència de contingut: CC BY-SA 4.0
