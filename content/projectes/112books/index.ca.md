@@ -41,7 +41,7 @@ A més, set àmbits de servei (fotollibres, promoció, exposicions, còpies, pos
 
 La portada explica en cinc segons què fa 112Books i porta a les dues coses que importen: contractar l'acompanyament o comprar un llibre. El catàleg i la cistella comparteixen la mateixa identitat visual que la resta del web, perquè **WooCommerce es va integrar des del disseny, no afegit després**.
 
-El detall del tema és a [la fitxa del projecte](/projectes/112books.eu-theme/).
+El detall del tema és a [la fitxa del projecte](/projectes/112books-theme/).
 
 ## Tecnologia
 

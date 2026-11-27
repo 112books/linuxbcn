@@ -41,7 +41,7 @@ Plus seven service areas (photobooks, promotion, exhibitions, prints, postcards,
 
 The homepage explains in five seconds what 112Books does and leads to the two things that matter: hiring the accompaniment or buying a book. Catalogue and basket share the same visual identity as the rest of the site, because **WooCommerce was integrated from the design, not added afterwards**.
 
-The detail of the theme is in [the project page](/projectes/112books.eu-theme/).
+The detail of the theme is in [the project page](/projectes/112books-theme/).
 
 ## Technology
 
