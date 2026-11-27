@@ -106,6 +106,18 @@ qualsevol persona del negoci pugui llegir i entendre.
 
 ---
 
+## Sense cookies, de disseny
+
+Sense cookies no cal bàner de consentiment per a les estadístiques: no es desa res al dispositiu del visitant, cap identificador sobreviu d'una pàgina a la següent i cap dada personal s'escriu a una base de dades. El que veus és l'agregat: pàgines, procedències, navegadors i dispositius.
+
+També vol dir que les xifres són honestes sobre els seus límits. Sense cookies no hi ha recorregut individual ni remarketing, així que no et podem dir quin anunci ha portat una venda. Per a un restaurant, una escola o una associació això no és una pèrdua: és informació que no hauries fet servir, i estalvia un problema legal en lloc d'afegir-ne un.
+
+## Comparat amb Google Analytics
+
+Google Analytics és gratuït perquè les dades tenen valor per a Google. També és més pesant per al visitant, està bloquejat per un nombre creixent de navegadors i extensions i, en la majoria de casos, obliga a demanar consentiment.
+
+Una alternativa self-hosted i sense cookies dona menys mètriques i més fiables: menys visites perdudes per bloquejadors, cap bàner i cap tercer llegint el teu tràfic. Si necessites embuts, audiències o atribució publicitària, aquesta no és l'eina, i t'ho diem abans de contractar-nos.
+
 ## Agent d'intel·ligència setmanal
 
 El dashboard és el punt de partida. L'agent automatitza el seguiment.

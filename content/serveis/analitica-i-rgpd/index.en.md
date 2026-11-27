@@ -54,6 +54,8 @@ Most analytics tools do not measure the site: they build a profile of every visi
 
 **No:** personal data, individual journeys, profiles, cross-site tracking or persistent identifiers. There is nothing to sell because there is nothing to exploit.
 
+The panel we use is the [GoatCounter Dashboard](/projectes/goatcounter-dashboard/): free software, self-hosted and cookieless, built so that anyone in the project can read the data without being an analyst.
+
 ## GDPR: what we review
 
 - Which data the site really collects (not what the legal text says: what the code collects).

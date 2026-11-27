@@ -106,6 +106,18 @@ anyone in the business can read and understand it.
 
 ---
 
+## Cookieless by design
+
+No cookies means no consent banner for statistics: nothing is stored on the visitor's device, no identifier survives from one page to the next, and no personal data is written to a database. What you see is the aggregate: pages, referrers, browsers and devices.
+
+It also means the numbers are honest about their limits. Without cookies there is no individual journey and no remarketing, so we cannot tell you which advert brought a sale. For a restaurant, a school or an association that is not a loss: it is data you were never going to use, and it removes a legal problem instead of adding one.
+
+## Compared with Google Analytics
+
+Google Analytics is free because the data has value for Google. It is also heavier for the visitor, blocked by a growing number of browsers and extensions, and in most cases it obliges you to ask for consent.
+
+A self-hosted, cookieless alternative gives fewer metrics and more reliable ones: fewer visits lost to ad blockers, no banner, no third party reading your traffic. If you need funnels, audiences or advertising attribution, this is not the tool, and we say so before you hire us.
+
 ## Weekly intelligence agent
 
 The dashboard is the starting point. The agent automates the follow-up.

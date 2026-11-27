@@ -123,6 +123,10 @@ goatcounter-dashboard:
     a: "Yes: it is free software."
   - q: "What does it add over the original GoatCounter?"
     a: "It uses the data GoatCounter collects —respecting privacy— and presents it in a clearer, more efficient way."
+  - q: "Do I need a cookie banner if I use this analytics?"
+    a: "Not for the statistics: without cookies and without personal data there is no consent to ask for. A banner is only needed if the site uses other cookies."
+  - q: "Does it work with the site I already have?"
+    a: "Yes, if the site is static or runs PHP: Hugo, Jekyll, Eleventy or a plain HTML folder. It is not tied to one generator."
 konsento:
   - q: "How do you make collective decisions transparently?"
     a: "An assembly governance application for cooperatives and self-managed spaces."

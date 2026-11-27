@@ -54,6 +54,8 @@ La majoria d'eines d'estadístiques no mesuren el web: construeixen un perfil de
 
 **No:** dades personals, recorregut individual, perfils, seguiment entre webs ni identificadors persistents. No hi ha res a vendre perquè no hi ha res a explotar.
 
+El panell que fem servir és el [GoatCounter Dashboard](/projectes/goatcounter-dashboard/): programari lliure, self-hosted i sense cookies, pensat perquè qualsevol persona del projecte entengui les dades sense ser analista.
+
 ## RGPD: què revisem
 
 - Quines dades recull el web de debò (no les que diu el text legal: les que recull el codi).

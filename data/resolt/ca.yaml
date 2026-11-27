@@ -123,6 +123,10 @@ goatcounter-dashboard:
     a: "Sí: és programari lliure."
   - q: "Què aporta respecte del GoatCounter original?"
     a: "Usa les dades que GoatCounter recopila —respectant la privacitat— i les presenta d'una forma més entenedora i eficient."
+  - q: "Cal el bàner de galetes si faig servir aquesta analítica?"
+    a: "No per a les estadístiques: sense cookies i sense dades personals no hi ha consentiment a demanar. El bàner només cal si el web fa servir altres galetes."
+  - q: "Funciona amb el web que ja tinc?"
+    a: "Sí, si el web és estàtic o té PHP: Hugo, Jekyll, Eleventy o una carpeta HTML. No va lligat a cap generador concret."
 konsento:
   - q: "Com prendre decisions col·lectives de forma transparent?"
     a: "Aplicació de governança assembleària per a cooperatives i espais autogestionats."
