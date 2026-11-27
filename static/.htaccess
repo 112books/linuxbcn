@@ -42,7 +42,11 @@ ErrorDocument 404 /ca/404.html
   RewriteRule ^(?:(?:clients?|content)/)?(?:favb|favb-cat)/?$                             https://linuxbcn.com/ca/projectes/favb/ [R=301,L,NC]
   RewriteRule ^(?:(?:clients?|content)/)?(?:carrer|revista-carrer)/?$                     https://linuxbcn.com/ca/projectes/carrer/ [R=301,L,NC]
   RewriteRule ^(?:(?:clients?|content)/)?bratia/?$                                        https://linuxbcn.com/ca/projectes/bratia/ [R=301,L,NC]
-  RewriteRule ^(?:(?:clients?|content)/)?malditasmaquinas/?$                              https://linuxbcn.com/ca/malditasmaquinas/ [R=301,L,NC]
+  RewriteRule ^(?:(?:clients?|content)/)?malditasmaquinas/?$                              https://linuxbcn.com/ca/projectes/malditasmaquinas/ [R=301,L,NC]
+
+  # Pàgina vella de MalditasMaquinas (pàgina òrfena retirada el 2026-11-27) → fitxa del projecte
+  RewriteRule ^ca/malditasmaquinas/?$                                                     https://linuxbcn.com/ca/projectes/malditasmaquinas/ [R=301,L,NC]
+  RewriteRule ^en/malditasmaquinas/?$                                                     https://linuxbcn.com/en/projectes/malditasmaquinas/ [R=301,L,NC]
   RewriteRule ^(?:(?:clients?|content)/)?konsento/?$                                      https://linuxbcn.com/en/projectes/konsento/ [R=301,L,NC]
 
   # Pàgines antigues conegudes de WordPress → equivalents Hugo
