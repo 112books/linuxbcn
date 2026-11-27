@@ -64,6 +64,11 @@ ErrorDocument 404 /ca/404.html
   RewriteRule ^category/projectes(/.*)?$  https://linuxbcn.com/ca/projectes/ [R=301,L]
   RewriteRule ^(?:clients?|content|corp)(/.*)?$ https://linuxbcn.com/ca/projectes/ [R=301,L,NC]
   RewriteRule ^(?:category|tag|author|blog)(/.*)?$ https://linuxbcn.com/ca/ [R=301,L]
+
+  # Restes de les taxonomies de l'etapa Hugo anterior: catàlegs buits que queden al servidor
+  # (el deploy no fa --delete) i que Google encara pot indexar. Detectats a Search Console.
+  RewriteRule ^(ca|en)/categories/?$  https://linuxbcn.com/$1/ [R=301,L]
+  RewriteRule ^ca/tags/?$             https://linuxbcn.com/ca/ [R=301,L]
   RewriteRule ^page/[0-9]+/?$             https://linuxbcn.com/ca/ [R=301,L]
   RewriteRule ^[0-9]{4}(/.*)?$            https://linuxbcn.com/ca/ [R=301,L]
   RewriteRule ^feed(/.*)?$                https://linuxbcn.com/ca/index.xml [R=301,L]
