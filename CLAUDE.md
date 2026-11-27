@@ -1337,6 +1337,27 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   IndexNow 200 (114 URLs) i comprovació en viu: els 301 de `categories`/`tags`, les 5 guies
   enllaçades des de `/en/serveis/`, les seccions noves i els enllaços dels projectes.
 
+*Tècnic de tancament (mateixa sessió)*
+
+- **Directoris de projecte renombrats** a la convenció: `App-positivador` → `app-positivador`,
+  `LinuxBCN-Analytics-for-GoatCounter` → `linuxbcn-analytics-for-goatcounter` i
+  `112books.eu-theme` → `112books-theme`. Les URLs no canvien (les decideix el `slug`).
+  Renombrar en macOS requereix el pas intermedi per un nom temporal: `.git/info`-`git mv x .tmp && git mv .tmp y`.
+- **Enllaç trencat detectat i arreglat:** la fitxa de 112books.eu apuntava a
+  `/projectes/112books.eu-theme/`, que no existeix (la pàgina és `/projectes/112books-theme/`).
+  Havia passat desapercebut perquè un build antic sense `--cleanDestinationDir` deixava una carpeta
+  vella que dissimulava el 404. **Norma: sempre `hugo --destination … --cleanDestinationDir`.**
+- **Staging al dia:** `gh-pages` estava aturat al build del 19/11; publicat (`8d559d5`), verificat
+  200 i amb `noindex, nofollow`.
+- **Auditoria de pàgines primes:** cap problema. Només són curtes `/ca/konsento/` i `/ca/cuida/`
+  (i les EN), que són àlies de redirecció amb `canonical` cap a la fitxa, i `/cookies/`
+  (194–204 paraules), que és legal i ha de ser curta.
+- **CRM privat — Davinci escola d'art:** registrat el lead a `privat/clients/davinci/` (fitxa,
+  seguiment, pressupost per fases i esborrany de correu). Avui només paguen allotjament i el web
+  corre sobre **Drupal 7** (sense pedaços des del gener del 2025). **Aparcat per decisió de Joan
+  fins a la renovació de l'allotjament, a finals d'any**; la idea de proposta és Drupal → Hugo amb
+  formularis d'inscripció millorats.
+
 *Pendents del traspàs que ja eren fets*
 - Homepage: **1.072 paraules** (no 172) amb «El que fem» i «Com ho fem» · `/qui-som/`: 618 paraules
   amb biografia i trajectòria · **tres testimonis reals** a la portada · `/contacte/`: 443 paraules.
