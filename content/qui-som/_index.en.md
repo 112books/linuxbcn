@@ -76,7 +76,7 @@ If your project doesn't fit neatly into any of these profiles, get in touch anyw
 
 ## Where we are
 
-**Nau Bostik** — Carrer de Ferran Turné, 10 · La Sagrera, Barcelona.
+**Nau Bostik** — Carrer de Ferran Turné, 1-11 · 08027 La Sagrera, Barcelona.
 
 A self-managed sociocultural space where artists, craftspeople, musicians, activists and neighbours converge. The best possible context for the work we do.
 
