@@ -127,3 +127,4 @@ La migració va ser gradual: WordPress actiu fins al tall de domini, Hugo constr
 El resultat: un web que carrega en < 1 segon, no té cap superfície d'atac server-side, costa 0€/mes d'allotjament, i es publica amb un `git push`.
 
 → [pocallum.cat](https://pocallum.cat)
+→ [Guia: com sortir de WordPress sense perdre res](/guies/sortir-de-wordpress/)

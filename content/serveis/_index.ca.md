@@ -17,6 +17,16 @@ No venem paquets tancats. Després d'una primera conversa sabem si el que necess
 
 El pressupost va per hores: pagues la feina feta, amb el detall del que s'ha fet. Sense quotes mensuals per coses que ja estan resoltes.
 
+## Abans de contractar
+
+Si el que vols és decidir amb informació, no vendre't res, tenim cinc guies escrites per a això:
+
+- [Com sortir de WordPress sense perdre res](/guies/sortir-de-wordpress/) — inventari, paritat d'URLs i els errors que trenquen el posicionament.
+- [Hugo o WordPress: quan et convé cada opció](/guies/hugo-vs-wordpress/) — la comparació honesta, incloent quan WordPress és millor.
+- [El teu WordPress va lent o t'han atacat](/guies/wordpress-lent-o-insegur/) — diagnòstic per causes abans de canviar res.
+- [Migrar de Blogger a una web pròpia](/guies/migrar-de-blogger/) — el cas de 9 Barris Imatge.
+- [Què ha de tenir el web d'una banda](/guies/web-per-a-una-banda/) — si véns de la música, comença aquí.
+
 ## Què tenen en comú tots els serveis
 
 - **Programari lliure** sempre que hi hagi una alternativa equivalent.

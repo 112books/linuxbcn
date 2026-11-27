@@ -98,3 +98,4 @@ Hugo és un generador de llocs estàtics escrit en Go: compila 2.300+ pàgines e
 La migració sencera —amb la seva escala planificada: backup complet, desplegament de l'HTML, verificació URL a URL, i només aleshores retirada del WordPress— és un procés que qualsevol persona amb un blog de WordPress pot replicar. Ara el blog és més ràpid, més segur, i 15 anys de fotografies continuen allà on són.
 
 → [blog.pocallum.cat](https://blog.pocallum.cat)
+→ [Guia: com sortir de WordPress sense perdre res](/guies/sortir-de-wordpress/)

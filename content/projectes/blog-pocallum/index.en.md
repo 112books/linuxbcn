@@ -98,3 +98,4 @@ Hugo is a static site generator written in Go: it compiles 2,300+ pages in secon
 The whole migration —with its planned cutover: full backup, HTML deployment, URL-by-URL verification, and only then decommissioning WordPress— is a process anyone running a WordPress blog can replicate. The blog is now faster, safer, and 15 years of photographs are still exactly where they belong.
 
 → [blog.pocallum.cat](https://blog.pocallum.cat)
+→ [Guide: how to leave WordPress without losing anything](/guies/sortir-de-wordpress/)

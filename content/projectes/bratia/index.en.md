@@ -129,4 +129,4 @@ The new system: lightweight, autonomous and coherent.
 {{< testimoni "I love that the Bratia website practically runs itself." "Ivan Kovačević, Bratia" >}}
 
 → [Visit the website](https://bratiamusic.com)
-→ [Solutions for artists and musicians](/solucions/musics/)
+→ [Guide: what a band's website needs](/guies/web-per-a-una-banda/) · [Solutions for artists and musicians](/solucions/musics/)

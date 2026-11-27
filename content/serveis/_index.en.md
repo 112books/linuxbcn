@@ -17,6 +17,16 @@ We do not sell fixed packages. After a first conversation we know whether you ne
 
 Budgets run by the hour: you pay for work done, with a record of what was done. No monthly fees for things that are already solved.
 
+## Before you hire
+
+If what you want is to decide with information rather than be sold something, we have five guides written for that:
+
+- [How to leave WordPress without losing anything](/guies/sortir-de-wordpress/) — inventory, URL parity and the mistakes that break rankings.
+- [Hugo or WordPress: which one fits you](/guies/hugo-vs-wordpress/) — the honest comparison, including when WordPress is better.
+- [Your WordPress is slow or got attacked](/guies/wordpress-lent-o-insegur/) — diagnosis by cause before changing anything.
+- [Moving from Blogger to your own site](/guies/migrar-de-blogger/) — the 9 Barris Imatge case.
+- [What a band's website needs](/guies/web-per-a-una-banda/) — if you come from music, start here.
+
 ## What every service has in common
 
 - **Free software** whenever there is an equivalent alternative.

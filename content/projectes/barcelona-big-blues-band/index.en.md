@@ -104,4 +104,5 @@ WCAG 2.1 AA · Schema.org · PWA
 
 → [Visit the website](https://barcelonabigbluesband.com/en/)
 → [Ivan Kovačević's website](/projectes/ivan-kovacevic/) · [Bratia's website](/projectes/bratia/)
+→ [Guide: what a band's website needs](/guies/web-per-a-una-banda/)
 → [Solutions for artists and musicians](/solucions/musics/)

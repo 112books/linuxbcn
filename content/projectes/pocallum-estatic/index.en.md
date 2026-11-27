@@ -127,3 +127,4 @@ The migration was gradual: WordPress stayed live until the domain cutover, while
 The result: a website that loads in under 1 second, has no server-side attack surface, costs €0/month to host, and publishes with a `git push`.
 
 → [pocallum.cat](https://pocallum.cat)
+→ [Guide: how to leave WordPress without losing anything](/guies/sortir-de-wordpress/)

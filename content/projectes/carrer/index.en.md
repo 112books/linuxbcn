@@ -53,4 +53,4 @@ At the same time, paper continues to exist: the website does not replace the mag
 
 WordPress with a custom content structure, own hosting, HTTPS and backups. Here the CMS does the job because there is an editorial team publishing often; what was needed was not a change of platform but ordering the content and making it findable.
 
-→ [carrer.cat](https://carrer.cat) · [FAVB](/projectes/favb/) · [Custom websites](/serveis/web-a-mida/)
+→ [carrer.cat](https://carrer.cat) · [FAVB](/projectes/favb/) · [Custom websites](/serveis/web-a-mida/) · [Hugo or WordPress](/guies/hugo-vs-wordpress/)

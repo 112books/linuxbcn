@@ -47,4 +47,4 @@ El que cal no és canviar de tecnologia, sinó **endreçar-la, documentar-la i m
 
 WordPress amb un tema hereu de moltes fases, allotjament propi, HTTPS i còpies de seguretat. El proper pas ja està decidit: refer el tema i deixar-lo net.
 
-→ [favb.cat](https://favb.cat) · [Carrer.cat](/projectes/carrer/) · [Allotjament i manteniment](/serveis/allotjament-i-manteniment/)
+→ [favb.cat](https://favb.cat) · [Carrer.cat](/projectes/carrer/) · [Allotjament i manteniment](/serveis/allotjament-i-manteniment/) · [Hugo o WordPress](/guies/hugo-vs-wordpress/)

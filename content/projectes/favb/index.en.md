@@ -47,4 +47,4 @@ What is needed is not a change of technology but **tidying it up, documenting it
 
 WordPress with a theme that is the heir of many phases, own hosting, HTTPS and backups. The next step is already decided: rebuild the theme and leave it clean.
 
-→ [favb.cat](https://favb.cat) · [Carrer.cat](/projectes/carrer/) · [Hosting and maintenance](/serveis/allotjament-i-manteniment/)
+→ [favb.cat](https://favb.cat) · [Carrer.cat](/projectes/carrer/) · [Hosting and maintenance](/serveis/allotjament-i-manteniment/) · [Hugo or WordPress](/guies/hugo-vs-wordpress/)

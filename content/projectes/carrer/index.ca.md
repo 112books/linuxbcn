@@ -53,4 +53,4 @@ Al mateix temps, el paper continua existint: el web no substitueix la revista, l
 
 WordPress amb una estructura de continguts a mida, allotjament propi, HTTPS i còpies de seguretat. Aquí el CMS fa la feina perquè hi ha un equip editorial que publica sovint; el que calia no era canviar de plataforma, sinó ordenar el contingut i fer-lo trobable.
 
-→ [carrer.cat](https://carrer.cat) · [FAVB](/projectes/favb/) · [Plataforma editorial](/serveis/web-a-mida/)
+→ [carrer.cat](https://carrer.cat) · [FAVB](/projectes/favb/) · [Plataforma editorial](/serveis/web-a-mida/) · [Hugo o WordPress](/guies/hugo-vs-wordpress/)

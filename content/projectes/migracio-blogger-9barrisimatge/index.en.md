@@ -86,4 +86,4 @@ The code is open, under the AGPL-3.0 licence, on [GitHub (112books/9bi)](https:/
 
 ## Is your organisation still on Blogger?
 
-If your archive has lived on Blogger, WordPress or another platform for years and it's getting harder to maintain, LinuxBCN can move it to Taro Photo App or a custom system, with free software and without losing a single article or link. Let's talk.
+If your archive has lived on Blogger, WordPress or another platform for years and it's getting harder to maintain, LinuxBCN can move it to Taro Photo App or a custom system, with free software and without losing a single article or link. Let's talk. Before that, you can read [what moving a Blogger blog involves](/guies/migrar-de-blogger/).
