@@ -1,8 +1,8 @@
 ---
 title: "Custom websites"
-seo_title: "Custom website design in Barcelona | LinuxBCN"
+seo_title: "Custom websites and software in Barcelona | LinuxBCN"
 subtitle: "A site that fits the project, not a template"
-description: "We build custom sites with Hugo: lightweight, accessible and editable by you, with training and no platform lock-in."
+description: "Custom websites and software in Barcelona: lightweight, accessible and editable by you, with training and no platform lock-in."
 weight: 2
 lastmod: "2026-11-18"
 casos: ["bratia", "llumatics", "machiroku", "nau-bostik"]
@@ -73,6 +73,16 @@ Most sites we see have the opposite problem: a template with twenty sections nob
 - **Complex shops.** Small catalogues yes; stock, variants, coupons and shipping, no.
 - **Member areas or closed courses.** If the project needs it, we say so and look for the option that fits, even if it is not ours.
 - **Marketing.** We do not sell advertising or social media management.
+
+## Custom software, when the site has to do things
+
+A site stops being a brochure when it has to manage things: members, sign-ups, votes, competitions, hours, permissions or payments. At that point you do not need a bigger platform; you need **software built for that specific job**, with the data on your own server and no licences tying you down.
+
+It is the same team and the same judgement as when we build a website, but with more code and more product decisions. We have done it for a photography collective that manages members, competitions and voting ([Taro Photo App](/projectes/taro-photo-app/)) and for the public vote of an exhibition, one vote per person and device and no personal data collected ([Votació del públic](/projectes/votacio-public/)).
+
+And when you do not need it: if the problem is solved by an existing tool, we will say so. We do not build software for the sake of software.
+
+→ [What a web application involves](/serveis/aplicacio-web/)
 
 ## How we do it
 

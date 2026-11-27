@@ -22,6 +22,8 @@ Ens encarreguem de tot el que envolta un projecte digital:
 
 {{< base-tecnica >}}
 
+Quan el projecte ho demana, aquesta base es converteix en [programari a mida](/serveis/web-a-mida/): més codi, les mateixes regles d'accessibilitat, seguretat i control de les dades.
+
 ---
 
 ## Construïm per durar

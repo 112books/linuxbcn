@@ -1,8 +1,8 @@
 ---
 title: "Web a mida"
-seo_title: "Web a mida a Barcelona: feta per a tu | LinuxBCN"
+seo_title: "Web i programari a mida a Barcelona | LinuxBCN"
 subtitle: "Un web que encaixa amb el projecte, no amb una plantilla"
-description: "Construïm webs a mida amb Hugo: lleugeres, accessibles i editables per tu, amb formació i sense dependències de cap plataforma."
+description: "Webs i programari a mida a Barcelona: lleugers, accessibles i editables per tu, amb formació i sense dependències de cap plataforma."
 weight: 2
 lastmod: "2026-11-18"
 casos: ["bratia", "llumatics", "machiroku", "nau-bostik"]
@@ -73,6 +73,16 @@ La majoria de webs que veiem tenen el problema invers: una plantilla amb vint se
 - **Botigues complexes.** Catàlegs petits sí; estocs, variants, cupons i enviaments, no.
 - **Sistemes de socis o cursos tancats.** Si el projecte ho necessita, t'ho diem i busquem l'opció que encaixi, encara que no sigui nostra.
 - **Màrqueting.** No venem publicitat ni gestió de xarxes.
+
+## Programari a mida, quan el web ha de fer coses
+
+Un web deixa de ser un fulletó quan ha de gestionar coses: socis, inscripcions, votacions, concursos, hores, permisos o pagaments. En aquest punt no cal una plataforma més gran; cal **programari fet a mida** per a la feina concreta, amb les dades al teu servidor i sense llicències que et lliguin.
+
+És el mateix equip i el mateix criteri que quan construïm un web, però amb més codi i més decisions de producte. Ho hem fet per a un col·lectiu fotogràfic que gestiona socis, concursos i votacions ([Taro Photo App](/projectes/taro-photo-app/)) i per al vot públic d'una exposició, amb un vot per persona i dispositiu i sense recollir dades personals ([Votació del públic](/projectes/votacio-public/)).
+
+I quan no cal: si el problema es resol amb una eina que ja existeix, t'ho direm. No fem programari per fer programari.
+
+→ [Què comporta una aplicació web](/serveis/aplicacio-web/)
 
 ## Com ho fem
 

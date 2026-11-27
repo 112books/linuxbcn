@@ -29,7 +29,7 @@ El problema no és la tecnologia. És que ningú va pensar el sistema des del pr
 
 **Implementar un comerç fàcil de gestionar**: si veneu productes o serveis, el comerç ha de ser una extensió natural del web, no una capa afegida que complica tot.
 
-**Fer-ho amb les eines justes**: res que no tingui sentit per al vostre cas concret. Ni subscripcions innecessàries, ni eines de moda.
+**Fer-ho amb les eines justes**: res que no tingui sentit per al vostre cas concret. Ni subscripcions innecessàries, ni eines de moda. I si el negoci ha de gestionar comandes, reserves o socis, això és [programari a mida](/serveis/web-a-mida/), no un web amb més ginys.
 
 ---
 

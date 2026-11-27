@@ -20,6 +20,8 @@ We handle everything surrounding a digital project:
 
 {{< base-tecnica-en >}}
 
+When the project asks for it, that foundation becomes [custom software](/serveis/web-a-mida/): more code, the same rules on accessibility, security and data control.
+
 ---
 
 ## We build to last

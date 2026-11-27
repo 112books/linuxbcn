@@ -53,6 +53,7 @@ Built with free and sustainable tools.
 - Alternatives to Google and corporate platforms
 - Integration with the tools you already use
 - Nothing that doesn't make sense for your specific case
+- If the business has to manage orders, bookings or members, that is [custom software](/serveis/web-a-mida/), not a site with more widgets
 
 ---
 
