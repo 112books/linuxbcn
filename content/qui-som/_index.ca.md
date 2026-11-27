@@ -2,7 +2,7 @@
 title: "Qui som"
 seo_title: "Qui som: Joan Linux, consultor digital a Barcelona | LinuxBCN"
 slug: "qui-som"
-description: "Assessoria tecnològica a Barcelona des del 2001: webs, aplicacions a mida i infraestructura amb programari lliure per a artistes, col·lectius i empreses."
+description: "Assessoria tecnològica a Barcelona des del 1999: webs, aplicacions a mida i infraestructura amb programari lliure per a artistes, col·lectius i empreses."
 lastmod: "2026-11-18"
 draft: false
 ---
@@ -13,7 +13,7 @@ Assessoria tecnològica especialitzada en identitat digital, desenvolupament web
 
 Treballem amb programari lliure. Allotgem dades a proveïdors europeus, preferentment catalans. Dissenyem sistemes que el client pot entendre, mantenir i controlar.
 
-Des del 2001, sense cap dependència de Google, Meta ni de les grans plataformes tecnològiques.
+Des del 1999, sense cap dependència de Google, Meta ni de les grans plataformes tecnològiques.
 
 Darrere de LinuxBCN hi ha Joan «Linux» Martínez, fundador i coordinador del projecte, que treballa amb un equip de col·laboradores i col·laboradors especialitzats en disseny, contingut, infraestructura i comunicació digital.
 
@@ -21,7 +21,7 @@ Darrere de LinuxBCN hi ha Joan «Linux» Martínez, fundador i coordinador del p
 
 ## Trajectòria
 
-Vint-i-cinc anys acompanyant projectes culturals, artístics i socials a construir una presència digital coherent i sostenible. Aquests són els treballs que millor expliquen què fem.
+Més de vint-i-cinc anys acompanyant projectes culturals, artístics i socials a construir una presència digital coherent i sostenible. Aquests són els treballs que millor expliquen què fem.
 
 **Migracions i arxius**
 - [**Blog de Pocallum**](/projectes/blog-pocallum/) — 2.353 posts i 137.000 paraules, de WordPress a Hugo, amb 2.360 URLs verificades

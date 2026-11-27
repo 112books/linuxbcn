@@ -63,7 +63,7 @@ La sobirania digital no és un luxe. És higiene bàsica.
 
 ## Com ho fem
 
-LinuxBCN existeix des del 2001. Vint-i-cinc anys acompanyant músics, espais culturals, editores independents, col·lectius veïnals i petites empreses amb valors. Cada projecte és diferent. L'aproximació és la mateixa:
+LinuxBCN existeix des del 1999. Més de vint-i-cinc anys acompanyant músics, espais culturals, editores independents, col·lectius veïnals i petites empreses amb valors. Cada projecte és diferent. L'aproximació és la mateixa:
 
 {{< proces >}}
 

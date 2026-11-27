@@ -2,7 +2,7 @@
 title: "Who we are"
 seo_title: "About: Joan Linux, digital consultant in Barcelona | LinuxBCN"
 slug: "qui-som"
-description: "Technology consultancy in Barcelona since 2001: websites, custom applications and infrastructure with free software for artists, collectives and businesses."
+description: "Technology consultancy in Barcelona since 1999: websites, custom applications and infrastructure with free software for artists, collectives and businesses."
 lastmod: "2026-11-18"
 draft: false
 ---
@@ -13,7 +13,7 @@ Technology consultancy specialising in digital identity, web development and cus
 
 We work with free software. We host data with European providers, preferably Catalan ones. We design systems that clients can understand, maintain and control.
 
-Since 2001, with no dependency on Google, Meta or the major technology platforms.
+Since 1999, with no dependency on Google, Meta or the major technology platforms.
 
 Behind LinuxBCN is Joan «Linux» Martínez, founder and project coordinator, working with a team of specialist collaborators in design, content, infrastructure and digital communication.
 
@@ -21,7 +21,7 @@ Behind LinuxBCN is Joan «Linux» Martínez, founder and project coordinator, wo
 
 ## Track record
 
-Twenty-five years supporting cultural, artistic and social projects in building coherent, sustainable digital presences. These are the works that best explain what we do.
+More than twenty-five years supporting cultural, artistic and social projects in building coherent, sustainable digital presences. These are the works that best explain what we do.
 
 **Migrations and archives**
 - [**Blog de Pocallum**](/projectes/blog-pocallum/) — 2,353 posts and 137,000 words, from WordPress to Hugo, with 2,360 verified URLs

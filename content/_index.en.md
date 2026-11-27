@@ -64,7 +64,7 @@ Digital sovereignty isn't a luxury. It's basic hygiene.
 
 ## How we do it
 
-LinuxBCN has existed since 2001. Twenty-five years accompanying musicians, cultural spaces, independent publishers, neighbourhood collectives and values-driven small businesses. Each project is different. The approach is the same:
+LinuxBCN has existed since 1999. More than twenty-five years accompanying musicians, cultural spaces, independent publishers, neighbourhood collectives and values-driven small businesses. Each project is different. The approach is the same:
 
 {{< proces-en >}}
 
