@@ -23,7 +23,7 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: unifica la fundacio al 1999 a portada i qui-som` (`b5f59a1`) |
+| Darrer commit | `content: dos perfils nous a solucions — associacions i mitjans i editorials` (`449ce75`) |
 | Producció | ✅ desplegada i verificada en línia (2026-11-27): destacats CA/EN, 301 de la pàgina òrfena, llms.txt, adreça i any de fundació. IndexNow 200 (114 URLs) |
 | Staging | ⚠️ `gh-pages` encara al build del 2026-11-19 (no s'ha tornat a publicar des de llavors) |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
