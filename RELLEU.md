@@ -24,8 +24,8 @@
 | Què | Estat |
 |---|---|
 | Darrer commit | `content: dos perfils nous a solucions — associacions i mitjans i editorials` (`449ce75`) |
-| Producció | ✅ desplegada i verificada en línia (2026-11-27): destacats CA/EN, 301 de la pàgina òrfena, llms.txt, adreça i any de fundació. IndexNow 200 (114 URLs) |
-| Staging | ⚠️ `gh-pages` encara al build del 2026-11-19 (no s'ha tornat a publicar des de llavors) |
+| Producció | ✅ desplegada i verificada en línia (2026-11-30): perfils d'associacions i mitjans-editorials, 5 targetes a `/solucions/`, llms.txt al dia. IndexNow 200 (118 URLs) |
+| Staging | ✅ al dia (2026-11-30): `gh-pages` `c7293d2`, mateix build que producció, amb `noindex` |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
 
@@ -53,6 +53,10 @@
 - Verificat: build net **78 CA / 76 EN**, **324 blocs JSON-LD amb 0 errors**, **0 enllaços
   interns trencats**, **W3C 0 errors** a les quatre pàgines noves i a `/solucions/` (CA i EN),
   hreflang en parella i al sitemap, un sol `h1` per pàgina.
+- **Desplegat:** producció amb l'opció 5 del `sync-linuxbcn.sh` (rsync, permisos, purga i
+  IndexNow 200 amb 118 URLs) i staging amb l'opció 4 (`gh-pages` `c7293d2`). Comprovat en viu:
+  les quatre pàgines noves responen 200 amb 6 FAQ i 4–5 projectes; `/solucions/` mostra les 5
+  targetes; el CSS servit és idèntic al build local; staging porta `noindex`.
 
 ### Sessió — 2026-11-27 (DeepSeek)
 

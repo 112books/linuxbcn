@@ -1395,6 +1395,11 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 - Verificat: build net (78 CA / 76 EN), **324 blocs JSON-LD, 0 errors**, 0 enllaços interns
   trencats, W3C **0 errors** a les quatre pàgines noves i a `/solucions/` (CA i EN), hreflang
   en parella i al sitemap, un sol `h1` per pàgina.
+- **Deploy:** producció (opció 5; rsync, permisos, purga de caché i **IndexNow 200 amb 118
+  URLs**) i staging (opció 4; `gh-pages` `c7293d2`, `noindex`). Verificat en viu: 200 a les
+  quatre pàgines, 6 FAQ i 4–5 projectes a cadascuna, 5 targetes a `/solucions/` i CSS idèntic
+  al build local.
+- **Control horari:** registrat a `.taques/2026-11-30.md` (7 tasques, 31 min de sessió).
 
 ---
 
