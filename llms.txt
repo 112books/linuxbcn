@@ -1,7 +1,7 @@
 # LinuxBCN
 # Contingut complet en prosa: https://linuxbcn.com/llms-full.txt
 
-> Consultoria d'identitat digital a Barcelona per a artistes, col·lectius culturals i microempreses amb valors. Especialitzats en programari lliure, privacitat i sobirania de dades.
+> Consultoria d'identitat digital a Barcelona per a artistes, col·lectius, associacions, mitjans i microempreses amb valors. Especialitzats en programari lliure, privacitat i sobirania de dades.
 
 Responsable: Joan Martínez Serres (Joan Linux) — https://linuxbcn.com/ca/contacte/
 Web: https://linuxbcn.com
@@ -21,6 +21,8 @@ Idiomes: Català (principal), Anglès
 
 - [Solucions per a músics i artistes](https://linuxbcn.com/ca/solucions/musics/) — [EN](https://linuxbcn.com/en/solucions/musics/): Presència digital, web, portfolio i distribució musical amb programari lliure.
 - [Solucions per a col·lectius culturals](https://linuxbcn.com/ca/solucions/collectius/) — [EN](https://linuxbcn.com/en/solucions/collectius/): Webs per a espais culturals, associacions i federacions veïnals.
+- [Solucions per a associacions i entitats de barri](https://linuxbcn.com/ca/solucions/associacions/) — [EN](https://linuxbcn.com/en/solucions/associacions/): Webs per a associacions veïnals, federacions i entitats de base: sòcies i quotes, assemblees, butlletí, transparència i edició sense codi per a la junta.
+- [Solucions per a mitjans i editorials](https://linuxbcn.com/ca/solucions/mitjans-editorials/) — [EN](https://linuxbcn.com/en/solucions/mitjans-editorials/): Webs per a revistes, mitjans de barri i editorials independents: publicar sovint, conservar l'arxiu i migrar sense perdre adreces.
 - [Solucions per a microempreses](https://linuxbcn.com/ca/solucions/microempreses/) — [EN](https://linuxbcn.com/en/solucions/microempreses/): Web professional, manteniment i identitat digital per a petits negocis amb valors.
 
 ## Serveis tècnics

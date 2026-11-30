@@ -78,6 +78,22 @@ LinuxBCN munta la presència digital completa, coherent amb els valors del proje
 
 ---
 
+## Solucions per a associacions i entitats de barri
+
+Una associació no té els mateixos problemes que un col·lectiu cultural ni que un negoci. El web sol dependre d'una sola persona, les quotes i les inscripcions es porten en fulls de càlcul, les actes viuen en un núvol de tercers i l'activitat del barri no arriba a qui hauria d'arribar.
+
+LinuxBCN munta una presència digital que la junta pot mantenir: web propi actualitzable sense codi, gestió de sòcies, quotes i inscripcions amb RGPD per disseny, butlletí i agenda d'activitats, actes, comptes i memòria anual consultables, i multiidioma quan cal. Els casos de referència són la FAVB (federació d'associacions de veïns), Konsento (governança assembleària) i Taro (gestió per a associacions fotogràfiques).
+
+---
+
+## Solucions per a mitjans i editorials
+
+Un mitjà local o una editorial independent publica sovint amb molt poc equip: l'arxiu creix i no es pot navegar, les imatges pesen massa, el WordPress demana atenció cada setmana i cada migració fa por perquè es poden perdre les adreces.
+
+LinuxBCN construeix webs que publiquen i conserven: edició sense codi per a tot l'equip, arxiu navegable amb cerca i RSS, imatges optimitzades, estadístiques pròpies sense rastrejadors de tercers i migracions amb paritat d'URLs verificada. Casos: Carrer.cat (revista de barri separada de la federació), 112books.eu (editorial de fotografia) i el Blog de Pocallum (2.353 posts migrats de WordPress).
+
+---
+
 ## Sortir de WordPress: migració a una web estàtica
 
 Molts projectes no necessiten un WordPress: necessiten publicar. Quan el web només informa, la base de dades, el PHP i la pila de plugins es converteixen en una feina de manteniment permanent que algú ha de pagar i vigilar.
