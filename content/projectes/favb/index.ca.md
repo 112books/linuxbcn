@@ -7,7 +7,7 @@ year: 2024
 date: 2024-01-01
 client: "federació veïnal"
 sector: "associatiu"
-perfils: ["collectius"]
+perfils: ["collectius","associacions"]
 description: "Anys administrant el web de la Federació d'Associacions de Veïns i Veïnes de Barcelona: redisseny, separació de la revista Carrer i manteniment continuat."
 lastmod: "2026-11-19"
 draft: false

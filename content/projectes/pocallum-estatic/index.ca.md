@@ -7,7 +7,7 @@ year: 2026
 date: 2026-05-10
 client: "Pocallum / Joan Linux Martínez"
 sector: "fotografia"
-perfils: ["microempreses"]
+perfils: ["microempreses","mitjans-editorials"]
 featured: true
 description: "Pocallum — migració de WordPress a Hugo. Web de fotografia cultural lleuger, sense dependències, càrrega instantània. LinuxBCN."
 lastmod: "2026-06-24"

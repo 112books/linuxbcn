@@ -8,7 +8,7 @@ date: 2019-01-01
 image: "9barrisacull.png"
 client: "entitat social"
 sector: "cultura"
-perfils: ["collectius"]
+perfils: ["collectius","associacions"]
 description: "Aplicació web amb Drupal per a la gestió de tràmits d'usuaris, compliment RGPD i estadístiques sobre immigració per a 9 Barris Acull, Barcelona. LinuxBCN."
 lastmod: "2026-06-25"
 draft: false

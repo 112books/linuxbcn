@@ -62,6 +62,8 @@ You will recognise yourself in some of these:
 
 None of this is a WordPress defect. It is the cost of using a platform built for a different job.
 
+To see how this applies to your case, see the profiles for [associations and neighbourhood organisations](/solucions/associacions/) and for [media and publishing](/solucions/mitjans-editorials/).
+
 ## When we do NOT recommend it
 
 Not everything can — or should — go static. If you are in one of these cases, we tell you before starting:

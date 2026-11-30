@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-11-27** (DeepSeek: igualar destacats, retirar la pàgina òrfena de MalditasMaquinas, llms.txt al dia, correccions de fets i deploy).
+> Última actualització: **2026-11-30** (DeepSeek: dos perfils nous a /solucions/ — associacions i mitjans i editorials).
 
 ---
 
@@ -28,6 +28,31 @@
 | Staging | ⚠️ `gh-pages` encara al build del 2026-11-19 (no s'ha tornat a publicar des de llavors) |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-11-30 (DeepSeek)
+
+- **Dos perfils nous a `/solucions/`** (CA+EN), treballats en paral·lel:
+  - `associacions` (1.089 / 1.052 paraules): associacions veïnals, federacions i entitats de
+    base. Sòcies i quotes, inscripcions amb RGPD, butlletí, agenda, actes i documents,
+    transparència, accessibilitat i edició sense codi per a la junta. Casos: FAVB, Konsento,
+    9 Barris Acull i Taro. 6 FAQ.
+  - `mitjans-editorials` (1.099 / 1.098): mitjans locals i veïnals, revistes i editorials.
+    Publicació àgil, arxiu navegable i cerca, RSS i butlletí propi, imatges optimitzades,
+    paritat d'URLs i 301, estadístiques pròpies, accessibilitat de lectura i rols de redacció.
+    Casos: Carrer.cat, 112Books (+ tema), Blog de Pocallum i Pocallum.cat. 6 FAQ.
+- **Per què dos i no una de sola:** `collectius` ja cobreix l'espai autogestionat i la sobirania
+  digital; aquests dos perfils cobreixen l'organització de persones (sòcies, quotes, assemblees)
+  i l'ofici de publicar i conservar l'arxiu. Tots dos es diferencien explícitament al text.
+- **Plantilles i enllaçat:** dues targetes noves a `perfils.html`/`perfils-en.html` (també
+  surten a la portada i a `/qui-som/`), dues taules a `taula-solucions.html` i dues files a la
+  taula de `/solucions/` (EN). `perfils:` afegit a 9 projectes. Enllaços des de `/solucions/`,
+  `/solucions/collectius/` i el pilar de migració, a més de `llms.txt` i `llms-full.txt`.
+- **El Globus Vermell no s'esmenta enlloc** dels continguts nous (decisió de Joan: el projecte
+  s'està acabant i se'n publicarà una notícia quan estigui del tot tancat). Continua a
+  `data/colaboracions` com a «Web en desenvolupament»; no s'ha tocat.
+- Verificat: build net **78 CA / 76 EN**, **324 blocs JSON-LD amb 0 errors**, **0 enllaços
+  interns trencats**, **W3C 0 errors** a les quatre pàgines noves i a `/solucions/` (CA i EN),
+  hreflang en parella i al sitemap, un sol `h1` per pàgina.
 
 ### Sessió — 2026-11-27 (DeepSeek)
 

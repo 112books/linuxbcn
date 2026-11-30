@@ -1365,5 +1365,38 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 
 ---
 
-*Última actualització: 2026-11-27*
+## 46. Historial de tasques — 2026-11-30
+
+**Dos perfils nous a `/solucions/`: associacions i mitjans i editorials**
+
+- `content/solucions/associacions/index.{ca,en}.md` (1.089 / 1.052 paraules): associacions
+  veïnals, federacions i entitats de base — sòcies i quotes, inscripcions, butlletí, agenda,
+  actes i documents, transparència, accessibilitat i edició sense codi per a la junta. 6 FAQ.
+- `content/solucions/mitjans-editorials/index.{ca,en}.md` (1.099 / 1.098): mitjans locals i
+  veïnals, revistes i editorials — publicació àgil, arxiu navegable, RSS i butlletí propi,
+  imatges optimitzades, paritat d'URLs i 301, estadístiques pròpies, accessibilitat de lectura
+  i rols de redacció. 6 FAQ.
+- Diferència amb `collectius`: allà el centre és l'espai autogestionat i la sobirania digital;
+  aquí, l'organització de persones (sòcies, quotes, assemblees) i, als mitjans, publicar i
+  conservar l'arxiu.
+- `layouts/shortcodes/perfils{,-en}.html`: dues targetes noves (icona de porta-retalls i de
+  document). `taula-solucions.html` i la taula de `/solucions/` (EN): dues files noves. Com que
+  el shortcode `perfils` també s'usa a la portada i a `/qui-som/`, els dos perfils hi surten.
+- Afectació als projectes (`perfils:`): FAVB, Konsento, 9 Barris Acull i Taro →
+  `associacions`; Carrer.cat, 112Books, el tema de 112books.eu, Blog de Pocallum i
+  Pocallum.cat → `mitjans-editorials`, a més del perfil que ja tenien. `projectes-perfil`
+  en mostra 4 i 5.
+- Enllaçat intern: targetes i taules de `/solucions/`, `/solucions/collectius/` → associacions,
+  i el pilar de migració → els dos perfils. `llms.txt` i `llms-full.txt` amb les dues entrades
+  i dos apartats en prosa.
+- **El Globus Vermell no s'esmenta enlloc**: el projecte encara s'està acabant i se'n publicarà
+  una notícia quan estigui del tot tancat. (Continua a `data/colaboracions` com a «Web en
+  desenvolupament», per decisió expressa de Joan.)
+- Verificat: build net (78 CA / 76 EN), **324 blocs JSON-LD, 0 errors**, 0 enllaços interns
+  trencats, W3C **0 errors** a les quatre pàgines noves i a `/solucions/` (CA i EN), hreflang
+  en parella i al sitemap, un sol `h1` per pàgina.
+
+---
+
+*Última actualització: 2026-11-30*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*

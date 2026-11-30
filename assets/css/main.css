@@ -2082,6 +2082,7 @@ a.lbcn-servei-title:focus-visible {
 .lbcn-proces > li:nth-child(4),
 .lbcn-serveis > li:nth-child(4) { animation-delay: 0.28s; }
 .lbcn-serveis > li:nth-child(5) { animation-delay: 0.36s; }
+.lbcn-serveis > li:nth-child(5) { animation-delay: 0.36s; }
 .lbcn-serveis > li:nth-child(6) { animation-delay: 0.44s; }
 
 .lbcn-pas {

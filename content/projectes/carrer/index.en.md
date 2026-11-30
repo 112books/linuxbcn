@@ -7,7 +7,7 @@ year: 2024
 date: 2024-01-01
 client: "neighbourhood publication"
 sector: "comunicació"
-perfils: ["collectius"]
+perfils: ["collectius","mitjans-editorials"]
 featured: true
 description: "Website for Carrer.cat, the magazine of Barcelona's neighbourhood movement: complete PDF archive, article publishing and a hybrid print-and-web model."
 lastmod: "2026-11-19"

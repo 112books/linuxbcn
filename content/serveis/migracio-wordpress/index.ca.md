@@ -61,6 +61,8 @@ Et reconeixeràs en algun d'aquests casos:
 
 Cap d'aquests problemes és un defecte de WordPress. És el cost de fer servir una plataforma pensada per a una altra feina.
 
+Si vols veure-ho aplicat al teu cas, mira els perfils per a [associacions i entitats de barri](/solucions/associacions/) i per a [mitjans i editorials](/solucions/mitjans-editorials/).
+
 ## Quan NO ho recomanem
 
 No tot es pot —ni s'ha de— passar a estàtic. Si ets en algun d'aquests casos, t'ho diem abans de començar:

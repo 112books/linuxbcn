@@ -7,7 +7,7 @@ year: 2026
 date: 2026-09-23
 client: "9 Barris Imatge"
 sector: "fotografia"
-perfils: ["collectius"]
+perfils: ["collectius","associacions"]
 description: "Taro Photo App: web estàtic, gestor de continguts i mòduls de votació per a col·lectius fotogràfics. Programari lliure (AGPL-3.0) a 9barrisimatge.org."
 lastmod: "2026-10-04"
 draft: false

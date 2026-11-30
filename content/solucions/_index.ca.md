@@ -2,8 +2,8 @@
 title: "Solucions"
 seo_title: "Solucions digitals a mida a Barcelona | LinuxBCN"
 slug: "solucions"
-description: "Solucions digitals a mida per a músics, col·lectius culturals i negocis amb valors a Barcelona. Programari lliure, sense dependències de tercers."
-lastmod: "2026-06-24"
+description: "Solucions digitals a mida per a músics, col·lectius, associacions, mitjans i negocis amb valors a Barcelona. Programari lliure, sense dependències de tercers."
+lastmod: "2026-11-30"
 draft: false
 ---
 
@@ -11,6 +11,7 @@ draft: false
 
 Un músic no té les mateixes necessitats que un col·lectiu cultural.
 Un negoci de barri no funciona igual que una associació.
+Una associació de barri no publica com una revista ni com una editorial.
 
 Fem programari a mida, però partim d'una base que hem consolidat amb l'experiència. La personalitzem per a cada projecte: les necessitats de cadascú, i també els reptes imaginatius que ens encantem de trobar.
 

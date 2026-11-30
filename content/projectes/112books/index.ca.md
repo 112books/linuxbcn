@@ -7,7 +7,7 @@ year: 2025
 date: 2025-01-01
 client: "projecte propi"
 sector: "editorial"
-perfils: ["microempreses"]
+perfils: ["microempreses","mitjans-editorials"]
 description: "112Books, editorial independent de fotollibres a Barcelona: web nova amb tema WordPress FSE propi, catàleg amb WooCommerce i directori d'autors."
 lastmod: "2026-11-19"
 draft: false

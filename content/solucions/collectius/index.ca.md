@@ -86,6 +86,12 @@ Moltes entitats arriben amb un WordPress que ja no pot mantenir ningú: un web q
 
 ---
 
+## Si ets una associació de barri
+
+Les associacions veïnals, les federacions i les entitats de base tenen una feina pròpia —sòcies, quotes, assemblees i transparència— que tractem a [associacions i entitats de barri](/solucions/associacions/).
+
+---
+
 ## Parlem
 
 Expliqueu-nos la vostra situació. Trobarem el sistema que té sentit per al vostre projecte.

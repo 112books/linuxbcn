@@ -7,7 +7,7 @@ year: 2025
 date: 2025-01-01
 client: "own project"
 sector: "editorial"
-perfils: ["microempreses"]
+perfils: ["microempreses","mitjans-editorials"]
 description: "112Books, an independent photobook publisher in Barcelona: new site with its own WordPress FSE theme, WooCommerce catalogue and authors directory."
 lastmod: "2026-11-19"
 draft: false

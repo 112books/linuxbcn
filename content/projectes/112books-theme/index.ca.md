@@ -7,7 +7,7 @@ year: 2026
 date: 2026-07-13
 client: "112Books"
 sector: "editorial"
-perfils: ["microempreses"]
+perfils: ["microempreses","mitjans-editorials"]
 description: "Redisseny complet de 112books.eu: nova arquitectura d'informació i tema bloc WordPress FSE construït des de zero."
 lastmod: "2026-07-13"
 draft: false

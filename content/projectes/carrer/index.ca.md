@@ -7,7 +7,7 @@ year: 2024
 date: 2024-01-01
 client: "publicació veïnal"
 sector: "comunicació"
-perfils: ["collectius"]
+perfils: ["collectius","mitjans-editorials"]
 featured: true
 description: "Web de Carrer.cat, la revista del moviment veïnal de Barcelona: arxiu digital complet en PDF, publicació d'articles i un model híbrid entre paper i web."
 lastmod: "2026-11-19"

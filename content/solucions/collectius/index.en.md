@@ -78,6 +78,12 @@ Many organisations arrive with a WordPress site nobody can maintain any more: it
 
 ---
 
+## If you are a neighbourhood association
+
+Neighbourhood associations, federations and grassroots organisations have their own work —members, fees, assemblies and transparency— which we cover in [associations and neighbourhood organisations](/solucions/associacions/).
+
+---
+
 ## Let's talk
 
 Tell us about your situation.

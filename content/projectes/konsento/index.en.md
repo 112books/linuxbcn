@@ -9,7 +9,7 @@ year: 2026
 date: 2026-08-16
 client: "LinuxBCN"
 sector: "community"
-perfils: ["collectius"]
+perfils: ["collectius","associacions"]
 featured: true
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]

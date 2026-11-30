@@ -7,7 +7,7 @@ year: 2026
 date: 2026-07-13
 client: "112Books"
 sector: "editorial"
-perfils: ["microempreses"]
+perfils: ["microempreses","mitjans-editorials"]
 description: "Full rebuild of 112books.eu: a new information architecture and a WordPress FSE block theme built from scratch."
 lastmod: "2026-07-13"
 draft: false

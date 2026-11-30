@@ -7,7 +7,7 @@ year: 2024
 date: 2024-01-01
 client: "neighbourhood federation"
 sector: "associatiu"
-perfils: ["collectius"]
+perfils: ["collectius","associacions"]
 description: "Years administering the Federation of Neighbourhood Associations of Barcelona's website: redesign, separation of Carrer magazine and ongoing maintenance."
 lastmod: "2026-11-19"
 draft: false
