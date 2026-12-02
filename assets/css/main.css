@@ -447,6 +447,26 @@ li:has(> a:only-child) a:hover {
   opacity: 0.7;
 }
 
+/* CTA de tancament (shortcode {{% cta %}} de layouts/shortcodes/cta.html):
+   fons suau i filet d'accent a l'esquerra.
+   Diferenciació subtil, en la tipografia del text: el monoespaiat queda reservat
+   a les línies d'enllaç (→). */
+.lbcn-cta {
+  margin: 2.2rem 0 0.5rem;
+  padding: 1.1rem 1.4rem;
+  background: var(--accent-faint);
+  border-left: 3px solid var(--accent);
+}
+
+.lbcn-cta p {
+  margin: 0;
+  color: var(--ink2);
+}
+
+.lbcn-cta p + p {
+  margin-top: 0.8rem;
+}
+
 /* =====================
    PERFILS (home)
    ===================== */

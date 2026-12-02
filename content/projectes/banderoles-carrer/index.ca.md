@@ -117,10 +117,12 @@ com a tal, que és el que demana la llei i el que demana la feina ben feta.
 
 ## Ho fem per a qui ho necessiti
 
+{{% cta %}}
 El mòdul no és exclusiu de Carrer.cat. Si publiques contingut i l'espai publicitari se't gestiona a
 mà —una altra revista de barri, un diari digital, el web d'una entitat o d'un col·lectiu—, te'l
 podem instal·lar tal com és o adaptar-lo a les teves posicions, les teves mides i la teva manera de
 treballar. Amb el mateix criteri de sempre: cap anunci dins de la plantilla, cada peça identificada
 com a publicitat i xifres reals per a qui paga. Si tens un projecte així, [parlem-ne](/ca/contacte/).
+{{% /cta %}}
 
 → [carrer.cat](https://carrer.cat) · [Carrer.cat al portfolio](/projectes/carrer/) · [Aplicacions web a mida](/serveis/aplicacio-web/)

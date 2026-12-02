@@ -112,10 +112,12 @@ clearly labelled, which is what the law asks for and what good practice asks for
 
 ## We do it for whoever needs it
 
+{{% cta %}}
 The module isn't exclusive to Carrer.cat. If you publish content and your ad space is still managed
 by hand —another neighbourhood magazine, a digital outlet, a cultural organisation or a collective—
 we can install it as it is or adapt it to your positions, your sizes and the way you work. With the
 same criteria as always: no ads inside the template, every piece labelled as advertising and real
 figures for whoever is paying. If that's your project, [let's talk](/en/contacte/).
+{{% /cta %}}
 
 → [carrer.cat](https://carrer.cat) · [Carrer.cat in the portfolio](/projectes/carrer/) · [Custom web applications](/serveis/aplicacio-web/)
