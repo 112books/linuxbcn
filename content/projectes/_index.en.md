@@ -20,6 +20,7 @@ draft: false
 → [Nau Bostik](/projectes/nau-bostik/) — self-managed cultural space: emergency recovery and digital replanning
 → [FAVB](/projectes/favb/) — Federation of Barcelona Neighbourhood Associations
 → [Carrer.cat](/projectes/carrer/) — reference publication of the neighbourhood movement
+→ [Carrer.cat ad banners](/projectes/banderoles-carrer/) — self-managed advertising: the editorial team publishes banners from the web, no code
 
 ---
 

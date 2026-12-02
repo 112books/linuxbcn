@@ -20,6 +20,7 @@ draft: false
 → [Nau Bostik](/projectes/nau-bostik/) — espai cultural autogestionat: recuperació d'urgència i replantejament digital
 → [FAVB](/projectes/favb/) — Federació d'Associacions de Veïns i Veïnes de Barcelona
 → [Carrer.cat](/projectes/carrer/) — publicació de referència del moviment veïnal
+→ [Banderoles a Carrer.cat](/projectes/banderoles-carrer/) — publicitat autogestionada: la redacció publica anuncis des del web, sense codi
 
 ---
 

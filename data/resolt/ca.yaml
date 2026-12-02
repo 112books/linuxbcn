@@ -63,6 +63,13 @@ bratia:
     a: "Sí, amb un gestor de continguts senzill."
   - q: "Què ha de fer el web d'un grup de música?"
     a: "Ha de ser pràctic per a la gestió del grup i funcionar pràcticament sol, perquè els músics es puguin dedicar a assajar i anar de gira."
+banderoles-carrer:
+  - q: "Es pot gestionar publicitat sense tocar codi?"
+    a: "Sí: un formulari propi en català permet publicar, aturar i canviar anuncis des del web; la lògica viu en un plugin a part i la redacció no veu mai HTML."
+  - q: "Què passa si un anunciant plega o no hi ha cap anunci?"
+    a: "Cada posició té reserva: si no hi ha anunci de pagament, hi surten les peces d'autopromoció de la revista, i si no n'hi ha cap, l'espai desapareix sense deixar forats."
+  - q: "Com se sap quants cops s'ha vist una banderola?"
+    a: "Amb un comptador propi d'impressions i clics, sense galetes ni dades personals, i amb els paràmetres UTM posats automàticament perquè l'anunciant ho pugui seguir a la seva analítica."
 barcelona-big-blues-band:
   - q: "Com fer que l'agenda d'una banda s'actualitzi sola?"
     a: "Els concerts es publiquen a Bandsintown, com ja feia la banda, i el web els mostra automàticament amb entrades i opció de calendari."
