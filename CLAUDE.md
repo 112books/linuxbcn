@@ -1403,5 +1403,57 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 
 ---
 
-*Última actualització: 2026-11-30*
+## 47. Historial de tasques — 2026-12-02
+
+**Projecte nou: Banderoles a Carrer.cat**
+
+- `content/projectes/banderoles-carrer/` (CA+EN) + 4 captures. Mòdul de banderoles pròpies i de
+  pagament per a Carrer.cat: **AdRotate** com a motor i connector propi **carrer-banderoles** a
+  sobre. Quatre posicions amb reserva d'autopromoció, etiqueta «Publicitat», imatge pròpia per a
+  mòbil amb `<picture>`, comptador d'impressions i clics sense galetes, UTM automàtics, manual en
+  PDF de 7 pàgines i formació de 60 min.
+- Text provinent del repo `carrer.cat` (`publicacio/linuxbcn/`, amb `pedacos/`): línia a
+  `content/projectes/_index.{ca,en}.md` (dins «Projectes destacats», després de Carrer.cat) i
+  bloc de 3 preguntes a `data/resolt/{ca,en}.yaml` → `FAQPage`.
+- Afegits al text: enllaços a carrer.cat i favb.cat, article 20 de la **LSSI** enllaçat al BOE
+  (`https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a20`), «fris» explicat entre
+  parèntesis, què és AdRotate i enllaç a `wordpress.org/plugins/adrotate/`, i una secció final
+  que ofereix el mòdul a altres mitjans.
+- **adrotateplugin.com ja no és del plugin**: el domini serveix spam de jocs d'atzar. Enllaçar
+  sempre a la fitxa de WordPress.org.
+
+**Shortcode `cta` i bloc de tancament**
+
+- `layouts/shortcodes/cta.html` + `.lbcn-cta` a `assets/css/main.css`: bloc amb filet
+  d'accent de **8px** a l'esquerra, títol a dins i text en la tipografia normal. Ús:
+  `{{% cta %}} … {{% /cta %}}`.
+- Criteri de disseny: el **monoespaiat queda reservat a les línies d'enllaç (→)**; els blocs de
+  tancament van en prosa. (Es va provar amb fons suau i amb filet de 2px; descartats.)
+
+**Bug global corregit: la prosa amb un sol enllaç s'estilitzava com a línia CTA**
+
+- Causa: `p:has(> a:only-child)` compta *elements*, no text. Qualsevol paràgraf amb un únic
+  enllaç (encara que fos prosa) rebia mono 0,85 rem. **37 paràgrafs afectats** a tot el lloc
+  (avis legal, com-treballem, guies, serveis, cuida, konsento, app-positivador…).
+- Solució: `layouts/partials/content.html` (nou) marca `.cta-line` només als paràgrafs que
+  comencen amb → i tenen un sol enllaç; `{{ .Content }}` → `{{ partial "content.html" . }}` a
+  11 plantilles; CSS `p.cta-line`. Resultat: 58 → 22 paràgrafs en mono.
+- **Norma:** per estilitzar contingut markdown pel seu text, fer-ho al build (partial), no amb
+  selectors `:has()`.
+
+**Deploy i lliçons**
+
+- Commits `57b76cc`, `9605431`, `bfbe28e`, `931202e`, `6525c7d`, `46f2c98`; `gh-pages`
+  `02c86e8`; producció rsync + purga de caché + **IndexNow 200 (120 URLs)**.
+- **No hi ha branca `dev`** al repo: el README de publicació l'esmenta, però l'staging es
+  publica a `gh-pages` des de `sync-linuxbcn.sh` (opció 4).
+- **Atenció amb l'ordre:** `publish_gh_pages` publica `public/` tal com està. Si abans has fet
+  un build de producció, puges a staging el build de producció (canonical a linuxbcn.com).
+  Ordre correcte: build staging → publicar → build producció → desplegar.
+- Chrome headless continua petant en aquest entorn (`Mach rendezvous failed`): res de captures
+  automàtiques; la revisió visual la fa Joan.
+
+---
+
+*Última actualització: 2026-12-02*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*

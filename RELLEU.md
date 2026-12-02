@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-11-30** (DeepSeek: dos perfils nous a /solucions/ — associacions i mitjans i editorials).
+> Última actualització: **2026-12-02** (DeepSeek: projecte nou «Banderoles a Carrer.cat», shortcode CTA i bug global de tipografia a la prosa).
 
 ---
 
@@ -23,11 +23,56 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: dos perfils nous a solucions — associacions i mitjans i editorials` (`449ce75`) |
-| Producció | ✅ desplegada i verificada en línia (2026-11-30): perfils d'associacions i mitjans-editorials, 5 targetes a `/solucions/`, llms.txt al dia. IndexNow 200 (118 URLs) |
-| Staging | ✅ al dia (2026-11-30): `gh-pages` `c7293d2`, mateix build que producció, amb `noindex` |
+| Darrer commit | `style: bloc CTA amb titol a dins i filet de 8px` (`46f2c98`) |
+| Producció | ✅ desplegada i verificada en línia (2026-12-02): projecte `banderoles-carrer` (CA+EN), bloc CTA i fix de tipografia. IndexNow 200 (120 URLs) |
+| Staging | ✅ al dia (2026-12-02): `gh-pages` `02c86e8` (build `--environment staging`, `noindex`) |
+| Projectes al portfolio | 24 targetes a `/projectes/` (graella per `date`) — la primera, `banderoles-carrer` (2026-12-01) |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-02 (DeepSeek)
+
+**Projecte nou: Banderoles a Carrer.cat** (`/projectes/banderoles-carrer/`, CA+EN)
+
+- Mòdul de banderoles pròpies i de pagament per a Carrer.cat: AdRotate com a motor i connector
+  propi `carrer-banderoles` a sobre. Quatre posicions amb reserva d'autopromoció, etiqueta
+  «Publicitat» (art. 20 LSSI), imatge pròpia per a mòbil amb `<picture>`, comptador
+  d'impressions i clics sense galetes i UTM automàtics.
+- Contingut vingut del repo `carrer.cat` (`publicacio/linuxbcn/`), amb `shell` de publicació
+  i `pedacos/` (línia a `_index`, bloc a `data/resolt`). Aplicat tal com venia.
+- Afegits al text: enllaços a carrer.cat i favb.cat, l'article 20 de la LSSI enllaçat al BOE
+  (`#a20`), què és AdRotate entre parèntesis i enllaçat a `wordpress.org/plugins/adrotate/`
+  (**adrotateplugin.com ja no és del plugin: el domini serveix spam**), i una secció final
+  d'oferta del mòdul per a altres mitjans.
+
+**Shortcode `cta` i bloc de tancament**
+
+- `layouts/shortcodes/cta.html` + `.lbcn-cta`: bloc amb filet d'accent de **8px** a
+  l'esquerra, títol a dins i text en prosa. S'usa `{{% cta %}} … {{% /cta %}}`.
+- Criteri: el monoespaiat queda reservat a les línies d'enllaç (→); un bloc de tancament va en
+  la tipografia del text. (El primer intent, fons suau, es va descartar.)
+
+**Bug global corregit: prosa estilitzada com a línia CTA**
+
+- `p:has(> a:only-child)` compta *elements*, no text: qualsevol paràgraf amb un sol enllaç
+  passava a monoespaiat. 37 paràgrafs de prosa afectats a tot el lloc (avis legal,
+  com-treballem, guies, serveis, cuida, konsento…).
+- `layouts/partials/content.html` (nou) marca `.cta-line` només als paràgrafs que comencen
+  amb → i tenen un sol enllaç; `{{ .Content }}` → `{{ partial "content.html" . }}` a 11
+  plantilles; la regla CSS passa a `p.cta-line`.
+- Resultat: 58 → 22 paràgrafs en mono; 37 de prosa recuperats.
+
+**Deploy i lliçons**
+
+- Commits `57b76cc` → `46f2c98`; `gh-pages` `02c86e8`; producció rsync + purga + IndexNow
+  200 (120 URLs). Verificat en viu CA i EN (pàgines, imatges, CSS, JSON-LD).
+- **No hi ha branca `dev`**: el README de publicació l'esmenta, però l'staging es publica a
+  `gh-pages` des de `sync-linuxbcn.sh` (opció 4).
+- **Atenció:** `publish_gh_pages` publica `public/` tal com està. Si abans has fet un build de
+  producció, puges a staging el build de producció (canonical a linuxbcn.com). Ordre correcte:
+  build staging → publicar → build producció → desplegar.
+- Chrome headless segueix petant en aquest entorn (`Mach rendezvous failed`): res de captures
+  automàtiques; revisió visual a càrrec de Joan.
 
 ### Sessió — 2026-11-30 (DeepSeek)
 
