@@ -425,13 +425,16 @@ hr {
    LINKS CTA (→)
    ===================== */
 
-p:has(> a:only-child),
+/* Els paràgrafs de CTA es marquen al build (layouts/partials/content.html):
+   són els que comencen amb «→». No es pot fer amb :has(> a:only-child), perquè
+   això estilitzava de mono qualsevol paràgraf amb un sol enllaç, encara que fos prosa. */
+p.cta-line,
 li:has(> a:only-child) {
   font-family: var(--mono);
   font-size: 0.85rem;
 }
 
-p:has(> a:only-child) a,
+p.cta-line a,
 li:has(> a:only-child) a {
   color: var(--accent-text);
   text-decoration: none;
@@ -439,7 +442,7 @@ li:has(> a:only-child) a {
   padding-bottom: 1px;
 }
 
-p:has(> a:only-child) a:hover,
+p.cta-line a:hover,
 li:has(> a:only-child) a:hover {
   opacity: 0.7;
 }

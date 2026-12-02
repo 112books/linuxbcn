@@ -7,7 +7,7 @@
   </header>
 
   <div class="content">
-    {{ .Content }}
+    {{ partial "content.html" . }}
 
     <ul>
       {{ range .Pages.ByWeight }}

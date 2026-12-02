@@ -1,0 +1,17 @@
+{{/* Contingut markdown amb les línies CTA (→) marcades amb la classe .cta-line.
+
+     Per què cal fer-ho al build: el CSS no pot mirar el text d'un paràgraf, o sigui que no pot
+     distingir una línia de CTA («→ [enllaç]», mono) d'un paràgraf normal que conté un sol
+     enllaç. Amb p:has(> a:only-child) s'estilitzava de mono qualsevol paràgraf amb un únic
+     enllaç, encara que fos prosa (detectat al cas de les banderoles de Carrer.cat).
+
+     Aquí només marquem els paràgrafs que comencen amb la fletxa i tenen un sol enllaç, que és
+     exactament el que la regla antiga encertava. La resta de paràgrafs queden com a prosa.
+     Vegeu assets/css/main.css, secció «LINKS CTA (→)». */}}
+{{- $c := .Content -}}
+{{- range findRE `<p>\s*→[\s\S]*?</p>` $c -}}
+  {{- if eq (len (findRE `<a ` .)) 1 -}}
+    {{- $c = replace $c . (replace . "<p>" `<p class="cta-line">` 1) -}}
+  {{- end -}}
+{{- end -}}
+{{- $c | safeHTML -}}

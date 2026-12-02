@@ -68,7 +68,7 @@
 </div>
 {{ end }}
 
-<div class="content">{{ .Content }}</div>
+<div class="content">{{ partial "content.html" . }}</div>
 
 <script src="{{ "js/projectes-filter.js" | relURL }}" defer></script>
 

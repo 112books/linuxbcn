@@ -27,7 +27,7 @@
   {{ end }}
 
   <section class="project-content">
-    {{ .Content }}
+    {{ partial "content.html" . }}
   </section>
 
   {{ $lang := .Site.Language.Lang }}
