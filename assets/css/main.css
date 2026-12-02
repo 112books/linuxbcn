@@ -448,12 +448,16 @@ li:has(> a:only-child) a:hover {
 }
 
 /* CTA de tancament (shortcode {{% cta %}} de layouts/shortcodes/cta.html):
-   només el filet d'accent a l'esquerra, com la nota de la home. Diferenciació subtil,
-   en la tipografia del text: el monoespaiat queda reservat a les línies d'enllaç (→). */
+   bloc amb el títol a dins i un filet d'accent gruixut a l'esquerra. El monoespaiat
+   queda reservat a les línies d'enllaç (→); aquí el text va en la tipografia normal. */
 .lbcn-cta {
-  margin: 2.2rem 0 0.5rem;
-  padding-left: 1.4rem;
-  border-left: 2px solid var(--accent);
+  margin: 2.8rem 0 1rem;
+  padding-left: 1.6rem;
+  border-left: 8px solid var(--accent);
+}
+
+.lbcn-cta h2 {
+  margin-top: 0;
 }
 
 .lbcn-cta p {

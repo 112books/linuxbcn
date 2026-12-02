@@ -115,9 +115,9 @@ La redacció publica, atura i canvia anuncis sense dependre de ningú i sense to
 té xifres reals d'impressions i clics en lloc d'una estimació. I la publicitat queda identificada
 com a tal, que és el que demana la llei i el que demana la feina ben feta.
 
+{{% cta %}}
 ## Ho fem per a qui ho necessiti
 
-{{% cta %}}
 El mòdul no és exclusiu de Carrer.cat. Si publiques contingut i l'espai publicitari se't gestiona a
 mà —una altra revista de barri, un diari digital, el web d'una entitat o d'un col·lectiu—, te'l
 podem instal·lar tal com és o adaptar-lo a les teves posicions, les teves mides i la teva manera de

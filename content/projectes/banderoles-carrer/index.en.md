@@ -110,9 +110,9 @@ The editorial team publishes, pauses and edits ads without depending on anyone a
 code. Advertisers get real impression and click figures instead of a guess. And advertising is
 clearly labelled, which is what the law asks for and what good practice asks for.
 
+{{% cta %}}
 ## We do it for whoever needs it
 
-{{% cta %}}
 The module isn't exclusive to Carrer.cat. If you publish content and your ad space is still managed
 by hand —another neighbourhood magazine, a digital outlet, a cultural organisation or a collective—
 we can install it as it is or adapt it to your positions, your sizes and the way you work. With the
