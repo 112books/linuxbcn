@@ -18,9 +18,10 @@ image: "banderoles-portada.png"
 
 ## La revista ven publicitat; qui la publica no hauria d'escriure codi
 
-Carrer és la revista de la **FAVB**, la Federació d'Associacions de Veïns i Veïnes de Barcelona.
-Viu en paper i a la web, i com qualsevol mitjà ven espai publicitari: el fris de la portada, la
-franja damunt de la notícia, un requadre entre paràgrafs, el peu de la portada.
+**[Carrer](https://carrer.cat)** és la revista de la **[FAVB](https://favb.cat)**, la Federació
+d'Associacions de Veïns i Veïnes de Barcelona. Viu en paper i a la web, i com qualsevol mitjà ven
+espai publicitari: el fris de la portada (la franja d'anuncis que va a dalt de tot de la portada),
+la franja damunt de la notícia, un requadre entre paràgrafs, el peu de la portada.
 
 Fins fa poc, penjar-hi una banderola volia dir entrar a les plantilles del tema, enganxar una
 etiqueta HTML amb la imatge i l'enllaç, i recordar-se de treure-la quan s'acabava la campanya.
@@ -39,10 +40,11 @@ Tres coses alhora:
 
 ## La solució
 
-Un motor d'anuncis estàndard i una capa pròpia a sobre. El motor és **AdRotate** (llicència GPL):
-porta els calendaris, els grups i les dates. A sobre hi ha un connector propi, **carrer-banderoles**,
-que fa tres feines: decidir què surt a cada posició, parlar en català i no ensenyar mai codi a qui
-publica.
+Un motor d'anuncis estàndard i una capa pròpia a sobre. El motor és **AdRotate**
+([un connector de WordPress per gestionar anuncis](https://wordpress.org/plugins/adrotate/), amb
+llicència GPL): porta els calendaris, els grups i les dates. A sobre hi ha un connector propi,
+**carrer-banderoles**, que fa tres feines: decidir què surt a cada posició, parlar en català i no
+ensenyar mai codi a qui publica.
 
 ![El formulari de nova banderola: imatge, enllaç, posició i dates](banderoles-formulari.png)
 
@@ -64,9 +66,12 @@ poden conviure un anunci de dos mòduls i un d'un, o tres d'un, sense que la fra
 ### L'etiqueta «Publicitat»
 
 Cada anunci de pagament porta la marca **«Publicitat»** dins de la peça, no a la franja: si al
-fris n'hi ha tres, les tres la porten. No és només una qüestió de disseny. La LSSI obliga que les
-comunicacions comercials siguin clarament identificables, i la deontologia periodística demana
-separar informació i publicitat, sobretot quan l'anunci va entre paràgrafs.
+fris n'hi ha tres, les tres la porten. No és només una qüestió de disseny. L'article 20 de la
+[LSSI —Llei 34/2002, d'11 de juliol, de serveis de la societat de la informació i de comerç
+electrònic](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a20)— obliga que les
+comunicacions comercials per via electrònica siguin clarament identificables com a tals, i la
+deontologia periodística demana separar informació i publicitat, sobretot quan l'anunci va entre
+paràgrafs.
 
 ### Una imatge pensada per al mòbil
 
@@ -109,5 +114,13 @@ per a les persones que hi publiquen.
 La redacció publica, atura i canvia anuncis sense dependre de ningú i sense tocar codi. L'anunciant
 té xifres reals d'impressions i clics en lloc d'una estimació. I la publicitat queda identificada
 com a tal, que és el que demana la llei i el que demana la feina ben feta.
+
+## Ho fem per a qui ho necessiti
+
+El mòdul no és exclusiu de Carrer.cat. Si publiques contingut i l'espai publicitari se't gestiona a
+mà —una altra revista de barri, un diari digital, el web d'una entitat o d'un col·lectiu—, te'l
+podem instal·lar tal com és o adaptar-lo a les teves posicions, les teves mides i la teva manera de
+treballar. Amb el mateix criteri de sempre: cap anunci dins de la plantilla, cada peça identificada
+com a publicitat i xifres reals per a qui paga. Si tens un projecte així, [parlem-ne](/ca/contacte/).
 
 → [carrer.cat](https://carrer.cat) · [Carrer.cat al portfolio](/projectes/carrer/) · [Aplicacions web a mida](/serveis/aplicacio-web/)

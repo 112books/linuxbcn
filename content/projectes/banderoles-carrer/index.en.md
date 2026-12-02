@@ -18,9 +18,10 @@ image: "banderoles-portada.png"
 
 ## The magazine sells advertising; whoever publishes it shouldn't write code
 
-Carrer is the magazine of **FAVB**, the Federation of Neighbourhood Associations of Barcelona. It
-lives in print and on the web, and like any publication it sells ad space: the front-page strip,
-the band above the headline, a box between paragraphs, the foot of the front page.
+**[Carrer](https://carrer.cat)** is the magazine of the **[FAVB](https://favb.cat)**, the
+Federation of Neighbourhood Associations of Barcelona. It lives in print and on the web, and like
+any publication it sells ad space: the front-page strip (the band of ads across the very top of the
+front page), the band above the headline, a box between paragraphs, the foot of the front page.
 
 Until recently, adding a banner meant going into the theme templates, pasting an HTML tag with the
 image and the link, and remembering to take it down when the campaign ended. One person knew how.
@@ -38,7 +39,8 @@ Three things at once:
 
 ## The solution
 
-A standard ad manager with our own layer on top. The engine is **AdRotate** (GPL): calendars,
+A standard ad manager with our own layer on top. The engine is **AdRotate**
+([a WordPress plugin for managing ads](https://wordpress.org/plugins/adrotate/), GPL): calendars,
 groups and dates. On top sits our own connector, **carrer-banderoles**, doing three jobs: deciding
 what appears in each position, speaking Catalan, and never showing code to the person publishing.
 
@@ -62,9 +64,11 @@ one-module ad can share the strip with the layout intact.
 ### The «Publicitat» label
 
 Every paid ad carries a **«Publicitat»** (advertising) mark inside the piece itself, not on the
-strip: if the strip has three, all three carry it. This isn't only a design choice. Spanish law
-(LSSI) requires commercial communications to be clearly identifiable, and journalistic ethics call
-for separating information from advertising —especially between paragraphs.
+strip: if the strip has three, all three carry it. This isn't only a design choice. Article 20 of
+[Spanish Law 34/2002 of 11 July on information society services and electronic commerce
+(LSSI)](https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758#a20) requires electronic commercial
+communications to be clearly identifiable as such, and journalistic ethics call for separating
+information from advertising —especially between paragraphs.
 
 ### An image designed for mobile
 
@@ -105,5 +109,13 @@ people who publish.
 The editorial team publishes, pauses and edits ads without depending on anyone and without touching
 code. Advertisers get real impression and click figures instead of a guess. And advertising is
 clearly labelled, which is what the law asks for and what good practice asks for.
+
+## We do it for whoever needs it
+
+The module isn't exclusive to Carrer.cat. If you publish content and your ad space is still managed
+by hand —another neighbourhood magazine, a digital outlet, a cultural organisation or a collective—
+we can install it as it is or adapt it to your positions, your sizes and the way you work. With the
+same criteria as always: no ads inside the template, every piece labelled as advertising and real
+figures for whoever is paying. If that's your project, [let's talk](/en/contacte/).
 
 → [carrer.cat](https://carrer.cat) · [Carrer.cat in the portfolio](/projectes/carrer/) · [Custom web applications](/serveis/aplicacio-web/)
