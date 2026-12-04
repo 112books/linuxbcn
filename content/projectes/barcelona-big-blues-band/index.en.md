@@ -74,6 +74,8 @@ content manager (Decap CMS).
 Catalan, Spanish and English, each with its own URL and correct
 `hreflang`.
 
+{{< gallery "bbbb-agenda.png" "bbbb-discografia.png" "bbbb-contractacio.png" "bbbb-fotos.png" "bbbb-videos.png" "bbbb-biografia.png" >}}
+
 ---
 
 ## The migration

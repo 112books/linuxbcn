@@ -73,6 +73,8 @@ continguts senzill (Decap CMS).
 **Trilingüe**
 Català, castellà i anglès, cadascun amb URL pròpia i `hreflang` correcte.
 
+{{< gallery "bbbb-agenda.png" "bbbb-discografia.png" "bbbb-contractacio.png" "bbbb-fotos.png" "bbbb-videos.png" "bbbb-biografia.png" >}}
+
 ---
 
 ## La migració
