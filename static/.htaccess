@@ -12,6 +12,8 @@ ErrorDocument 404 /ca/404.html
 
   # Set Me Free: l'app enllaça a /projectes/setmefree/ (sense idioma)
   RewriteRule ^projectes/setmefree/?$ https://linuxbcn.com/ca/projectes/setmefree/ [R=301,L]
+  # Favàritx: l'app (About.swift) enllaça a /favarix-tallafocs/
+  RewriteRule ^(favarix-tallafocs|favaritx|projectes/favaritx)/?$ https://linuxbcn.com/ca/projectes/favaritx/ [R=301,L]
 
   # Directori sense barra final → amb barra (substitueix el 301 de mod_dir, que sortia en http)
   RewriteCond %{REQUEST_FILENAME} -d
