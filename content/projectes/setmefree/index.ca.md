@@ -1,0 +1,90 @@
+---
+title: "Set Me Free — Allibera'm!"
+seo_title: "Set Me Free: allibera la memòria RAM del Mac des de la barra de menús | LinuxBCN"
+slug: "setmefree"
+weight: 5
+year: 2026
+date: 2026-12-04
+client: "LinuxBCN"
+sector: "MacOSX apps"
+description: "App lliure per a macOS que mostra la pressió de memòria, et diu qui gasta més RAM i et permet tancar programes o purgar la memòria amb un clic. Pensada per a Macs de 8 GB."
+image: "setmefree-icona.png"
+lastmod: "2026-12-04"
+draft: false
+serveis: ["cas-propi", "productivitat"]
+---
+
+## El problema
+
+Un MacBook M1 amb 8 GB de RAM va bé fins que deixa d'anar bé. Amb unes quantes pestanyes del navegador obertes, el correu, la música i un parell d'eines de desenvolupament, el Mac comença a anar lent: les finestres tarden a respondre i el ventall de colors apareix massa sovint.
+
+La solució habitual era obrir Cleaner One i esperar que acabés una anàlisi completa del sistema, només per poder alliberar la memòria. Massa estona per a una cosa que s'hauria de fer amb un sol clic.
+
+## Què és Set Me Free
+
+**Set Me Free** és una petita app que viu a la barra de menús superior del Mac. La icona és un xip amb ales, i al costat hi ha el percentatge de memòria que fas servir.
+
+![La icona de Set Me Free a la barra de menús, en taronja perquè la memòria està sota pressió](setmefree-barra.png)
+
+En fer-hi clic, s'obre un panell amb:
+
+- **La pressió de memòria** (normal, avís o crítica). És l'indicador que importa de debò. La icona també canvia de color: es veu normal quan tot va bé, taronja quan hi ha avís i vermella quan la situació és crítica.
+- **El desglossament de la RAM:** memòria de les apps, wired, comprimida, memòria cau i swap, amb els mateixos números que el Monitor d'Activitat.
+- **Qui consumeix més:** els vuit programes que gasten més memòria. Agrupa els processos auxiliars, de manera que totes les pestanyes del navegador surten en una sola línia.
+- **Un botó per tancar** cada programa, directament des del panell.
+- **Un botó per purgar** la memòria, que s'executa a l'instant, sense haver d'esperar cap anàlisi.
+- **Avisos** quan la memòria entra en pressió, i l'opció que l'app s'obri sola en iniciar sessió.
+
+Els processos sense finestra també surten amb un nom entenedor: en lloc d'un "node" genèric, veus quina eina és (per exemple, `node · @deepseek-ai/dsh`). Així saps de seguida que tens una sessió oberta a la terminal des de fa dies.
+
+![El panell de Set Me Free amb la pressió, l'ús de memòria i els programes que més consumeixen](setmefree-panell.png)
+
+## Per què no és un "netejador" més
+
+Mentre la fèiem, vam aprendre una cosa important: **a macOS, veure la RAM plena és normal.** El sistema aprofita la memòria que sobra per guardar fitxers en memòria cau, i la torna de seguida quan un programa la necessita. El que fa anar lent el Mac és la **pressió de memòria**, que arriba quan els programes necessiten més RAM de la que hi ha i el sistema ha de comprimir dades i fer servir el disc (swap).
+
+Per això Set Me Free fa dues coses:
+
+1. **Purgar** (`purge`, l'eina d'Apple) buida la memòria cau de fitxers. Ajuda en els moments justos, i és el mateix que fan, en essència, els netejadors comercials.
+2. **Mostrar qui gasta** és la solució de veritat. Sovint descobreixes que tens tres sessions d'una eina obertes des de fa una setmana, o que la Música, que no estàs escoltant, ocupa 1 GB. Tancar-les allibera molta més memòria que qualsevol purga.
+
+## Segura per disseny
+
+La condició principal era que **no es pogués perdre mai cap feina**:
+
+- Tancar un programa des del panell és exactament el mateix que fer Cmd+Q, i sempre demana confirmació. Si hi ha documents sense desar, el programa et preguntarà si els vols desar, com sempre.
+- No força mai el tancament de res i no permet tocar processos del sistema.
+- La purga només buida la memòria cau, que es pot tornar a llegir del disc.
+- No envia dades enlloc i no depèn de cap servei extern.
+
+## Com obtenir-la i instal·lar-la
+
+El codi és lliure (llicència MIT) i és a GitHub: **[github.com/112books/set-me-free](https://github.com/112books/set-me-free)**.
+
+**La manera més fàcil:** descarrega el fitxer `SetMeFree-x.y.z.zip` de la [pàgina de versions](https://github.com/112books/set-me-free/releases/latest), descomprimeix-lo i mou `SetMeFree.app` a la carpeta Aplicacions.
+
+**Des del codi:** Necessites macOS 14 o posterior. Per compilar-la, n'hi ha prou amb les eines de línia d'ordres d'Apple (`xcode-select --install`); no cal Xcode.
+
+```bash
+git clone https://github.com/112books/set-me-free.git set-me-free
+cd set-me-free
+./scripts/bundle.sh
+cp -R build/SetMeFree.app /Applications/
+open /Applications/SetMeFree.app
+```
+
+La icona apareixerà a la barra de menús. Si macOS diu que no la pot obrir, ves a **Configuració del Sistema → Privadesa i seguretat → Obrir igualment**.
+
+**Opcional:** per defecte, cada purga demana la contrasenya o Touch ID. Si vols purgar sense que te la demani, executa `./scripts/install-sudoers.sh`. Aquest script crea una regla que només permet executar `purge`.
+
+## Com desinstal·lar-la
+
+```bash
+./scripts/uninstall.sh
+```
+
+O bé a mà: clica la icona, tria **Surt** i esborra `/Applications/SetMeFree.app`. Si havies instal·lat la regla opcional, esborra-la amb `sudo rm /etc/sudoers.d/setmefree`. L'app no deixa cap altre fitxer al sistema.
+
+## Com l'hem feta
+
+Està escrita en Swift i SwiftUI, sense cap dependència externa. Llegeix la memòria directament amb les funcions del sistema (`host_statistics64`, `proc_pid_rusage`), que són les mateixes que fa servir el Monitor d'Activitat. Hem fet servir com a referència el projecte lliure [Stats](https://github.com/exelban/stats). La icona està dibuixada amb codi, i per això es veu nítida a qualsevol mida.

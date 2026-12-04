@@ -10,6 +10,9 @@ ErrorDocument 404 /ca/404.html
   RewriteCond %{HTTP_HOST} ^www\.linuxbcn\.com [NC]
   RewriteRule ^(.*)$ https://linuxbcn.com/$1 [R=301,L]
 
+  # Set Me Free: l'app enllaça a /projectes/setmefree/ (sense idioma)
+  RewriteRule ^projectes/setmefree/?$ https://linuxbcn.com/ca/projectes/setmefree/ [R=301,L]
+
   # Directori sense barra final → amb barra (substitueix el 301 de mod_dir, que sortia en http)
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_URI} !/$

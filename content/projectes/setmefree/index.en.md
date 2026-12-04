@@ -1,0 +1,90 @@
+---
+title: "Set Me Free"
+seo_title: "Set Me Free: free up your Mac's RAM from the menu bar | LinuxBCN"
+slug: "setmefree"
+weight: 5
+year: 2026
+date: 2026-12-04
+client: "LinuxBCN"
+sector: "MacOSX apps"
+description: "Free macOS app that shows memory pressure, tells you what is using your RAM, and lets you quit apps or purge memory in one click. Built for 8 GB Macs."
+image: "setmefree-icona.png"
+lastmod: "2026-12-04"
+draft: false
+serveis: ["cas-propi", "productivitat"]
+---
+
+## The problem
+
+An M1 MacBook with 8 GB of RAM works well until it doesn't. A few browser tabs, mail, music and a couple of developer tools are enough to slow it down: windows lag and the spinning wheel shows up far too often.
+
+Our usual fix was to open Cleaner One and wait for a full system scan, just to free up memory. That is far too long for something that should take one click.
+
+## What Set Me Free is
+
+**Set Me Free** is a small app that lives in the Mac's menu bar. The icon is a chip with wings, shown next to the percentage of memory in use.
+
+![The Set Me Free icon in the menu bar, orange because memory is under pressure](setmefree-barra.png)
+
+Click it and a panel opens with:
+
+- **Memory pressure** (normal, warning or critical). This is the number that really matters. The icon also changes colour: it looks normal when all is well, turns orange on warning and red when things are critical.
+- **The RAM breakdown:** app memory, wired, compressed, cached files and swap, using the same figures as Activity Monitor.
+- **What's using the most:** the eight programs using the most memory. Helper processes are grouped, so all of a browser's tabs show up as a single line.
+- **A quit button** for each program, right in the panel.
+- **A purge button** that runs instantly, with no scan to wait for.
+- **Alerts** when memory comes under pressure, and an option to open the app automatically at login.
+
+![The Set Me Free panel showing pressure, memory use and the programs using the most](setmefree-panell.png)
+
+Processes without a window also get a readable name: instead of a generic "node" you see which tool it is (for example, `node · @deepseek-ai/dsh`). So you can tell straight away that a terminal session has been open for days.
+
+## Why it isn't just another "cleaner"
+
+While building it we learned something important: **on macOS, seeing your RAM full is normal.** The system uses spare memory to cache files, and gives it back as soon as an app needs it. What slows the Mac down is **memory pressure**, which happens when programs need more RAM than there is and the system has to compress data and use the disk (swap).
+
+That is why Set Me Free does two things:
+
+1. **Purging** (`purge`, Apple's own tool) empties the file cache. It helps at the right moment, and it is essentially what commercial cleaners do.
+2. **Showing what's using memory** is the real fix. You often find you have three sessions of a tool open for a week, or that Music, which you aren't listening to, is using 1 GB. Quitting those frees far more memory than any purge.
+
+## Safe by design
+
+The main requirement was that **no work could ever be lost**:
+
+- Quitting a program from the panel is exactly the same as pressing Cmd+Q, and it always asks first. If there are unsaved documents, the program will ask whether to save them, as usual.
+- It never force-quits anything, and it can't touch system processes.
+- Purging only empties the cache, which can be read back from disk.
+- It sends no data anywhere and depends on no external service.
+
+## How to get it and install it
+
+The code is free software (MIT licence) and lives on GitHub: **[github.com/112books/set-me-free](https://github.com/112books/set-me-free)**.
+
+**The easy way:** download `SetMeFree-x.y.z.zip` from the [releases page](https://github.com/112books/set-me-free/releases/latest), unzip it and move `SetMeFree.app` to your Applications folder.
+
+**From source:** You need macOS 14 or later. To build it, Apple's command line tools are enough (`xcode-select --install`); you don't need Xcode.
+
+```bash
+git clone https://github.com/112books/set-me-free.git set-me-free
+cd set-me-free
+./scripts/bundle.sh
+cp -R build/SetMeFree.app /Applications/
+open /Applications/SetMeFree.app
+```
+
+The icon will appear in the menu bar. If macOS says it can't open the app, go to **System Settings → Privacy & Security → Open Anyway**.
+
+**Optional:** by default, each purge asks for your password or Touch ID. To purge without being asked, run `./scripts/install-sudoers.sh`. The script creates a rule that only allows running `purge`.
+
+## How to uninstall it
+
+```bash
+./scripts/uninstall.sh
+```
+
+Or by hand: click the icon, choose **Quit** and delete `/Applications/SetMeFree.app`. If you installed the optional rule, remove it with `sudo rm /etc/sudoers.d/setmefree`. The app leaves no other files on your system.
+
+## How we built it
+
+It is written in Swift and SwiftUI, with no external dependencies. It reads memory directly with the system's own functions (`host_statistics64`, `proc_pid_rusage`), the same ones Activity Monitor uses. We used the open-source project [Stats](https://github.com/exelban/stats) as a reference. The icon is drawn in code, so it stays sharp at any size.
