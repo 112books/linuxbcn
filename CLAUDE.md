@@ -1453,7 +1453,21 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 - Chrome headless continua petant en aquest entorn (`Mach rendezvous failed`): res de captures
   automàtiques; la revisió visual la fa Joan.
 
+## 48. Historial de tasques — 2026-12-04
+
+**Icona de Favàritx: mida a la fitxa i al llistat**
+
+- `layouts/projectes/single.html`: la classe del hero es genera a partir del camp
+  (`hero-image--{{ .Params.image_style }}`), així que una variant nova només necessita CSS.
+  Taro continua amb `logo` (50 %).
+- `assets/css/main.css`: variant nova `.hero-image--icon img` → `max-width: 33.333%`, centrada.
+- `content/projectes/favaritx/index.{ca,en}.md`: `image_style: "icon"` (a la fitxa, un terç)
+  i `card_image_contain: true` (a la targeta de `/projectes/`, la meitat, sense retall ni zoom).
+- Commit `037d5f4`; deploy a producció amb purga de caché i IndexNow 200 (124 URLs).
+  Verificat en viu amb `?v=`.
+- **Norma:** icones d'aplicació → `image_style: "icon"` + `card_image_contain: true`.
+
 ---
 
-*Última actualització: 2026-12-02*
+*Última actualització: 2026-12-04*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
