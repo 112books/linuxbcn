@@ -6,12 +6,12 @@ weight: 5
 year: 2026
 date: 2026-12-04
 client: "LinuxBCN"
-sector: "MacOSX apps"
+sector: "MacOSX Apps"
 description: "Tallafoc de DNS per a macOS: xifra les consultes (DNS-over-HTTPS), bloqueja 270.000 dominis de publicitat i rastreig, i es controla des de la barra de menús. Lliure, en català i sense dependències."
 image: "favaritx-logo.png"
 lastmod: "2026-12-04"
 draft: false
-serveis: ["cas-propi"]
+serveis: ["macos-app", "cas-propi"]
 ---
 
 Un projecte obert, en català i sense cap dependència externa, que fa que les consultes DNS del teu Mac surtin xifrades i que les llistes de publicitat i rastreig facin la feina. Sense App Store, sense subscripció i sense haver d'escriure contrasenyes cada dia.

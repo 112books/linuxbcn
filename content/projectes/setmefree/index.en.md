@@ -6,12 +6,12 @@ weight: 5
 year: 2026
 date: 2026-12-04
 client: "LinuxBCN"
-sector: "MacOSX apps"
+sector: "MacOSX Apps"
 description: "Free macOS app that shows memory pressure, tells you what is using your RAM, and lets you quit apps or purge memory in one click. Built for 8 GB Macs."
 image: "setmefree-icona.png"
 lastmod: "2026-12-04"
 draft: false
-serveis: ["cas-propi", "productivitat"]
+serveis: ["macos-app", "cas-propi", "productivitat"]
 ---
 
 ## The problem

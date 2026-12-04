@@ -6,12 +6,12 @@ weight: 5
 year: 2026
 date: 2026-12-04
 client: "LinuxBCN"
-sector: "MacOSX apps"
+sector: "MacOSX Apps"
 description: "DNS firewall for macOS: encrypts lookups (DNS-over-HTTPS), blocks 270,000 ad and tracking domains, and is controlled from the menu bar. Free software, no dependencies."
 image: "favaritx-logo.png"
 lastmod: "2026-12-04"
 draft: false
-serveis: ["cas-propi"]
+serveis: ["macos-app", "cas-propi"]
 ---
 
 An open project with no external dependencies that encrypts your Mac's DNS lookups and lets ad and tracking blocklists do their job. No App Store, no subscription, and no typing passwords every day.
