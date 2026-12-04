@@ -826,6 +826,11 @@ li:has(> a:only-child) a:hover {
   margin: 0 auto;
 }
 
+.hero-image--icon img {
+  max-width: 33.333%;
+  margin: 0 auto;
+}
+
 .project-content img {
   width: 100%;
   height: auto;
