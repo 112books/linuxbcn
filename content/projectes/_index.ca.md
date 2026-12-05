@@ -14,7 +14,7 @@ draft: false
 
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — big band de rhythm & blues, de WordPress a Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — contrabaixista: quatre idiomes i agenda unificada, de WordPress a Hugo
-→ [LinuxBCN.com](/projectes/linuxbcn/) — consultoria digital amb criteri
+→ [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — consultoria digital amb criteri
 → [Bratia](/projectes/bratia/) — banda de Balkan Gypsy Jazz
 → [Machiroku](/projectes/machiroku/) — restaurant japonès al centre de Barcelona
 → [Nau Bostik](/projectes/nau-bostik/) — espai cultural autogestionat: recuperació d'urgència i replantejament digital

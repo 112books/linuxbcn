@@ -182,7 +182,7 @@
 }
 </script>
 {{ end }}
-{{ if and .File (eq .File.TranslationBaseName "qui-som") }}
+{{ if strings.HasSuffix .RelPermalink "/qui-som/" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -192,7 +192,7 @@
   "alternateName": "Joan Linux",
   "jobTitle": "Consultor d'identitat digital",
   "description": "Consultor d'identitat digital amb més de 25 anys d'experiència en tecnologia, cultura i comunicació digital a Barcelona.",
-  "url": "https://linuxbcn.com/ca/qui-som/",
+  "url": "{{ .Permalink }}",
   "worksFor": { "@id": "https://linuxbcn.com/#organization" },
   "knowsLanguage": ["ca", "es", "en"],
   "knowsAbout": ["Identitat digital", "Programari lliure", "Disseny web", "Privacitat i dades", "Hugo", "Linux"],
