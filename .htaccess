@@ -10,6 +10,11 @@ ErrorDocument 404 /ca/404.html
   RewriteCond %{HTTP_HOST} ^www\.linuxbcn\.com [NC]
   RewriteRule ^(.*)$ https://linuxbcn.com/$1 [R=301,L]
 
+  # Set Me Free: l'app enllaça a /projectes/setmefree/ (sense idioma)
+  RewriteRule ^projectes/setmefree/?$ https://linuxbcn.com/ca/projectes/setmefree/ [R=301,L]
+  # Favàritx: l'app (About.swift) enllaça a /favarix-tallafocs/
+  RewriteRule ^(favarix-tallafocs|favaritx|projectes/favaritx)/?$ https://linuxbcn.com/ca/projectes/favaritx/ [R=301,L]
+
   # Directori sense barra final → amb barra (substitueix el 301 de mod_dir, que sortia en http)
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_URI} !/$
@@ -48,6 +53,16 @@ ErrorDocument 404 /ca/404.html
   RewriteRule ^ca/malditasmaquinas/?$                                                     https://linuxbcn.com/ca/projectes/malditasmaquinas/ [R=301,L,NC]
   RewriteRule ^en/malditasmaquinas/?$                                                     https://linuxbcn.com/en/projectes/malditasmaquinas/ [R=301,L,NC]
   RewriteRule ^(?:(?:clients?|content)/)?konsento/?$                                      https://linuxbcn.com/en/projectes/konsento/ [R=301,L,NC]
+
+  # Fitxes de projecte sense idioma (/projectes/<slug>/) → versió catalana, si existeix.
+  # Enllaços antics de WordPress i enllaços externs escrits sense prefix d'idioma.
+  # El projecte LinuxBCN.com viu a un slug llarg: l'antic /projectes/linuxbcn/ hi ha d'anar.
+  RewriteRule ^projectes/linuxbcn/?$    https://linuxbcn.com/ca/projectes/linuxbcn-arquitectura-sistema-digital/ [R=301,L]
+  RewriteRule ^ca/projectes/linuxbcn/?$ https://linuxbcn.com/ca/projectes/linuxbcn-arquitectura-sistema-digital/ [R=301,L]
+  RewriteRule ^en/projectes/linuxbcn/?$ https://linuxbcn.com/en/projectes/linuxbcn-arquitectura-sistema-digital/ [R=301,L]
+  RewriteCond %{REQUEST_URI} ^/projectes/([^/]+)/?$
+  RewriteCond %{DOCUMENT_ROOT}/ca/projectes/%1/index.html -f
+  RewriteRule ^projectes/([^/]+)/?$ https://linuxbcn.com/ca/projectes/$1/ [R=301,L]
 
   # Pàgines antigues conegudes de WordPress → equivalents Hugo
   RewriteRule ^qui-som/?$           https://linuxbcn.com/ca/qui-som/ [R=301,L]

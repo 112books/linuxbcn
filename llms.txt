@@ -83,6 +83,7 @@ Cada projecte té versió en anglès sota /en/projectes/ amb el mateix slug.
 ## Principis tecnològics
 
 - Programari lliure i auditable en tots els projectes
+- Contribueix al programari lliure que fa servir: traducció al català de Hugo i de Sveltia CMS
 - Cap dependència de Google Analytics, Meta Pixel ni CDNs externs no auditats
 - Analítica amb GoatCounter (privacitat per disseny)
 - Fonts self-hosted, allotjament en VPS propi (Dinahosting, Barcelona)
