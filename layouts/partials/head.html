@@ -183,6 +183,7 @@
 </script>
 {{ end }}
 {{ if strings.HasSuffix .RelPermalink "/qui-som/" }}
+{{ $ca := eq .Site.Language.Lang "ca" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -190,8 +191,8 @@
   "@id": "https://linuxbcn.com/#joan-linux",
   "name": "Joan Martínez Serres",
   "alternateName": "Joan Linux",
-  "jobTitle": "Consultor d'identitat digital",
-  "description": "Consultor d'identitat digital amb més de 25 anys d'experiència en tecnologia, cultura i comunicació digital a Barcelona.",
+  "jobTitle": "{{ cond $ca "Consultor d'identitat digital" "Digital identity consultant" }}",
+  "description": "{{ cond $ca "Consultor d'identitat digital amb més de 25 anys d'experiència en tecnologia, cultura i comunicació digital a Barcelona." "Digital identity consultant with over 25 years of experience in technology, culture and digital communication in Barcelona." }}",
   "url": "{{ .Permalink }}",
   "worksFor": { "@id": "https://linuxbcn.com/#organization" },
   "knowsLanguage": ["ca", "es", "en"],
