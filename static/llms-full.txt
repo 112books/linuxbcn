@@ -46,6 +46,8 @@ La relació no acaba amb el lliurament. LinuxBCN ofereix una bossa d'hores per a
 
 LinuxBCN treballa exclusivament amb programari lliure i auditable. No utilitza Google Analytics, Meta Pixel ni CDNs externs no auditats. L'analítica es fa amb GoatCounter, una eina de codi obert respectuosa amb la privacitat. Les fonts tipogràfiques s'allotgen al servidor propi (no a Google Fonts). El servidor de producció és un VPS propi a Dinahosting, proveïdor local barceloní.
 
+LinuxBCN no només fa servir programari lliure, hi contribueix: col·labora amb la traducció al català de Hugo i ha fet la traducció al català de Sveltia CMS, l'editor visual que fa servir als seus projectes, amb els canvis enviats al projecte original.
+
 Els formularis de contacte no depenen de backends propietaris de tercers. El compliment del RGPD i la LOPDGDD és per disseny, no com a pegat posterior. L'accessibilitat web (WCAG 2.1 AA com a mínim) és un requisit en tots els projectes, no una opció.
 
 LinuxBCN rebutja explícitament el programa Kit Digital per raons ètiques: condiciona la llibertat tecnològica dels clients i genera dependències que van en contra dels principis del projecte.
