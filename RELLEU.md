@@ -391,8 +391,10 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
   (`script-src 'self'`; JSON-LD sí que és permès).
 - **No anti-WordPress**: dir també quan WordPress encara convé.
 - WCAG 2.1 AA, `h1` únic, llenguatge inclusiu, to expert sense pedanteria, sense «ecosistema».
-- Enllaços interns al Markdown: `/projectes/slug/` sense prefix d'idioma (un render hook hi
-  afegeix `/ca/` o `/en/`).
+- Enllaços interns al Markdown: `/projectes/slug/` sense prefix d'idioma. Hugo resol el destí
+  cap a la pàgina existent i hi afegeix `/ca/` o `/en/`. **Excepció:** si el `slug` del
+  frontmatter no coincideix amb el directori, el destí no es resol i surt `<a href>` buit;
+  llavors cal `{{< relref "projectes/directori" >}}` (cas LinuxBCN.com, 2026-12-05).
 - El llistat `/projectes/` és **manual** (`content/projectes/_index.{ca,en}.md`).
 - Projecte nou: `date:` (data de producció), `perfils:` si escau, imatge via `image:`.
 - Servidor: **mai** `rsync --delete`; `www/formularis/` i `www/apps/taro/` intocables.

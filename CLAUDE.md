@@ -1501,5 +1501,34 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 
 ---
 
-*Última actualització: 2026-12-04*
+## 40. Historial de tasques — 2026-12-05
+
+**Auditoria SEO: 3 crítics arreglats i desplegats**
+
+*Person schema a `/qui-som/` (no s'emetia)*
+- Causa: en un *leaf bundle* (`content/qui-som/index.ca.md`), `.File.TranslationBaseName` val `index`, no `qui-som`; la condició `eq .File.TranslationBaseName "qui-som"` no s'activava mai.
+- `layouts/partials/head.html`: condició per `strings.HasSuffix .RelPermalink "/qui-som/"`; el `"url"` del `Person` passa de `/ca/qui-som/` fix a `{{ .Permalink }}` (la versió anglesa apuntava al català).
+
+*Enllaç mort al llistat de projectes (`<a href>` buit)*
+- `content/projectes/_index.{ca,en}.md` enllaçaven a `/projectes/linuxbcn/`; el `slug` de la fitxa és `linuxbcn-arquitectura-sistema-digital`, així que Hugo no podia resoldre el destí i emetia `<a href>` buit (HTML invàlid, ni enllaç ni 404).
+- Solució: `{{< relref "projectes/linuxbcn" >}}` → `/ca/projectes/…` i `/en/projectes/…` (respecta el subpath de staging).
+- **Descartat** un pedaç previ (`sitemap.disable` + `build.render/list: never`): treia del web una fitxa viva (200) i la seva targeta del llistat.
+
+*301 de les fitxes sense idioma*
+- `static/.htaccess`: `/projectes/linuxbcn/`, `/ca/projectes/linuxbcn/` i `/en/projectes/linuxbcn/` → slug llarg; més una regla genèrica `/projectes/<slug>/` → `/ca/projectes/<slug>/` només si la pàgina existeix (`RewriteCond %{DOCUMENT_ROOT}/ca/projectes/%1/index.html -f`). Cobreix URLs antigues de WordPress i enllaços externs sense idioma.
+
+*IndexNow*
+- La clau `ae5b2e9e405343b5b21fa81ad8b4b547` i el seu fitxer ja existien i `sync-linuxbcn.sh` l'envia després del deploy. Eliminat `static/indexnow.txt` (redundant; el protocol només accepta `/<clau>.txt`).
+
+*Verificació i deploy*
+- Build: 81 + 79 pàgines, 0 enllaços interns trencats, 0 `<a href>` buits, 0 errors JSON-LD.
+- Deploy a producció: rsync + chmod + purga de caché + IndexNow (HTTP 200, 124 URLs).
+- En viu: `/projectes/bratia/` i `/projectes/ivan-kovacevic/` → 301 a `/ca/projectes/…`; `Person` amb l'URL correcta a CA i EN; sitemap només amb el slug llarg.
+
+**Norma nova**
+- Enllaços interns al Markdown: `/seccio/slug/` sense idioma; Hugo hi afegeix el prefix sol. **Excepció:** si el `slug` difereix del directori, el destí no es resol → `{{< relref "seccio/directori" >}}`.
+
+---
+
+*Última actualització: 2026-12-05*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
