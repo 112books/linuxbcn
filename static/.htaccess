@@ -54,6 +54,16 @@ ErrorDocument 404 /ca/404.html
   RewriteRule ^en/malditasmaquinas/?$                                                     https://linuxbcn.com/en/projectes/malditasmaquinas/ [R=301,L,NC]
   RewriteRule ^(?:(?:clients?|content)/)?konsento/?$                                      https://linuxbcn.com/en/projectes/konsento/ [R=301,L,NC]
 
+  # Fitxes de projecte sense idioma (/projectes/<slug>/) → versió catalana, si existeix.
+  # Enllaços antics de WordPress i enllaços externs escrits sense prefix d'idioma.
+  # El projecte LinuxBCN.com viu a un slug llarg: l'antic /projectes/linuxbcn/ hi ha d'anar.
+  RewriteRule ^projectes/linuxbcn/?$    https://linuxbcn.com/ca/projectes/linuxbcn-arquitectura-sistema-digital/ [R=301,L]
+  RewriteRule ^ca/projectes/linuxbcn/?$ https://linuxbcn.com/ca/projectes/linuxbcn-arquitectura-sistema-digital/ [R=301,L]
+  RewriteRule ^en/projectes/linuxbcn/?$ https://linuxbcn.com/en/projectes/linuxbcn-arquitectura-sistema-digital/ [R=301,L]
+  RewriteCond %{REQUEST_URI} ^/projectes/([^/]+)/?$
+  RewriteCond %{DOCUMENT_ROOT}/ca/projectes/%1/index.html -f
+  RewriteRule ^projectes/([^/]+)/?$ https://linuxbcn.com/ca/projectes/$1/ [R=301,L]
+
   # Pàgines antigues conegudes de WordPress → equivalents Hugo
   RewriteRule ^qui-som/?$           https://linuxbcn.com/ca/qui-som/ [R=301,L]
   RewriteRule ^about/?$             https://linuxbcn.com/en/qui-som/ [R=301,L]
