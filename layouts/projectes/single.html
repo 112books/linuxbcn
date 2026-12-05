@@ -66,7 +66,9 @@
 {{ $isCA := eq .Site.Language.Lang "ca" }}
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="{{ cond $isCA "Imatge ampliada" "Enlarged image" }}" tabindex="-1">
   <button type="button" class="lightbox-close" id="lightbox-close">ESC · {{ cond $isCA "tancar" "close" }}</button>
+  <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="{{ cond $isCA "Anterior" "Previous" }}" hidden>&lsaquo;</button>
   <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" id="lightbox-img">
+  <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="{{ cond $isCA "Següent" "Next" }}" hidden>&rsaquo;</button>
 </div>
 
 <script src="{{ "js/lightbox.js" | relURL }}" defer></script>

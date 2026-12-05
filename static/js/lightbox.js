@@ -4,14 +4,31 @@
 
   var lbImg = document.getElementById('lightbox-img');
   var closeBtn = document.getElementById('lightbox-close');
+  var prevBtn = document.getElementById('lightbox-prev');
+  var nextBtn = document.getElementById('lightbox-next');
   var placeholder = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
   var isCA = (document.documentElement.lang || 'ca').indexOf('en') !== 0;
   var lastFocus = null;
 
-  function openLightbox(img) {
-    lastFocus = document.activeElement;
+  var triggers = Array.prototype.slice.call(
+    document.querySelectorAll('.project-content img, .lightbox-trigger')
+  );
+  var currentIndex = -1;
+
+  if (triggers.length > 1) {
+    if (prevBtn) prevBtn.hidden = false;
+    if (nextBtn) nextBtn.hidden = false;
+  }
+
+  function showImage(img) {
     lbImg.src = img.currentSrc || img.src;
     lbImg.alt = img.alt || '';
+  }
+
+  function openLightbox(img) {
+    lastFocus = document.activeElement;
+    currentIndex = triggers.indexOf(img);
+    showImage(img);
     lightbox.classList.add('active');
     if (closeBtn) closeBtn.focus();
     else lightbox.focus();
@@ -22,10 +39,18 @@
     lightbox.classList.remove('active');
     lbImg.src = placeholder;
     lbImg.alt = '';
+    currentIndex = -1;
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
   }
 
-  document.querySelectorAll('.project-content img, .lightbox-trigger').forEach(function (img) {
+  function goTo(delta) {
+    if (triggers.length < 2 || currentIndex < 0) return;
+    var i = (currentIndex + delta + triggers.length) % triggers.length;
+    currentIndex = i;
+    showImage(triggers[i]);
+  }
+
+  triggers.forEach(function (img) {
     if (!img.hasAttribute('tabindex')) img.setAttribute('tabindex', '0');
     img.setAttribute('role', 'button');
     img.setAttribute('aria-haspopup', 'dialog');
@@ -45,12 +70,19 @@
   });
 
   lightbox.addEventListener('click', function (e) {
-    if (closeBtn && e.target === closeBtn) return;
+    if (e.target === closeBtn) return;
+    if (e.target === prevBtn || e.target === nextBtn) return;
     closeLightbox();
   });
 
   if (closeBtn) {
     closeBtn.addEventListener('click', function () { closeLightbox(); });
+  }
+  if (prevBtn) {
+    prevBtn.addEventListener('click', function (e) { e.stopPropagation(); goTo(-1); });
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener('click', function (e) { e.stopPropagation(); goTo(1); });
   }
 
   document.addEventListener('keydown', function (e) {
@@ -60,8 +92,18 @@
       closeLightbox();
       return;
     }
+    if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      goTo(-1);
+      return;
+    }
+    if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      goTo(1);
+      return;
+    }
     if (e.key === 'Tab') {
-      var focusables = lightbox.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      var focusables = lightbox.querySelectorAll('button:not([hidden]), [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
       if (!focusables.length) {
         e.preventDefault();
         lightbox.focus();

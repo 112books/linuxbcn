@@ -1467,6 +1467,38 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   Verificat en viu amb `?v=`.
 - **Norma:** icones d'aplicació → `image_style: "icon"` + `card_image_contain: true`.
 
+## 49. Historial de tasques — 2026-12-04 (captures BBBB)
+
+**Captures de barcelonabigbluesband.com per a la galeria del projecte**
+
+- 7 captures (1600×1800) amb Chrome headless: portada, agenda, discografia, contractació,
+  fotos, vídeos, biografia. Resize a 1200 px amb `sips`.
+- Galeria `{{< gallery >}}` afegida al final de "La solució" (CA+EN) amb 6 captures
+  ordenades per rellevància comercial (agenda primer).
+- Commit `4513dbc`; deploy a producció via `linuxbcn/sync-linuxbcn.sh` opció 5;
+  IndexNow 200 (124 URLs).
+
+**Norma — captures amb animacions CSS (hero `reveal`/`hero-logo-intro`)**
+
+- La portada de BBBB té animacions `reveal` amb `animation-delay` al hero. Amb només
+  `--virtual-time-budget=6000` la captura sortia negra (hero no renderitzat, 88 KB).
+- **Cal el flag `--run-all-compositor-stages-before-draw`** + `--virtual-time-budget=15000`
+  perquè Chrome esperi que l'animació completi abans d'escriure el PNG.
+- Comanda que funciona:
+  ```
+  "$CHROME" --headless=new --disable-gpu --hide-scrollbars \
+    --window-size=1600,1800 \
+    --virtual-time-budget=15000 \
+    --run-all-compositor-stages-before-draw \
+    --screenshot="$OUT/portada.png" "https://.../ca/"
+  ```
+
+**Norma — script de deploy correcte**
+
+- Hi ha dos `sync-linuxbcn.sh`: el de l'arrel del vault (simple, sense opció 5) i el real
+  a `linuxbcn/sync-linuxbcn.sh` (amb opcions 1–5, inclosa producció via Dinahost).
+- **Per desplegar a producció: `cd linuxbcn && ./sync-linuxbcn.sh` → opció 5.**
+
 ---
 
 *Última actualització: 2026-12-04*

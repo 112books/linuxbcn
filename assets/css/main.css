@@ -934,6 +934,40 @@ li:has(> a:only-child) a:hover {
   padding: 0;
 }
 
+.lightbox-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3rem;
+  height: 3rem;
+  font-size: 2.5rem;
+  line-height: 1;
+  color: #fff;
+  opacity: 0.6;
+  cursor: pointer;
+  background: rgba(0,0,0,0.3);
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-nav:hover,
+.lightbox-nav:focus-visible {
+  opacity: 1;
+}
+
+.lightbox-prev { left: 1.5rem; }
+.lightbox-next { right: 1.5rem; }
+
+@media (max-width: 640px) {
+  .lightbox-prev { left: 0.5rem; }
+  .lightbox-next { right: 0.5rem; }
+  .lightbox-nav { width: 2.5rem; height: 2.5rem; font-size: 2rem; }
+}
+
 /* Gallery shortcode */
 .project-gallery {
   display: grid;
