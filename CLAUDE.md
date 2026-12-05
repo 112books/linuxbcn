@@ -1528,6 +1528,15 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 **Norma nova**
 - Enllaços interns al Markdown: `/seccio/slug/` sense idioma; Hugo hi afegeix el prefix sol. **Excepció:** si el `slug` difereix del directori, el destí no es resol → `{{< relref "seccio/directori" >}}`.
 
+**Sessió 2 (mateix dia) — tasques tècniques pendents**
+
+- `content/projectes/112books.eu-theme/`: era un directori buit (només `.DS_Store`, sense cap fitxer versionat; la fitxa real és `112books-theme`) → eliminat.
+- `.gitignore`: `.claude/worktrees/` → `.claude/` (tot el directori d'eines fora de git).
+- `head.html`: el JSON-LD `Person` localitza `jobTitle` i `description` amb `cond`; la pàgina anglesa ja no surt en català.
+- **Staging**: `gh-pages` republicat amb el build del 5/12 (estava aturat al 19/11). Verificat: el `relref` del llistat resol a `/linuxbcn/ca/projectes/…` i no hi ha `<a href>` buits.
+- **Contingut**: la col·laboració amb la **traducció catalana de Sveltia CMS** s'esmenta a `blog-pocallum` (CA+EN) i a `llms.txt`/`llms-full.txt`. Referència interna: issue `sveltia/sveltia-cms#866`, PRs #867 i #973 i **#1188 obert**; repo de treball `112books/sveltia-catala` (`locales/ca.yaml`).
+- Desplegat a producció (rsync + purga + IndexNow, 124 URLs). 340 blocs JSON-LD amb 0 errors i 0 enllaços interns trencats al build.
+
 ---
 
 *Última actualització: 2026-12-05*
