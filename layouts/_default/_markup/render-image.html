@@ -1,0 +1,25 @@
+{{- /* Render hook per a imatges Markdown inline (![alt](fitxer.png)).
+     Serveix els recursos del page bundle com a WebP responsiu amb dimensions
+     explícites: sense això es publicaven els PNG originals (fins a 3 MB) sense
+     width/height i el navegador no podia reservar l'espai (CLS) ni triar mida.
+
+     Fallback: qualsevol imatge que no sigui un recurs processable (URL externa,
+     fitxer de /static, SVG…) es deixa com abans. */ -}}
+{{- $dest := .Destination -}}
+{{- $alt := .Text -}}
+{{- $img := .Page.Resources.GetMatch $dest -}}
+{{- if and $img (in (slice "jpeg" "png" "gif" "webp" "tiff" "bmp") $img.MediaType.SubType) -}}
+  {{- $w1 := $img.Resize "400x webp" -}}
+  {{- $w2 := $img.Resize "800x webp" -}}
+  {{- $w3 := $img.Resize "1400x webp" -}}
+  <img src="{{ $w2.RelPermalink }}"
+       srcset="{{ $w1.RelPermalink }} 400w, {{ $w2.RelPermalink }} 800w, {{ $w3.RelPermalink }} 1400w"
+       sizes="(max-width: 860px) 100vw, 800px"
+       alt="{{ $alt }}"
+       width="{{ $w2.Width }}" height="{{ $w2.Height }}"
+       loading="lazy" decoding="async">
+{{- else -}}
+  {{- $src := $dest -}}
+  {{- if not (hasPrefix $dest "http") -}}{{- $src = $dest | relURL -}}{{- end -}}
+  <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+{{- end -}}
