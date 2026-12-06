@@ -24,7 +24,7 @@
 | Què | Estat |
 |---|---|
 | Darrer commit | `perf: imatges Markdown com a WebP responsiu amb dimensions` (`dc6daac`) |
-| Producció | ✅ desplegada i verificada en línia (2026-12-05): metadescripcions, contrast dels camps, icona 404 corregida. IndexNow 200 (124 URLs). **Pendent de desplegar:** `272de1c` i `dc6daac` (6/12) |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-06**): enllaços externs corregits (positivador, 40anysblues) i imatges WebP responsives. rsync + purga + **IndexNow 200 (124 URLs)**. Verificat amb `?v=`: fitxes 200, imatges `.webp` 200 |
 | Staging | ✅ al dia (2026-12-06): `gh-pages` `0dbd928` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
@@ -64,7 +64,15 @@
   `blog.pocallum.cat`, vàlid **fins al 2027-02-21**, amb la cadena verificada (return code 0) i
   el lloc responent 200. La data del 22/12 és història.
 
-**Pendent de desplegar:** `272de1c` + `dc6daac` + aquest traspàs.
+**Deploy (2026-12-06, fet)**
+
+- `echo 5 | ./sync-linuxbcn.sh`: push `9e89ccf..8f92dc9`, build producció (429 imatges
+  processades), rsync a Dinahosting, purga de caché i **IndexNow HTTP 200 (124 URLs)**.
+- Únic avís de l'rsync: `failed to modify permissions on …/www/.` — és el docroot mateix (no
+  propietat del compte `linuxbcn0`); l'opció `--ignore-errors` el deixa passar i no afecta res.
+- Verificat en viu (amb `?v=`): `app-positivador` sense l'enllaç mort, `40anysblues` → `/projecte/#numeros`
+  (CA i EN), fitxa de Bratia amb `.webp` (hero 56 KB, abans 3,2 MB), 7 pàgines de mostra a 200 i
+  124 URLs al sitemap CA+EN.
 
 ### Sessió — 2026-12-02 (DeepSeek)
 

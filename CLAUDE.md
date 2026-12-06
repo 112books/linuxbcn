@@ -1591,6 +1591,16 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   2026-11-23 al **2027-02-21**; cadena verificada (return code 0) i HTTP 200. Surt de la llista de
   venciments.
 
+**Deploy i verificació en línia**
+
+- `echo 5 | ./sync-linuxbcn.sh` → push `9e89ccf..8f92dc9`, build, rsync, purga de caché i
+  **IndexNow HTTP 200 (124 URLs)**.
+- Verificat en viu amb `?v=`: `app-positivador` sense l'enllaç mort; `40anysblues` → 
+  `/projecte/#numeros` (CA i EN); Bratia amb `.webp` (hero 56 KB, abans 3,2 MB); 7 pàgines de
+  mostra a 200; 124 URLs al sitemap.
+- Avís inofensiu de l'rsync: `failed to modify permissions on …/www/.` (el docroot no és del
+  compte `linuxbcn0`); `--ignore-errors` el tolera.
+
 **Correcció de documentació**
 
 - `RELLEU.md` deia que el llistat `/projectes/` és manual. La **graella** surt de `.Pages`
