@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-02** (DeepSeek: projecte nou «Banderoles a Carrer.cat», shortcode CTA i bug global de tipografia a la prosa).
+> Última actualització: **2026-12-06** (DeepSeek: enllaços externs auditats, imatges Markdown en WebP responsiu, certificat de blog.pocallum.cat verificat).
 
 ---
 
@@ -23,12 +23,48 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `style: bloc CTA amb titol a dins i filet de 8px` (`46f2c98`) |
-| Producció | ✅ desplegada i verificada en línia (2026-12-02): projecte `banderoles-carrer` (CA+EN), bloc CTA i fix de tipografia. IndexNow 200 (120 URLs) |
-| Staging | ✅ al dia (2026-12-02): `gh-pages` `02c86e8` (build `--environment staging`, `noindex`) |
-| Projectes al portfolio | 24 targetes a `/projectes/` (graella per `date`) — la primera, `banderoles-carrer` (2026-12-01) |
+| Darrer commit | `perf: imatges Markdown com a WebP responsiu amb dimensions` (`dc6daac`) |
+| Producció | ✅ desplegada i verificada en línia (2026-12-05): metadescripcions, contrast dels camps, icona 404 corregida. IndexNow 200 (124 URLs). **Pendent de desplegar:** `272de1c` i `dc6daac` (6/12) |
+| Staging | ✅ al dia (2026-12-06): `gh-pages` `0dbd928` (build `--environment staging`, `noindex`) |
+| Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-06 (DeepSeek)
+
+**Enllaços externs auditats (55 URLs del build)**
+
+- 54 de 55 → 200. Dues troballes reals, totes dues corregides (`272de1c`):
+  - `github.com/112books/positivitzat` → 404. El repositori no existeix (ni a GitHub ni a
+    Codeberg; tampoc n'hi ha cap amb un nom semblant). Treta la línia «Repositori públic» de la
+    fitxa `app-positivador` (CA+EN). **Si Joan el torna a publicar, es restaura.**
+  - `40anysblues.112books.eu/estadistiques/` → 404: el web nou (1/12) no té aquesta pàgina; les
+    xifres són a `/projecte/#numeros`. Canviada l'adreça i l'etiqueta («El projecte en números»).
+- `www.goatcounter.com` no resol **en aquesta màquina**: el DNS local (127.0.0.1) bloqueja els
+  dominis de GoatCounter (també `gc.zgo.at` i `linuxbcn.goatcounter.com`). Per DoH resol bé
+  (65.21.71.180). És un bloqueig local, no un enllaç trencat — però vol dir que des d'aquí no es
+  pot verificar el comptador.
+
+**Imatges Markdown inline → WebP responsiu**
+
+- Les 98 imatges inline de les fitxes (`![alt](fitxer.png)`) es publicaven com l'original:
+  48,9 MB en total, sense `width`/`height` (CLS) i sense variants de mida. La fitxa de Bratia
+  servia dues captures de 3,2 MB.
+- `layouts/_default/_markup/render-image.html` (nou): resol el recurs del page bundle i serveix
+  WebP a 400/800/1400 w amb dimensions, `loading=lazy` i `decoding=async`. URL externa, fitxer
+  de `/static` o SVG → comportament anterior.
+- Build: 282 → 429 imatges processades. Bratia: ~10 MB → 0,69 MB. Pàgina més pesada ara:
+  1,16 MB (`112books-theme`). `dc6daac`.
+- Verificació del build: 340 blocs JSON-LD amb 0 errors, 3350 referències internes
+  (`href`+`src`+`srcset`) amb 0 trencades, 64 pàgines CA i 64 EN amb paritat total de slugs.
+
+**Certificat de blog.pocallum.cat — ja no és un venciment**
+
+- El certificat actual és de Let's Encrypt (YR1) per a `pocallum.cat`, `www.pocallum.cat` i
+  `blog.pocallum.cat`, vàlid **fins al 2027-02-21**, amb la cadena verificada (return code 0) i
+  el lloc responent 200. La data del 22/12 és història.
+
+**Pendent de desplegar:** `272de1c` + `dc6daac` + aquest traspàs.
 
 ### Sessió — 2026-12-02 (DeepSeek)
 
@@ -371,14 +407,15 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
    en van sortir (A+B+C del 27/11) ja estan desplegades; caldrà tornar a mirar-ho d'aquí a 3–4
    setmanes per veure si les posicions es mouen.
 2. **Extern (només Joan):** Google Business Profile, backlinks dels clients migrats, unificar els
-   correus `joan@` i `hola@`, esborrar el token vell de GoatCounter, certificat de
-   `blog.pocallum.cat` (caduca el **22/12**) i captura de `votacio-public` (l'app s'obre l'**1/12**).
-3. **Staging:** el `gh-pages` encara serveix el build del 19/11. Si es vol al dia, opció 4 del
-   `sync-linuxbcn.sh`.
-4. **Opcional (neteja):** els directoris `content/projectes/App-positivador`,
-   `LinuxBCN-Analytics-for-GoatCounter` i `112books.eu-theme` no compleixen la convenció de
-   noms (minúscules, sense punts). Els slugs del frontmatter ja són correctes, així que és només
-   renombrar carpetes.
+   correus `joan@` i `hola@`, esborrar el token vell de GoatCounter i captura de `votacio-public`
+   (l'app va obrir l'**1/12**). ~~Certificat de `blog.pocallum.cat` (22/12)~~ → **resolt**: vàlid
+   fins al 2027-02-21.
+3. **Staging:** al dia (`gh-pages` `0dbd928`, build del 6/12). Ordre quan es toqui res:
+   build staging → opció 4 → build producció → opció 5.
+4. **Opcional (neteja):** ~~bundles amb majúscules o punts~~ → **fet** (`app-positivador`,
+   `linuxbcn-analytics-for-goatcounter`). Queda: `featured: true` al frontmatter és metadata
+   morta (la plantilla ja no en fa res visible i el CSS només té regles neutres) — es pot treure
+   o deixar-ho.
 5. ~~Deploy de les guies / fase 1b / llista de destacats CA-EN~~ — **FETS** (2026-11-19 i 2026-11-27).
 
 ---
@@ -395,7 +432,11 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
   cap a la pàgina existent i hi afegeix `/ca/` o `/en/`. **Excepció:** si el `slug` del
   frontmatter no coincideix amb el directori, el destí no es resol i surt `<a href>` buit;
   llavors cal `{{< relref "projectes/directori" >}}` (cas LinuxBCN.com, 2026-12-05).
-- El llistat `/projectes/` és **manual** (`content/projectes/_index.{ca,en}.md`).
+- La **graella** de `/projectes/` surt automàticament de `.Pages` (ordre `date` desc, empats per
+  `weight`): una fitxa nova hi apareix sola. El que és **manual** és el text i les llistes de
+  destacats de `content/projectes/_index.{ca,en}.md` (verificat el 2026-12-06: 35 fitxes = 35 targetes).
+- Imatges en Markdown: `![alt](fitxer.png)` dins d'un page bundle → el render hook les serveix en
+  WebP responsiu amb dimensions. **No** cal shortcode per a imatges d'un bundle.
 - Projecte nou: `date:` (data de producció), `perfils:` si escau, imatge via `image:`.
 - Servidor: **mai** `rsync --delete`; `www/formularis/` i `www/apps/taro/` intocables.
 - Secrets mai al repo.
@@ -441,10 +482,12 @@ Resultat esperat a 2026-11-18: `blocs 233 errors 0`.
 
 ## 7. Altres pendents (no bloquegen la fase 2)
 
-- `votacio-public`: captura (l'app s'obre l'1/12/2026).
-- blog.pocallum.cat: certificat SSL caduca el **2026-12-22** (renovació manual).
+- `votacio-public`: captura (l'app va obrir l'1/12/2026).
+- ~~blog.pocallum.cat: certificat SSL caduca el 2026-12-22~~ — **RESOLT** (6/12): vàlid fins al
+  2027-02-21, cadena verificada.
 - Externs: Google Business Profile, backlinks dels clients migrats, Softcatalà.
-- Staging: `gh-pages` desfasat respecte de `main` (build del 19/11).
-- Opcional: renombrar els bundles amb majúscules o punts (`App-positivador`,
-  `LinuxBCN-Analytics-for-GoatCounter`, `112books.eu-theme`) a la convenció de noms.
+- ~~Staging desfasat~~ — **RESOLT**: `gh-pages` al dia (build del 6/12).
+- ~~Renombrar bundles amb majúscules o punts~~ — **FET**.
+- Fitxa `app-positivador`: sense enllaç al repositori (tret el 6/12; el repo no existeix). Si es
+  publica el codi, tornar-hi la línia.
 - ~~Fase 1b, guia de bandes i llista de destacats CA/EN~~ — **FETS** (2026-11-19 i 2026-11-27).

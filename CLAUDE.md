@@ -1548,7 +1548,56 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 - Desplegat a producció i verificat (metadescripcions, CSS nou, icona 200, IndexNow 124 URLs).
 - Nota: la imatge de la 404 té `alt` buit **de manera intencionada** (va dins d'un contenidor `aria-hidden`); no s'ha tocat.
 
+## 50. Historial de tasques — 2026-12-06
+
+**Enllaços externs auditats (55 URLs del build)**
+
+- 54/55 → 200. Dues troballes reals (`fix: dos enllaços externs trencats al portfolio`, `272de1c`):
+  - `github.com/112books/positivitzat` → **404**. El repositori no existeix (ni a GitHub — on la
+    llista de repos de `112books` no en té cap de semblant — ni a Codeberg). Treta la línia
+    «Repositori públic — llicència MIT» de `app-positivador` (CA+EN). Queda pendent decidir si es
+    publica el codi de la versió base.
+  - `40anysblues.112books.eu/estadistiques/` → **404**: el web nou (redisseny de l'1/12) no té
+    aquesta pàgina. Les xifres viuen a `/projecte/#numeros` («El Projecte en Números»). Canviada
+    l'adreça i l'etiqueta a la fitxa CA+EN.
+- `www.goatcounter.com` no resol **en aquesta màquina** (DNS local 127.0.0.1 bloqueja els dominis
+  de GoatCounter: també `gc.zgo.at` i `linuxbcn.goatcounter.com`). Per DoH resol a 65.21.71.180:
+  el web està bé, però des d'aquí no es pot verificar el comptador ni el dashboard.
+
+**Imatges Markdown → WebP responsiu (render hook)**
+
+- Diagnosi: les 98 imatges inline de les fitxes (`![alt](fitxer.png)`) es publicaven com l'original.
+  48,9 MB en total, cap `width`/`height` (CLS) i cap mida alternativa. Bratia servia dues captures
+  de 3,2 MB cadascuna.
+- `layouts/_default/_markup/render-image.html` (**nou**): `.Page.Resources.GetMatch` → WebP a
+  400/800/1400 w, `sizes`, dimensions explícites, `loading="lazy"` i `decoding="async"`. Fallback
+  intacte per a URL externa, fitxer de `/static` i SVG (Hugo no processa SVG).
+- Resultat: 282 → **429** imatges processades al build. Bratia: ~10 MB → 0,69 MB. Pàgina més
+  pesada ara: 1,16 MB (`112books-theme`). Commit `dc6daac`.
+- **Norma:** una imatge dins d'un page bundle es posa en Markdown normal; el hook ja la processa.
+  No cal cap shortcode.
+
+**Verificació del build (producció)**
+
+- 81 pàgines CA + 79 EN, 340 blocs JSON-LD amb **0 errors**, 3350 referències internes
+  (`href`+`src`+`srcset`) amb **0 trencades**, 3.350/3.350 resoltes.
+- Paritat CA/EN: 64 pàgines per idioma, mateixos slugs.
+- `featured: true` al frontmatter és metadata morta: la plantilla i el CSS ja no en fan res
+  visible (`grid-column: unset`, `aspect-ratio: unset`). Es pot treure quan es vulgui.
+
+**Certificat de blog.pocallum.cat — verificat, no cal fer res**
+
+- Let's Encrypt (YR1), SAN `pocallum.cat`, `www.pocallum.cat`, `blog.pocallum.cat`; vàlid del
+  2026-11-23 al **2027-02-21**; cadena verificada (return code 0) i HTTP 200. Surt de la llista de
+  venciments.
+
+**Correcció de documentació**
+
+- `RELLEU.md` deia que el llistat `/projectes/` és manual. La **graella** surt de `.Pages`
+  (automàtica, `date` desc); el que és manual són els textos i els destacats de
+  `_index.{ca,en}.md`. Verificat: 35 fitxes = 35 targetes.
+
 ---
 
-*Última actualització: 2026-12-05*
+*Última actualització: 2026-12-06*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
