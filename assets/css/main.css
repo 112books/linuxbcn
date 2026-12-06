@@ -78,6 +78,8 @@
   --accent-faint:#fef0e6;
   --accent-faint-2: #fbe3d2;
   --border:      #ddddd8;
+  /* Vora de camps de formulari: WCAG 1.4.11 exigeix 3:1 amb el fons blanc */
+  --field-border:#8c8c85;
   --mono:        'IBM Plex Mono', monospace;
   --sans:        'IBM Plex Sans', sans-serif;
   --display:     'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -1449,6 +1451,16 @@ footer a:hover {
   color: var(--accent-text);
 }
 
+/* Mòbil: els noms llargs (ex. «Ajuntament de Sant Adrià del Besòs») no cabien
+   en una línia i desbordaven el viewport a 375 px. */
+@media (max-width: 540px) {
+  .client-tag {
+    white-space: normal;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+
 /* =====================
    CONTACTE
    ===================== */
@@ -1529,7 +1541,7 @@ footer a:hover {
   flex-direction: column;
   gap: 0.4rem;
   padding: 1.2rem 1.1rem;
-  border: 1.5px solid var(--border);
+  border: 1.5px solid var(--field-border);
   background: #fff;
   transition: border-color 0.18s, background 0.18s, color 0.18s;
   height: 100%;
@@ -1684,7 +1696,7 @@ footer a:hover {
 .form-textarea {
   width: 100%;
   background: #fff;
-  border: 1.5px solid var(--border);
+  border: 1.5px solid var(--field-border);
   padding: 0.75rem 0.9rem;
   font-family: var(--sans);
   font-size: 0.95rem;
