@@ -69,4 +69,4 @@ without extra infrastructure, and that transforms historical documentation into 
 {{< gallery "40anysblues-fitxa.png" "Musician profile: biography, discography, formations" "40anysblues-bands.png" "Formations grid navigable by taxonomy" >}}
 
 → [40anysblues.112books.eu](https://40anysblues.112books.eu)
-→ [Public statistics](https://40anysblues.112books.eu/estadistiques/)
+→ [The project in numbers](https://40anysblues.112books.eu/projecte/#numeros)

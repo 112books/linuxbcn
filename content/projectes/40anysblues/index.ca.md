@@ -75,4 +75,4 @@ sense infraestructura extra, i que transforma la documentació històrica en nav
 {{< gallery "40anysblues-fitxa.png" "Fitxa de músic: biografia, discografia, formacions" "40anysblues-bands.png" "Grid de formacions navegable per taxonomia" >}}
 
 → [40anysblues.112books.eu](https://40anysblues.112books.eu)
-→ [Estadístiques públiques](https://40anysblues.112books.eu/estadistiques/)
+→ [El projecte en números](https://40anysblues.112books.eu/projecte/#numeros)
