@@ -1,5 +1,10 @@
-<img 
-  src="{{ .Get "src" }}" 
+{{- /* Imatge en línia que resol recursos del page bundle.
+     Sense això, un src relatiu (p. ex. "icona.png") dona 404 a les pàgines
+     traduïdes: Hugo només publica els recursos sota l'URL de l'idioma per defecte. */ -}}
+{{- $src := .Get "src" -}}
+{{- with .Page.Resources.GetMatch $src -}}{{- $src = .RelPermalink -}}{{- end -}}
+<img
+  src="{{ $src }}"
   class="{{ .Get "class" }}"
   alt="{{ .Get "alt" }}"
 />

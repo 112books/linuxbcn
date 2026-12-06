@@ -93,7 +93,7 @@ As of v1.2.6, filters are unified: the **Pages** tab and **Sections** block use 
 
 ## Open source · Approved by WordPress.org
 
-<img src="icon-linuxbcn-analytics.png" alt="LinuxBCN Analytics for GoatCounter plugin icon" class="plugin-icon">
+{{< img src="icon-linuxbcn-analytics.png" alt="LinuxBCN Analytics for GoatCounter plugin icon" class="plugin-icon" >}}
 
 The plugin is **GPL-2.0**, approved and published by [linuxbcn](https://profiles.wordpress.org/linuxbcn/) in the official WordPress.org plugin directory:
 

@@ -93,7 +93,7 @@ A partir de la v1.2.6 els filtres s'han unificat: la pestanya **Pàgines** i el 
 
 ## Codi obert · Aprovat per WordPress.org
 
-<img src="icon-linuxbcn-analytics.png" alt="Icona del plugin LinuxBCN Analytics for GoatCounter" class="plugin-icon">
+{{< img src="icon-linuxbcn-analytics.png" alt="Icona del plugin LinuxBCN Analytics for GoatCounter" class="plugin-icon" >}}
 
 El plugin és **GPL-2.0**, aprovat i publicat per [linuxbcn](https://profiles.wordpress.org/linuxbcn/) al directori oficial de WordPress.org:
 
