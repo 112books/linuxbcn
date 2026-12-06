@@ -9,7 +9,7 @@ client: "neighbourhood magazine"
 sector: "comunicació"
 perfils: ["collectius"]
 featured: false
-description: "Ad banner module for Carrer.cat: the editorial team publishes and pauses advertising from the web, with no code, a self-promotion fallback, a «Publicitat» label and a cookie-free view and click counter."
+description: "Ad banner module for Carrer.cat: the editorial team publishes and pauses ads from the web, with no code, a «Publicitat» label and a cookie-free counter."
 lastmod: "2026-12-02"
 draft: false
 serveis: ["aplicacio-web", "plataforma-editorial"]
