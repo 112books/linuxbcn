@@ -1537,6 +1537,17 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 - **Contingut**: la col·laboració amb la **traducció catalana de Sveltia CMS** s'esmenta a `blog-pocallum` (CA+EN) i a `llms.txt`/`llms-full.txt`. Referència interna: issue `sveltia/sveltia-cms#866`, PRs #867 i #973 i **#1188 obert**; repo de treball `112books/sveltia-catala` (`locales/ca.yaml`).
 - Desplegat a producció (rsync + purga + IndexNow, 124 URLs). 340 blocs JSON-LD amb 0 errors i 0 enllaços interns trencats al build.
 
+**Sessió 3 (mateix dia) — tasques autònomes d'auditoria**
+
+- **Metadescripcions**: 5 fitxes passaven de 160 caràcters (`banderoles-carrer` CA 198 / EN 202, `favaritx` CA 197 / EN 167, `setmefree` CA 171) → escurçades a 134–156.
+- **Responsive** (Chrome headless + comprovador d'overflow per iframe mateix origen, a 375/420/540/768/1440 px): a 375 px els `.client-tag` amb `white-space: nowrap` desbordaven el viewport (scrollWidth 400; cas «Ajuntament de Sant Adrià del Besòs») → regla mòbil a 540 px amb salt de línia.
+- **Contrast WCAG 1.4.11**: les vores dels camps (`--border` #ddd = 1,36:1) no arribaven a 3:1 → nova variable `--field-border` (#8c8c85 = 3,38:1) a `.form-input`, `.form-textarea` i `.opcio-inner`.
+- **Enllaços i redireccions**: 124/124 URLs del sitemap → 200 i cap redirecció; cadenes d'1 salt (projectes, `/clients/<slug>/`, www, http, `/es/`, `/tags/`, `/AAAA/MM/…`).
+- **JSON-LD**: 340 blocs, 0 errors; auditoria semàntica per tipus. Única troballa: referències `Person` amb només `@id` a les guies (patró vàlid).
+- **Bug real corregit**: la fitxa EN de `linuxbcn-analytics-for-goatcounter` demanava `icon-linuxbcn-analytics.png` en relatiu → 404, perquè Hugo publica els recursos del bundle només sota l'URL de l'idioma per defecte. `layouts/shortcodes/img.html` ara resol `.Page.Resources.GetMatch`; les dues fitxes l'utilitzen.
+- Desplegat a producció i verificat (metadescripcions, CSS nou, icona 200, IndexNow 124 URLs).
+- Nota: la imatge de la 404 té `alt` buit **de manera intencionada** (va dins d'un contenidor `aria-hidden`); no s'ha tocat.
+
 ---
 
 *Última actualització: 2026-12-05*
