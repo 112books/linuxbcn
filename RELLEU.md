@@ -66,9 +66,15 @@ servei de tercers ni galetes.
   nou (script clàssic, global `Analytics`) amb camins `/estenop/` i `/estenop/pro-activat`;
   `app.js` l'engega a `init()` i a l'activació de llicència (només si no ho estava ja).
 - **Verificat**: hit de `/estenop` registrat a GoatCounter amb referer d'Estenop.
-- **Pendent (cal Joan):** `cd ~/Documents/Obsidian/apps/estenop && git pull && vercel --prod`.
-  Estenop **no** es desplega amb el push: viu a Vercel (només té un `CNAME` de quan era a GitHub
-  Pages, sense efecte). El projecte ja està enllaçat (`.vercel/project.json`, `estenop`).
+- **Desplegat el 2026-12-07** a Vercel: `estenop.linuxbcn.com/js/analytics.js` ja respon 200 i
+  el comptador compta. Viu a Vercel (el `CNAME` del repo és un record de quan era a GitHub Pages).
+- **⚠️ Trampa de Vercel descoberta:** desplegar amb el `.git` present dona l'estat **`Blocked`**
+  (no «Building» etern): Vercel lliga el deployment al commit i al pla Hobby bloqueja els
+  deployments si l'autor del commit no és col·laborador del projecte. Els meus commits signats
+  `Joan Martínez Serres <joan@linuxbcn.com>` queden bloquejats.
+  **Solució (verificada):** desplegar sense metadades de git —
+  `mv .git .git-off && vercel --prod && mv .git-off .git`. La vinculació amb el projecte es manté
+  per `.vercel/project.json`.
 
 **Lliçons operatives**
 

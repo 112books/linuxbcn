@@ -1644,9 +1644,15 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   (script clàssic, global `Analytics`, sense build) amb `/estenop/` i `/estenop/pro-activat`;
   `app.js` l'engega a `init()` i en activar llicència (només si no ho estava ja).
 - **Verificat**: hit de `/estenop` a GoatCounter.
-- **Pendent:** `cd ~/Documents/Obsidian/apps/estenop && git pull && vercel --prod`. Estenop **no**
-  es publica amb el push: és a Vercel (el `CNAME` del repo és un record de quan era a GitHub Pages).
-  Projecte enllaçat a `.vercel/project.json` (`estenop`).
+- **Desplegat a Vercel el 2026-12-07**: `estenop.linuxbcn.com/js/analytics.js` → 200 i el comptador
+  en marxa. Estenop **no** es publica amb el push (viu a Vercel; el `CNAME` del repo és un record de
+  quan era a GitHub Pages).
+- **⚠️ Vercel + pla Hobby = `Blocked`:** si es desplega amb el `.git` present, Vercel lliga el
+  deployment al commit i **bloqueja** els deployments si l'autor del commit no té accés de
+  col·laborador al projecte (els meus commits signats `joan@linuxbcn.com` hi queden bloquejats).
+  L'estat es veu com `Blocked`, no pas «Building etern».
+  **Solució verificada:** `mv .git .git-off && vercel --prod && mv .git-off .git` — sense `.git` no
+  hi ha metadades de commit i el deployment passa; la vinculació es conserva per `.vercel/project.json`.
 
 **Lliçons operatives**
 
