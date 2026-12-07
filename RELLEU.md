@@ -40,10 +40,19 @@
     fitxa `app-positivador` (CA+EN). **Si Joan el torna a publicar, es restaura.**
   - `40anysblues.112books.eu/estadistiques/` → 404: el web nou (1/12) no té aquesta pàgina; les
     xifres són a `/projecte/#numeros`. Canviada l'adreça i l'etiqueta («El projecte en números»).
-- `www.goatcounter.com` no resol **en aquesta màquina**: el DNS local (127.0.0.1) bloqueja els
-  dominis de GoatCounter (també `gc.zgo.at` i `linuxbcn.goatcounter.com`). Per DoH resol bé
-  (65.21.71.180). És un bloqueig local, no un enllaç trencat — però vol dir que des d'aquí no es
-  pot verificar el comptador.
+- `www.goatcounter.com` no resolia **en aquesta màquina**: el DNS local és **Favaritx**
+  (`com.favaritx.dnsd`, `/usr/local/etc/favaritx`) amb les llistes `1hosts-lite` i
+  `stevenblack`; `1hosts-lite` té `0.0.0.0 goatcounter.com` i `0.0.0.0 gc.zgo.at`.
+  **Resolt** amb tres regles `allow` (`goatcounter.com`, `gc.zgo.at`, `zgo.at`), desades a
+  `settings.json`. Ara `www`, `linuxbcn.goatcounter.com`, `gc.zgo.at` i `zgo.at` → 200.
+  *Com:* `curl -X POST -H "Authorization: Bearer $(cat /usr/local/etc/favaritx/api-token)"
+  -d '{"action":"allow","domain":"…"}' http://127.0.0.1:8471/api/rules` (l'API no necessita root;
+  editar `settings.json` sí). Els canvis es veuen de seguida quan expira la caché negativa de
+  mDNSResponder (~1 min).
+- Matís important: **la recollida de visites no depenia d'això**. El web fa servir el comptador
+  first-party (`data-goatcounter=https://linuxbcn.com/v/index.php` + `/js/m.js`), i el servidor
+  no té el blocador. El bloqueig només afectava obrir goatcounter.com des d'aquest Mac i el
+  `gc.zgo.at` que fan servir altres webs propis (llumatics, blog de Pocallum).
 
 **Imatges Markdown inline → WebP responsiu**
 

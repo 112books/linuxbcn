@@ -1560,9 +1560,17 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   - `40anysblues.112books.eu/estadistiques/` → **404**: el web nou (redisseny de l'1/12) no té
     aquesta pàgina. Les xifres viuen a `/projecte/#numeros` («El Projecte en Números»). Canviada
     l'adreça i l'etiqueta a la fitxa CA+EN.
-- `www.goatcounter.com` no resol **en aquesta màquina** (DNS local 127.0.0.1 bloqueja els dominis
-  de GoatCounter: també `gc.zgo.at` i `linuxbcn.goatcounter.com`). Per DoH resol a 65.21.71.180:
-  el web està bé, però des d'aquí no es pot verificar el comptador ni el dashboard.
+- `www.goatcounter.com` no resolia **en aquesta màquina**: el DNS local és **Favaritx**
+  (`com.favaritx.dnsd`, config a `/usr/local/etc/favaritx`, llistes `1hosts-lite` + `stevenblack`);
+  `1hosts-lite` bloqueja `goatcounter.com` i `gc.zgo.at`. **Resolt** amb tres regles `allow` a
+  Favaritx (`goatcounter.com`, `gc.zgo.at`, `zgo.at`): ara `www`, `linuxbcn.goatcounter.com`,
+  `gc.zgo.at` i `zgo.at` responen 200. *Com fer-ho en una altra ocasió:*
+  `curl -X POST -H "Authorization: Bearer $(cat /usr/local/etc/favaritx/api-token)"
+  -d '{"action":"allow","domain":"…"}' http://127.0.0.1:8471/api/rules` (l'API no demana root).
+- **Matís:** la recollida de visites no depèn del blocador. El web fa servir el comptador
+  first-party (`data-goatcounter=https://linuxbcn.com/v/index.php` + `/js/m.js`) i el servidor no
+  té Favaritx. El bloqueig només afectava obrir goatcounter.com des del Mac i el `gc.zgo.at`
+  d'altres webs propis.
 
 **Imatges Markdown → WebP responsiu (render hook)**
 
