@@ -23,7 +23,7 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `feat: el comptador accepta les visites de l'app Positivador` (`0b2bb2f`) |
+| Darrer commit | `feat: el comptador accepta tambe les visites d Estenop` (`e70b9c2`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-07**): llista de hosts del comptador ampliada per a l'app Positivador; abans, 6/12: enllaços externs corregits i imatges WebP responsives. rsync + purga + **IndexNow 200 (124 URLs)** |
 | Staging | ✅ al dia (2026-12-06): `gh-pages` `0dbd928` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
@@ -57,6 +57,18 @@ servei de tercers ni galetes.
 - **Per comprovar de veritat** que compta: obrir l'app des d'un mòbil i, al cap d'uns minuts,
   mirar GoatCounter → camins → `/positivador`. Des de l'agent no es pot: Chrome headless no
   funciona en aquest sandbox (crashpad: *Operation not permitted*, `--dump-dom` torna 0 bytes).
+
+**Comptador per a Estenop (mateix patró)**
+
+- **Servidor** (`static/v/index.php`, commit `e70b9c2`, desplegat): `HOSTS_PERMESOS` inclou també
+  `estenop.linuxbcn.com` i `112books.github.io`.
+- **App** (repo públic MIT `112books/estenop`, branca **`master`**, commit `8a16f14`): `js/analytics.js`
+  nou (script clàssic, global `Analytics`) amb camins `/estenop/` i `/estenop/pro-activat`;
+  `app.js` l'engega a `init()` i a l'activació de llicència (només si no ho estava ja).
+- **Verificat**: hit de `/estenop` registrat a GoatCounter amb referer d'Estenop.
+- **Pendent (cal Joan):** `cd ~/Documents/Obsidian/apps/estenop && git pull && vercel --prod`.
+  Estenop **no** es desplega amb el push: viu a Vercel (només té un `CNAME` de quan era a GitHub
+  Pages, sense efecte). El projecte ja està enllaçat (`.vercel/project.json`, `estenop`).
 
 **Lliçons operatives**
 

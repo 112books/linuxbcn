@@ -1636,6 +1636,18 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   `/positivador` a GoatCounter al cap d'uns minuts. Chrome headless no funciona en aquest
   sandbox (crashpad `Operation not permitted`), així que no es pot simular des d'aquí.
 
+**Comptador per a Estenop (estenop.linuxbcn.com) — mateix patró**
+
+- **Servidor** (`e70b9c2`, desplegat): `HOSTS_PERMESOS` amb `estenop.linuxbcn.com` i
+  `112books.github.io`.
+- **App** (repo públic MIT `112books/estenop`, branca **`master`**, `8a16f14`): `js/analytics.js`
+  (script clàssic, global `Analytics`, sense build) amb `/estenop/` i `/estenop/pro-activat`;
+  `app.js` l'engega a `init()` i en activar llicència (només si no ho estava ja).
+- **Verificat**: hit de `/estenop` a GoatCounter.
+- **Pendent:** `cd ~/Documents/Obsidian/apps/estenop && git pull && vercel --prod`. Estenop **no**
+  es publica amb el push: és a Vercel (el `CNAME` del repo és un record de quan era a GitHub Pages).
+  Projecte enllaçat a `.vercel/project.json` (`estenop`).
+
 **Lliçons operatives**
 
 - `echo 5 | ./sync-linuxbcn.sh` falla si hi ha canvis sense cometre (el `sync` demana el missatge
