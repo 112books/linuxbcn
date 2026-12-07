@@ -121,13 +121,16 @@ function respond_and_close(): void {
 $path = (string)($_GET['p'] ?? '');
 
 // Hosts propis que poden enviar visites. La resta es descarta en silenci.
-// S'hi inclou l'app Positivador (Vercel + domini propi): compta les seves
-// visites al mateix GoatCounter, amb el camí /positivador/…
+// Les apps de LinuxBCN fan servir el mateix comptador amb el seu propi camí:
+//   positivador.linuxbcn.com (Vercel) → /positivador/…
+//   estenop.linuxbcn.com (GitHub Pages) → /estenop/…
 const HOSTS_PERMESOS = [
     SITE_HOST,
     'www.' . SITE_HOST,
     'positivador.linuxbcn.com',
     'positivatzat.vercel.app',
+    'estenop.linuxbcn.com',
+    '112books.github.io',
 ];
 
 $ref_host = parse_url($_SERVER['HTTP_REFERER'] ?? '', PHP_URL_HOST);
