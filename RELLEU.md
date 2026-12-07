@@ -50,10 +50,13 @@ servei de tercers ni galetes.
 - **Verificat a GoatCounter** (API amb el token del servidor): hi ha hits de
   `/positivador` (visites) i de `positivador/pro-activat` amb `event=true`
   (conversions). Els referers aliens (`example.com`) es descarten: no apareixen.
-- **Pendent (cal Joan):** desplegar l'app a Vercel — `cd ~/Documents/Obsidian/apps/positivitzat
-  && git pull && npx vercel --prod`. Des d'aquest entorn no es pot: el CLI de Vercel
-  no té token accessible (auth a la keychain) i escriure a `~/Library/Caches` està
-  bloquejat pel sandbox.
+- **Desplegat a Vercel el 2026-12-07** (Joan): `positivador.linuxbcn.com` i
+  `positivitzat.vercel.app` serveixen el bundle `index-qLdyrJL4.js`, que ja porta
+  `linuxbcn.com/v/index.php` i l'event `pro-activat`. El `vercel login` va caldre fer-lo a mà:
+  `~/.vercel/auth.json` era `{}` (sessió perduda), no un problema del projecte.
+- **Per comprovar de veritat** que compta: obrir l'app des d'un mòbil i, al cap d'uns minuts,
+  mirar GoatCounter → camins → `/positivador`. Des de l'agent no es pot: Chrome headless no
+  funciona en aquest sandbox (crashpad: *Operation not permitted*, `--dump-dom` torna 0 bytes).
 
 **Lliçons operatives**
 

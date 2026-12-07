@@ -1629,8 +1629,12 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   descarti visites. `main.js` l'engega a l'inici i en validar un codi.
 - **Verificació** (API de GoatCounter amb el token del servidor): hits de `/positivador` i de
   `positivador/pro-activat` amb `event=true`; els referers aliens (`example.com`) es descarten.
-- **Pendent:** desplegar l'app a Vercel (`npx vercel --prod`). Des de l'agent no es pot: el token
-  del CLI viu a la keychain i el sandbox no permet escriure a `~/Library/Caches`.
+- **Desplegat a Vercel el 2026-12-07**: `positivador.linuxbcn.com` i `positivitzat.vercel.app`
+  serveixen el bundle `index-qLdyrJL4.js` amb el comptador i l'event `pro-activat`. El
+  `vercel login` el va fer Joan a mà (l'`auth.json` del CLI era `{}`).
+- **Verificació real pendent de dades reals:** obrir l'app des d'un mòbil i mirar
+  `/positivador` a GoatCounter al cap d'uns minuts. Chrome headless no funciona en aquest
+  sandbox (crashpad `Operation not permitted`), així que no es pot simular des d'aquí.
 
 **Lliçons operatives**
 
