@@ -120,9 +120,18 @@ function respond_and_close(): void {
 
 $path = (string)($_GET['p'] ?? '');
 
-// Només visites vàlides i originades a linuxbcn.com
+// Hosts propis que poden enviar visites. La resta es descarta en silenci.
+// S'hi inclou l'app Positivador (Vercel + domini propi): compta les seves
+// visites al mateix GoatCounter, amb el camí /positivador/…
+const HOSTS_PERMESOS = [
+    SITE_HOST,
+    'www.' . SITE_HOST,
+    'positivador.linuxbcn.com',
+    'positivatzat.vercel.app',
+];
+
 $ref_host = parse_url($_SERVER['HTTP_REFERER'] ?? '', PHP_URL_HOST);
-if ($path === '' || strlen($path) > 2048 || ($ref_host && $ref_host !== SITE_HOST && $ref_host !== 'www.' . SITE_HOST)) {
+if ($path === '' || strlen($path) > 2048 || ($ref_host && !in_array($ref_host, HOSTS_PERMESOS, true))) {
     respond_and_close();
     exit;
 }
