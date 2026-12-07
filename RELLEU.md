@@ -23,12 +23,47 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `perf: imatges Markdown com a WebP responsiu amb dimensions` (`dc6daac`) |
-| Producció | ✅ desplegada i verificada en línia (**2026-12-06**): enllaços externs corregits (positivador, 40anysblues) i imatges WebP responsives. rsync + purga + **IndexNow 200 (124 URLs)**. Verificat amb `?v=`: fitxes 200, imatges `.webp` 200 |
+| Darrer commit | `feat: el comptador accepta les visites de l'app Positivador` (`0b2bb2f`) |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-07**): llista de hosts del comptador ampliada per a l'app Positivador; abans, 6/12: enllaços externs corregits i imatges WebP responsives. rsync + purga + **IndexNow 200 (124 URLs)** |
 | Staging | ✅ al dia (2026-12-06): `gh-pages` `0dbd928` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-07 (DeepSeek)
+
+**Comptador de visites per a l'app Positivador**
+
+Objectiu: saber quanta gent fa servir `positivador.linuxbcn.com` sense afegir cap
+servei de tercers ni galetes.
+
+- **Servidor (aquest repo, `0b2bb2f`, desplegat)**: `static/v/index.php` només
+  acceptava referers de `linuxbcn.com` i descartava la resta. Ara la llista
+  `HOSTS_PERMESOS` inclou `positivador.linuxbcn.com` i `positivatzat.vercel.app`,
+  així que l'app pot enviar visites al mateix GoatCounter (camí `/positivador`).
+  `php -l` al servidor: cap error.
+- **App (repo privat `112books/positivitzat`, `89b3457` + `d825656`)**: mòdul nou
+  `src/modules/analytics.js` (píxel 1×1 cap a `https://linuxbcn.com/v/index.php`,
+  sense galetes, amb `nonce` perquè cap caché descarti visites, respecta
+  `Do Not Track` i no compta des de `localhost`). A `main.js`: visita en arrencar i
+  esdeveniment `pro-activat` en validar un codi PRO.
+- **Verificat a GoatCounter** (API amb el token del servidor): hi ha hits de
+  `/positivador` (visites) i de `positivador/pro-activat` amb `event=true`
+  (conversions). Els referers aliens (`example.com`) es descarten: no apareixen.
+- **Pendent (cal Joan):** desplegar l'app a Vercel — `cd ~/Documents/Obsidian/apps/positivitzat
+  && git pull && npx vercel --prod`. Des d'aquest entorn no es pot: el CLI de Vercel
+  no té token accessible (auth a la keychain) i escriure a `~/Library/Caches` està
+  bloquejat pel sandbox.
+
+**Lliçons operatives**
+
+- `echo 5 | ./sync-linuxbcn.sh` **falla** si hi ha canvis sense cometre: el `sync`
+  demana missatge de commit per stdin, es queda sense entrada i avorta el
+  `pull --rebase`. Cal cometre abans (o executar el sync a mà).
+- `npm install` peta amb `EPERM` perquè `~/.npm/_cacache` té fitxers de root.
+  Solució sense `sudo`: `npm install --cache /tmp/npm-cache`.
+- GoatCounter té ingestió amb retard (uns minuts) i dedueix sessions per IP+UA:
+  proves repetides des del mateix equip donen falsos negatius.
 
 ### Sessió — 2026-12-06 (DeepSeek)
 

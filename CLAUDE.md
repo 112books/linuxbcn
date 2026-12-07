@@ -1615,7 +1615,33 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
   (automàtica, `date` desc); el que és manual són els textos i els destacats de
   `_index.{ca,en}.md`. Verificat: 35 fitxes = 35 targetes.
 
+## 51. Historial de tasques — 2026-12-07
+
+**Comptador de visites per a l'app Positivador (positivador.linuxbcn.com)**
+
+- **Servidor** (`static/v/index.php`, commit `0b2bb2f`): el proxy només acceptava referers de
+  `linuxbcn.com` i descartava la resta. Nova constant `HOSTS_PERMESOS` amb `positivador.linuxbcn.com`
+  i `positivatzat.vercel.app`. Desplegat; `php -l` al servidor sense errors.
+- **App** (repo privat `112books/positivitzat`, commits `89b3457` i `d825656`):
+  `src/modules/analytics.js` envia un píxel GET a `https://linuxbcn.com/v/index.php` amb
+  `p=/positivador/` (visita) i `p=/positivador/pro-activat&e=true` (conversió PRO). Sense galetes,
+  respecta `Do Not Track`, no compta des de `localhost` i porta un `z=<nonce>` perquè cap caché
+  descarti visites. `main.js` l'engega a l'inici i en validar un codi.
+- **Verificació** (API de GoatCounter amb el token del servidor): hits de `/positivador` i de
+  `positivador/pro-activat` amb `event=true`; els referers aliens (`example.com`) es descarten.
+- **Pendent:** desplegar l'app a Vercel (`npx vercel --prod`). Des de l'agent no es pot: el token
+  del CLI viu a la keychain i el sandbox no permet escriure a `~/Library/Caches`.
+
+**Lliçons operatives**
+
+- `echo 5 | ./sync-linuxbcn.sh` falla si hi ha canvis sense cometre (el `sync` demana el missatge
+  de commit per stdin i avorta el `pull --rebase`). Cometre abans.
+- `npm install` dona `EPERM` per `~/.npm/_cacache` (fitxers de root): fer servir
+  `npm install --cache /tmp/npm-cache`.
+- GoatCounter té ingestió amb retard i dedueix sessions per IP+UA: proves repetides des del mateix
+  equip donen falsos negatius. Per verificar, esperar uns minuts i mirar `/api/v0/stats/hits`.
+
 ---
 
-*Última actualització: 2026-12-06*
+*Última actualització: 2026-12-07*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
