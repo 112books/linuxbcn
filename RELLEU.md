@@ -23,8 +23,8 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `feat: el comptador accepta tambe les visites d Estenop` (`e70b9c2`) |
-| Producció | ✅ desplegada i verificada en línia (**2026-12-07**): llista de hosts del comptador ampliada per a l'app Positivador; abans, 6/12: enllaços externs corregits i imatges WebP responsives. rsync + purga + **IndexNow 200 (124 URLs)** |
+| Darrer commit | `docs: Estenop desplegat i la trampa Blocked de Vercel` (`7b2330f`) |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-07**): el comptador accepta les dues apps (Positivador i Estenop) i les dues estan desplegades amb el comptador en marxa. Abans, 6/12: enllaços externs corregits i imatges WebP responsives. rsync + purga + **IndexNow 200 (124 URLs)** |
 | Staging | ✅ al dia (2026-12-06): `gh-pages` `0dbd928` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
