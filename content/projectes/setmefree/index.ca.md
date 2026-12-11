@@ -9,7 +9,7 @@ client: "LinuxBCN"
 sector: "MacOSX Apps"
 description: "App lliure per a macOS que mostra la pressió de memòria, diu qui gasta més RAM i permet tancar programes o purgar memòria amb un clic."
 image: "setmefree-icona.png"
-lastmod: "2026-12-04"
+lastmod: "2026-12-12"
 draft: false
 serveis: ["macos-app", "cas-propi", "productivitat"]
 repo: "https://github.com/112books/set-me-free"
@@ -62,9 +62,26 @@ La condició principal era que **no es pogués perdre mai cap feina**:
 
 El codi és lliure (llicència MIT) i és a GitHub: **[github.com/112books/set-me-free](https://github.com/112books/set-me-free)**.
 
-**La manera més fàcil:** descarrega el fitxer `SetMeFree-x.y.z.zip` de la [pàgina de versions](https://github.com/112books/set-me-free/releases/latest), descomprimeix-lo i mou `SetMeFree.app` a la carpeta Aplicacions.
+**La manera més fàcil — Homebrew:** l'app és **instal·lable amb Homebrew des del nostre tap** ([112books/homebrew-tap](https://github.com/112books/homebrew-tap)), amb dues ordres:
 
-**Des del codi:** Necessites macOS 14 o posterior. Per compilar-la, n'hi ha prou amb les eines de línia d'ordres d'Apple (`xcode-select --install`); no cal Xcode.
+```bash
+brew tap 112books/tap
+brew install --cask set-me-free
+```
+
+I per actualitzar-la quan surti una versió nova:
+
+```bash
+brew upgrade --cask set-me-free
+```
+
+Cal fer el `tap` primer: `brew install --cask set-me-free` tot sol no la troba, perquè no és al catàleg central de Homebrew. El tap s'actualitza poques hores després de cada versió.
+
+Funciona a **macOS 14 o posterior amb Apple Silicon**; el binari publicat és arm64.
+
+**Si prefereixes no fer servir Homebrew:** descarrega la darrera versió (`SetMeFree-0.2.2.zip` o posterior) de la [pàgina de versions](https://github.com/112books/set-me-free/releases/latest), descomprimeix-la i mou `SetMeFree.app` a la carpeta Aplicacions. No facis servir el vell `SetMeFree-0.2.1.zip`: té un defecte d'empaquetat (fitxers AppleDouble) i en Apple Silicon pot no arrencar.
+
+**Des del codi:** si vas amb un Mac Intel o vols tocar el codi, compila-la tu. Necessites macOS 14 o posterior i les eines de línia d'ordres d'Apple (`xcode-select --install`); no cal Xcode.
 
 ```bash
 git clone https://github.com/112books/set-me-free.git set-me-free
@@ -74,7 +91,13 @@ cp -R build/SetMeFree.app /Applications/
 open /Applications/SetMeFree.app
 ```
 
-La icona apareixerà a la barra de menús. Si macOS diu que no la pot obrir, ves a **Configuració del Sistema → Privadesa i seguretat → Obrir igualment**.
+La icona apareixerà a la barra de menús. L'app està signada *ad hoc*, sense certificat d'Apple, així que macOS la bloqueja el primer cop que s'obre. Es resol un sol cop:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/SetMeFree.app
+```
+
+o bé amb **Configuració del Sistema → Privadesa i seguretat → Obrir igualment**.
 
 **Opcional:** per defecte, cada purga demana la contrasenya o Touch ID. Si vols purgar sense que te la demani, executa `./scripts/install-sudoers.sh`. Aquest script crea una regla que només permet executar `purge`.
 

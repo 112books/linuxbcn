@@ -9,7 +9,7 @@ client: "LinuxBCN"
 sector: "MacOSX Apps"
 description: "Free macOS app that shows memory pressure, tells you what is using your RAM, and lets you quit apps or purge memory in one click. Built for 8 GB Macs."
 image: "setmefree-icona.png"
-lastmod: "2026-12-04"
+lastmod: "2026-12-12"
 draft: false
 serveis: ["macos-app", "cas-propi", "productivitat"]
 repo: "https://github.com/112books/set-me-free"
@@ -62,9 +62,26 @@ The main requirement was that **no work could ever be lost**:
 
 The code is free software (MIT licence) and lives on GitHub: **[github.com/112books/set-me-free](https://github.com/112books/set-me-free)**.
 
-**The easy way:** download `SetMeFree-x.y.z.zip` from the [releases page](https://github.com/112books/set-me-free/releases/latest), unzip it and move `SetMeFree.app` to your Applications folder.
+**The easy way — Homebrew:** the app is **installable with Homebrew from our tap** ([112books/homebrew-tap](https://github.com/112books/homebrew-tap)), in two commands:
 
-**From source:** You need macOS 14 or later. To build it, Apple's command line tools are enough (`xcode-select --install`); you don't need Xcode.
+```bash
+brew tap 112books/tap
+brew install --cask set-me-free
+```
+
+And to update it when a new version comes out:
+
+```bash
+brew upgrade --cask set-me-free
+```
+
+You need the `tap` first: `brew install --cask set-me-free` on its own won't find it, because it isn't in Homebrew's central catalogue. The tap is updated a few hours after each release.
+
+It runs on **macOS 14 or later with Apple Silicon**; the published binary is arm64.
+
+**If you'd rather not use Homebrew:** download the latest version (`SetMeFree-0.2.2.zip` or newer) from the [releases page](https://github.com/112books/set-me-free/releases/latest), unzip it and move `SetMeFree.app` to your Applications folder. Don't use the old `SetMeFree-0.2.1.zip`: it has a packaging defect (AppleDouble files) and may fail to launch on Apple Silicon.
+
+**From source:** if you're on an Intel Mac or want to change the code, build it yourself. You need macOS 14 or later and Apple's command line tools (`xcode-select --install`); you don't need Xcode.
 
 ```bash
 git clone https://github.com/112books/set-me-free.git set-me-free
@@ -74,7 +91,13 @@ cp -R build/SetMeFree.app /Applications/
 open /Applications/SetMeFree.app
 ```
 
-The icon will appear in the menu bar. If macOS says it can't open the app, go to **System Settings → Privacy & Security → Open Anyway**.
+The icon will appear in the menu bar. The app is signed *ad hoc*, without an Apple certificate, so macOS blocks it the first time it opens. It's a one-off fix:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/SetMeFree.app
+```
+
+or **System Settings → Privacy & Security → Open Anyway**.
 
 **Optional:** by default, each purge asks for your password or Touch ID. To purge without being asked, run `./scripts/install-sudoers.sh`. The script creates a rule that only allows running `purge`.
 
