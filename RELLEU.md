@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-12** (DeepSeek: cada fitxa de projecte destaca com accedir-hi — web o repositori).
+> Última actualització: **2026-12-12** (DeepSeek: «com accedir-hi» a les fitxes; Set Me Free amb Homebrew).
 
 ---
 
@@ -23,12 +23,33 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `fix: troba el repo privat de clients al costat si no es dins del web` (`9795792`) · docs de tancament (`989136c`) |
-| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): «Com accedir-hi» a les 35 fitxes (CA+EN), CSS `f4acc03` servit, 4 fitxes comprovades amb `?v=` i **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min o s'evita amb `?v=` |
-| Staging | ✅ al dia (2026-12-12): `gh-pages` `3f155d0` (build `--environment staging`, `noindex`); verificat en línia amb el bloc d'accés |
+| Darrer commit | `content: set me free — instal·lació amb Homebrew i fora el zip 0.2.1` (`0638994`) |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): «Com accedir-hi» a les 35 fitxes (CA+EN) i Set Me Free amb Homebrew, CSS `f4acc03`, comprovació amb `?v=` i **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min o s'evita amb `?v=` |
+| Staging | ✅ al dia (2026-12-12): `gh-pages` `64a86b9` (build `--environment staging`, `noindex`); verificat en línia amb el bloc d'accés i la pàgina de Set Me Free |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-12 (sessió 2, DeepSeek)
+
+**Set Me Free — instal·lació amb Homebrew**
+
+- Punt de partida: `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (fora d'aquest repo).
+- `content/projectes/setmefree/index.{ca,en}.md`: la secció «Com obtenir-la i instal·lar-la» ara
+  comença per **Homebrew**, amb les dues ordres (`brew tap 112books/tap` +
+  `brew install --cask set-me-free`), la d'actualitzar (`brew upgrade --cask set-me-free`) i
+  l'avís que **sense el `tap` primer no la troba**; enllaç a `112books/homebrew-tap`.
+  No es diu «ja som a Homebrew» a seques: es diu «instal·lable amb Homebrew des del nostre tap».
+- El zip directe passa a **alternativa** («si prefereixes no fer servir Homebrew») i apunta a
+  `SetMeFree-0.2.2.zip` o posterior de la pàgina de versions; s'avisa que el vell
+  `SetMeFree-0.2.1.zip` té el defecte d'AppleDouble i en Apple Silicon pot no arrencar. A la
+  pàgina no hi havia cap enllaç directe al zip: ja apuntava a `releases/latest` (= 0.2.2).
+- Requisits explícits: macOS 14+ i Apple Silicon (arm64); en Intel, compilar des del codi.
+- Signatura *ad hoc*: nota amb `xattr -dr com.apple.quarantine /Applications/SetMeFree.app`
+  o «Configuració del Sistema → Privadesa i seguretat → Obrir igualment».
+- Comprovat: la cask del tap existeix, és a la **0.2.2** i declara `depends_on arch: :arm64`;
+  la release `v0.2.2` només té l'asset `SetMeFree-0.2.2.zip`.
+- Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `64a86b9`.
 
 ### Sessió — 2026-12-12 (DeepSeek)
 
