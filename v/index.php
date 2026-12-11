@@ -120,9 +120,21 @@ function respond_and_close(): void {
 
 $path = (string)($_GET['p'] ?? '');
 
-// Només visites vàlides i originades a linuxbcn.com
+// Hosts propis que poden enviar visites. La resta es descarta en silenci.
+// Les apps de LinuxBCN fan servir el mateix comptador amb el seu propi camí:
+//   positivador.linuxbcn.com (Vercel) → /positivador/…
+//   estenop.linuxbcn.com (GitHub Pages) → /estenop/…
+const HOSTS_PERMESOS = [
+    SITE_HOST,
+    'www.' . SITE_HOST,
+    'positivador.linuxbcn.com',
+    'positivatzat.vercel.app',
+    'estenop.linuxbcn.com',
+    '112books.github.io',
+];
+
 $ref_host = parse_url($_SERVER['HTTP_REFERER'] ?? '', PHP_URL_HOST);
-if ($path === '' || strlen($path) > 2048 || ($ref_host && $ref_host !== SITE_HOST && $ref_host !== 'www.' . SITE_HOST)) {
+if ($path === '' || strlen($path) > 2048 || ($ref_host && !in_array($ref_host, HOSTS_PERMESOS, true))) {
     respond_and_close();
     exit;
 }
