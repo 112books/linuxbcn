@@ -23,8 +23,8 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `docs: Estenop desplegat i la trampa Blocked de Vercel` (`7b2330f`) |
-| Producció | ✅ desplegada i verificada en línia (**2026-12-07**): el comptador accepta les dues apps (Positivador i Estenop) i les dues estan desplegades amb el comptador en marxa. Abans, 6/12: enllaços externs corregits i imatges WebP responsives. rsync + purga + **IndexNow 200 (124 URLs)** |
+| Darrer commit | `content: com accedir-hi a cada fitxa de projecte (web o repositori)` (`224a068`) |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): «Com accedir-hi» a les 35 fitxes (CA+EN), CSS `f4acc03` servit, 4 fitxes comprovades amb `?v=` i **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min o s'evita amb `?v=` |
 | Staging | ✅ al dia (2026-12-06): `gh-pages` `0dbd928` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
@@ -48,8 +48,9 @@
   enllaços monoespaiats amb `→` (el mono queda reservat a les línies d'enllaç). Contrast
   6,7:1 (etiqueta) i 4,7:1 (enllaç).
 - **Verificat**: 70/70 fitxes amb bloc (CA+EN), **340 blocs JSON-LD amb 0 errors**, 0 enllaços
-  interns trencats, cap desbordament horitzontal a 390/768/1280 px; totes les URLs del
-  frontmatter responen **200** (comprovades amb `curl` el 12/12).
+  interns trencats, cap desbordament horitzontal a 390/768/1280 px (mesurat amb
+  `chrome-headless-shell --dump-dom`); totes les URLs del frontmatter responen **200**
+  (comprovades amb `curl` el 12/12). Desplegat a producció (`224a068`) i comprovat en viu.
 - **Troballa**: `github.com/112books/estenop` dona **404** (el `CLAUDE.md` §17 el donava com a
   repo públic MIT). Estenop queda només amb `web:`; si es torna a publicar el codi, afegir-hi
   `repo:`. `app-positivador` continua sense repositori (el seu no existeix).
