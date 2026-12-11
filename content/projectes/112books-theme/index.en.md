@@ -12,6 +12,7 @@ description: "Full rebuild of 112books.eu: a new information architecture and a 
 lastmod: "2026-07-13"
 draft: false
 serveis: ["tema-wordpress"]
+web: "https://112books.eu/"
 image: "112bools-portada-01.png"
 ---
 

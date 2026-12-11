@@ -13,6 +13,7 @@ description: "Tema WordPress a mida, creació de continguts, SEO i integració a
 lastmod: "2026-06-25"
 draft: false
 serveis: ["web-a-mida"]
+web: "https://www.familyarttattoo.com/"
 ---
 
 ## Un estudi de tatuatge amb una manera diferent de comunicar

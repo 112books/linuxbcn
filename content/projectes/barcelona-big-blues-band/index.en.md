@@ -12,6 +12,7 @@ description: "Website for the Barcelona Big Blues Band, migrated from WordPress 
 lastmod: "2026-11-18"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://barcelonabigbluesband.com/en/"
 image: "bbbb-portada.png"
 ---
 

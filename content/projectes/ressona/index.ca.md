@@ -13,6 +13,7 @@ description: "Ressona — plataforma d'identitat digital per a artistes. Fusió 
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida"]
+web: "https://ressona.eu/"
 card_image: "ressona.png"
 card_image_contain: true
 image: "ressona.eu-01.png"

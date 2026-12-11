@@ -13,6 +13,7 @@ description: "Custom WordPress theme, content creation, SEO and Instagram integr
 lastmod: "2026-06-25"
 draft: false
 serveis: ["web-a-mida"]
+web: "https://www.familyarttattoo.com/"
 ---
 
 ## A tattoo studio with a different way of communicating

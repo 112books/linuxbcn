@@ -70,6 +70,15 @@ other = "Let's talk about your case"
 [project_serveis_title]
 other = "This project is a case of"
 
+[access_title]
+other = "How to access it"
+
+[access_web]
+other = "Visit the site"
+
+[access_repo]
+other = "Source code"
+
 [footer_link_services]
 other = "Services"
 

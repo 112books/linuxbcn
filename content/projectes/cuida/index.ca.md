@@ -12,6 +12,7 @@ sector: "eines"
 featured: true
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+repo: "https://github.com/112books/cuida"
 image: "cures-01.png"
 aliases:
   - /cuida/

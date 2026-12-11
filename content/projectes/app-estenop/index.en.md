@@ -11,6 +11,7 @@ description: "Estenop — pinhole exposure calculator: exposure calculation and 
 lastmod: "2026-06-24"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+web: "https://estenop.linuxbcn.com/"
 image: "estenop.png"
 ---
 

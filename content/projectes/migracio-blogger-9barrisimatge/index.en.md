@@ -12,6 +12,8 @@ description: "How LinuxBCN moved 9 Barris Imatge from Blogger to Taro Photo App:
 lastmod: "2026-09-27"
 draft: false
 serveis: ["migracio-wordpress", "web-a-mida", "cas-propi"]
+web: "https://9barrisimatge.org/"
+repo: "https://github.com/112books/9bi"
 image: "9bi-taro-photo-app.png"
 ---
 

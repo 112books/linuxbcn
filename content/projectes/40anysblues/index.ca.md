@@ -12,6 +12,7 @@ description: "Arxiu fotogràfic i biogràfic de l'escena del blues de Barcelona:
 lastmod: "2026-11-19"
 draft: false
 serveis: ["web-a-mida", "multilingue", "seo"]
+web: "https://40anysblues.112books.eu/"
 image: "40anysblues.png"
 ---
 

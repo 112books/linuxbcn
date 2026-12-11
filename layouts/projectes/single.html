@@ -1,5 +1,8 @@
 {{ define "main" }}
 
+{{ $web := .Params.web }}
+{{ $repo := .Params.repo }}
+
 <article class="project">
 
   <header class="project-hero">
@@ -9,6 +12,32 @@
         {{ .Params.year }}{{ with .Params.client }} · {{ . }}{{ end }}
       </div>
     {{ end }}
+
+    {{/* Com accedir-hi: enllaç destacat al web del projecte o al repositori (aplicacions) */}}
+    {{ if or $web $repo }}
+    <section class="project-access" aria-labelledby="project-access-title">
+      <h2 id="project-access-title">{{ i18n "access_title" | default "Com accedir-hi" }}</h2>
+      <ul>
+        {{ with $web }}
+        <li>
+          <a href="{{ . }}">
+            <span class="project-access__label">{{ i18n "access_web" | default "Veure el web" }}</span>
+            <span class="project-access__dest">{{ . | strings.TrimPrefix "https://" | strings.TrimPrefix "http://" | strings.TrimPrefix "www." | strings.TrimSuffix "/" }}</span>
+          </a>
+        </li>
+        {{ end }}
+        {{ with $repo }}
+        <li>
+          <a href="{{ . }}">
+            <span class="project-access__label">{{ i18n "access_repo" | default "Codi font" }}</span>
+            <span class="project-access__dest">{{ . | strings.TrimPrefix "https://" | strings.TrimPrefix "http://" | strings.TrimPrefix "www." | strings.TrimSuffix "/" }}</span>
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+    {{ end }}
+
     {{ if .Params.image }}
       <div class="hero-image{{ with .Params.image_style }} hero-image--{{ . }}{{ end }}">
         {{ $img := .Page.Resources.GetMatch .Params.image }}
@@ -135,7 +164,8 @@
   "@id": "{{ .Permalink }}#project",
   "name": {{ .Title }},
   "description": {{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | htmlUnescape }}{{ end }},
-  "url": "{{ .Permalink }}",
+  "url": "{{ .Permalink }}",{{ if or $web $repo }}
+  "sameAs": [{{ with $web }}"{{ . }}"{{ end }}{{ if and $web $repo }}, {{ end }}{{ with $repo }}"{{ . }}"{{ end }}],{{ end }}
   "creator": { "@id": "https://linuxbcn.com/#organization" },
   "dateCreated": "{{ .Params.year }}"{{ if eq .Params.schema_type "software" }},
   "applicationCategory": "WebApplication",

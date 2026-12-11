@@ -13,6 +13,7 @@ description: "Ad banner module for Carrer.cat: the editorial team publishes and 
 lastmod: "2026-12-02"
 draft: false
 serveis: ["aplicacio-web", "plataforma-editorial"]
+web: "https://carrer.cat/"
 image: "banderoles-portada.png"
 ---
 

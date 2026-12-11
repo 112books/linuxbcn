@@ -13,6 +13,7 @@ perfils: ["collectius","associacions"]
 featured: true
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+repo: "https://codeberg.org/linuxbcn/konsento"
 image: "konsento-v1-retall.png"
 aliases:
   - /konsento/

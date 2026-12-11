@@ -13,6 +13,7 @@ description: "MalditasMaquinas — plataforma de consultoria tecnològica. SPA v
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress", "cas-propi"]
+web: "https://malditasmaquinas.com/"
 image: "01-malditasmaquinas.png"
 ---
 

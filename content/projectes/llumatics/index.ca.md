@@ -12,6 +12,7 @@ description: "Web per a Llumàtics, projecte d'educació i fotografia. Presènci
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://llumatics.com/"
 image: "01-llumatics.png"
 ---
 

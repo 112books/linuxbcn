@@ -13,6 +13,7 @@ description: "Pocallum — migració de WordPress a Hugo. Web de fotografia cult
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://pocallum.cat/"
 image: "pocallum-home-04.png"
 ---
 

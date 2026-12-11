@@ -12,6 +12,7 @@ description: "A.W.P.C.P. — website for Around World Pinhole Crazy People. Inte
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://awpcp.org/"
 image: "awpcp.png"
 ---
 

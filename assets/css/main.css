@@ -833,6 +833,68 @@ li:has(> a:only-child) a:hover {
   margin: 0 auto;
 }
 
+/* Com accedir-hi — enllaç destacat al web o al repositori */
+.project-access {
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.4rem 1.35rem;
+  background: var(--accent-faint);
+  border-left: 3px solid var(--accent);
+}
+
+.project-access h2 {
+  margin: 0 0 0.85rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-head);
+}
+
+.project-access ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2.5rem;
+}
+
+.project-access a {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.project-access a::before {
+  content: "→ ";
+  color: var(--accent-text);
+}
+
+.project-access__label {
+  margin-right: 0.6rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink2);
+}
+
+.project-access a:hover,
+.project-access a:focus-visible {
+  color: var(--accent-text);
+}
+
+.project-access a:hover .project-access__dest,
+.project-access a:focus-visible .project-access__dest {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .project-content img {
   width: 100%;
   height: auto;

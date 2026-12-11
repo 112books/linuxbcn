@@ -12,6 +12,7 @@ description: "Web app for audience voting at exhibitions: one vote per work and 
 lastmod: "2026-09-27"
 draft: false
 serveis: ["aplicacio-web"]
+repo: "https://github.com/112books/9bi"
 ---
 
 ## What it is

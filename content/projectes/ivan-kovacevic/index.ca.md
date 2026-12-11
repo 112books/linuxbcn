@@ -12,6 +12,7 @@ description: "Web del contrabaixista Ivan Kovačević, migrada de WordPress a Hu
 lastmod: "2026-11-18"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://ivankovacevic.com/ca/"
 image: "ivan-kovacevic-portada.png"
 ---
 

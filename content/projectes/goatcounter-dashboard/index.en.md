@@ -11,6 +11,7 @@ description: "Cookieless, self-hosted analytics dashboard on the GoatCounter API
 lastmod: "2026-06-24"
 draft: false
 serveis: ["cas-propi", "tema-wordpress"]
+repo: "https://github.com/112books/goatcounter-dashboard"
 image: "goatcounter-dashboard-kpis.png"
 ---
 

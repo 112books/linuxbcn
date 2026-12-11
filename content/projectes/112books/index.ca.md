@@ -12,6 +12,7 @@ description: "112Books, editorial independent de fotollibres a Barcelona: web no
 lastmod: "2026-11-19"
 draft: false
 serveis: ["plataforma-editorial"]
+web: "https://112books.eu/"
 image: "112books.png"
 ---
 

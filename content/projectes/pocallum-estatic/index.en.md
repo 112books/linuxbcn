@@ -13,6 +13,7 @@ description: "Pocallum — migration from WordPress to Hugo. Lightweight cultura
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://pocallum.cat/"
 image: "pocallum-home-04.png"
 ---
 

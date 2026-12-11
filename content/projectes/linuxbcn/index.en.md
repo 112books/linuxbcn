@@ -11,6 +11,7 @@ description: "From accumulated WordPress to custom Hugo: lightweight, multilingu
 lastmod: "2026-06-26"
 draft: false
 serveis: ["cas-propi"]
+web: "https://linuxbcn.com/"
 image: "00-linuxbcn-nova-portada.png"
 ---
 

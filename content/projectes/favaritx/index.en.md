@@ -14,6 +14,7 @@ card_image_contain: true
 lastmod: "2026-12-04"
 draft: false
 serveis: ["macos-app", "cas-propi"]
+repo: "https://github.com/112books/favaritx"
 ---
 
 An open project with no external dependencies that encrypts your Mac's DNS lookups and lets ad and tracking blocklists do their job. No App Store, no subscription, and no typing passwords every day.

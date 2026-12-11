@@ -11,6 +11,7 @@ description: "Estenop — calculadora d'exposició per a càmeres estenopeiques 
 lastmod: "2026-06-24"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+web: "https://estenop.linuxbcn.com/"
 image: "estenop.png"
 ---
 

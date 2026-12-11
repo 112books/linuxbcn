@@ -12,6 +12,7 @@ description: "Redisseny complet de 112books.eu: nova arquitectura d'informació 
 lastmod: "2026-07-13"
 draft: false
 serveis: ["tema-wordpress"]
+web: "https://112books.eu/"
 image: "112bools-portada-01.png"
 ---
 

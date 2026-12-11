@@ -1665,5 +1665,34 @@ Aquestes decisions **no es reconsiderin** ni en future sessions:
 
 ---
 
-*Última actualització: 2026-12-07*
+## 52. Historial de tasques — 2026-12-12
+
+**Cada fitxa de projecte destaca com accedir-hi**
+
+*Especificació de Joan:* «A projectes cal que cada projecte tingui destacat com accedir-hi,
+la URL que faci link a la pàgina o al repositori en el cas d'aplicacions.»
+
+- **Frontmatter** nou a les 35 fitxes (CA+EN): `web:` (lloc en línia) i `repo:` (codi font,
+  l'accés en el cas de les aplicacions). Cada fitxa porta un dels dos o tots dos.
+  Són *params* de Hugo; **mai** `url:` (canviaria l'adreça de la pàgina).
+- **Plantilla** `layouts/projectes/single.html`: bloc `.project-access` dins del `header`,
+  just sota el títol i el meta, abans de la imatge —es veu sense desplaçar—: «Com accedir-hi»,
+  `→ Veure el web` amb el domini i `→ Codi font` amb la ruta del repositori. Sense JS ni
+  imatges, `aria-labelledby`, i el domini es mostra net (`https://`, `www.` i barra final fora).
+- **i18n**: `access_title`, `access_web`, `access_repo` a `ca.toml` i `en.toml`
+  («Com accedir-hi» / «How to access it»; «Veure el web» / «Visit the site»;
+  «Codi font» / «Source code»).
+- **Schema**: `sameAs` a `CreativeWork`/`SoftwareApplication` amb les URLs de `web`/`repo`.
+- **CSS** `.project-access`: fons `--accent-faint`, filet esquerre accent de 3 px, etiqueta
+  monoespaiada en versaletes i enllaços monoespaiats amb `→` —el mono queda reservat a les
+  línies d'enllaç. Contrast 6,7:1 (etiqueta) i 4,7:1 (enllaç).
+- **Verificat**: 70/70 fitxes amb bloc (35 CA + 35 EN), **340 blocs JSON-LD amb 0 errors**,
+  0 enllaços interns trencats, cap desbordament a 390/768/1280 px, i **totes les URLs del
+  frontmatter responen 200**.
+- **Troballa**: `github.com/112books/estenop` dona 404 (el §17 el documentava com a repo públic
+  MIT); Estenop queda només amb `web:`. `app-positivador` continua sense repositori.
+
+**Norma nova:** cada projecte nou ha de portar `web:` o `repo:` al frontmatter (o els dos).
+
+*Última actualització: 2026-12-12*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*

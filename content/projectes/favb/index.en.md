@@ -12,6 +12,7 @@ description: "Years administering the Federation of Neighbourhood Associations o
 lastmod: "2026-11-19"
 draft: false
 serveis: ["web-a-mida", "plataforma-editorial"]
+web: "https://favb.cat/"
 image: "01-favb.png"
 ---
 

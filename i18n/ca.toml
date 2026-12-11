@@ -70,6 +70,15 @@ other = "Parlem del teu cas"
 [project_serveis_title]
 other = "Aquest projecte és un cas de"
 
+[access_title]
+other = "Com accedir-hi"
+
+[access_web]
+other = "Veure el web"
+
+[access_repo]
+other = "Codi font"
+
 [footer_link_services]
 other = "Serveis"
 

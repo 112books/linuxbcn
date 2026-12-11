@@ -12,6 +12,7 @@ image: "gestor-hores-central.png"
 lastmod: "2026-08-11"
 draft: false
 serveis: ["cas-propi", "productivitat"]
+repo: "https://codeberg.org/linuxbcn/gestor-hores"
 ---
 
 ## La idea

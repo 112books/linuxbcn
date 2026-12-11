@@ -12,6 +12,7 @@ image: "setmefree-icona.png"
 lastmod: "2026-12-04"
 draft: false
 serveis: ["macos-app", "cas-propi", "productivitat"]
+repo: "https://github.com/112books/set-me-free"
 ---
 
 ## The problem

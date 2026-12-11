@@ -13,6 +13,7 @@ description: "Redisseny web per a Machiroku, restaurant japonès al centre de Ba
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://machiroku.com/"
 image: "02-machiroku-nova.png"
 ---
 

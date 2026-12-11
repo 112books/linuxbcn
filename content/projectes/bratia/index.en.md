@@ -12,6 +12,7 @@ description: "Website for Bratia, Barcelona's Balkan Gypsy Jazz band. Migrated f
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://bratiamusic.com/"
 image: "01-bratia-new-portada.png"
 ---
 

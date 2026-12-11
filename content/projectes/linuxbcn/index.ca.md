@@ -11,6 +11,7 @@ description: "De WordPress acumulatiu a Hugo fet a mida: web lleuger, bilingüe 
 lastmod: "2026-06-26"
 draft: false
 serveis: ["cas-propi"]
+web: "https://linuxbcn.com/"
 image: "00-linuxbcn-nova-portada.png"
 ---
 

@@ -13,6 +13,7 @@ description: "Drupal web application for user case management, GDPR compliance a
 lastmod: "2026-06-25"
 draft: false
 serveis: ["web-a-mida"]
+web: "https://9bacull.org/"
 ---
 
 ## A necessary organisation

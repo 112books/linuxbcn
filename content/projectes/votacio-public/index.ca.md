@@ -12,6 +12,7 @@ description: "Aplicació web de votació del públic per a exposicions: un vot p
 lastmod: "2026-09-27"
 draft: false
 serveis: ["aplicacio-web"]
+repo: "https://github.com/112books/9bi"
 ---
 
 ## Què és

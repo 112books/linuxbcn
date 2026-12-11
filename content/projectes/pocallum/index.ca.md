@@ -12,6 +12,7 @@ description: "Web de Pocallum, fotografia cultural de música en directe, teatre
 lastmod: "2026-11-19"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://pocallum.cat/"
 image: "pocallum.png"
 ---
 

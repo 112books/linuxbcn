@@ -13,6 +13,7 @@ description: "Website redesign for Machiroku, Japanese restaurant in central Bar
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://machiroku.com/"
 image: "02-machiroku-nova.png"
 ---
 

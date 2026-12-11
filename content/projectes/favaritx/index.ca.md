@@ -14,6 +14,7 @@ card_image_contain: true
 lastmod: "2026-12-04"
 draft: false
 serveis: ["macos-app", "cas-propi"]
+repo: "https://github.com/112books/favaritx"
 ---
 
 Un projecte obert, en català i sense cap dependència externa, que fa que les consultes DNS del teu Mac surtin xifrades i que les llistes de publicitat i rastreig facin la feina. Sense App Store, sense subscripció i sense haver d'escriure contrasenyes cada dia.

@@ -12,6 +12,7 @@ description: "Website for double bassist Ivan Kovačević, migrated from WordPre
 lastmod: "2026-11-18"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+web: "https://ivankovacevic.com/en/"
 image: "ivan-kovacevic-portada.png"
 ---
 

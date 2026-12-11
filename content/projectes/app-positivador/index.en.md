@@ -12,6 +12,7 @@ description: "Positivador WebApp — browser tool to invert photographic negativ
 lastmod: "2026-06-24"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+web: "https://positivador.linuxbcn.com/"
 image: "positivitzador.png"
 ---
 

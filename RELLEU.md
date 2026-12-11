@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-06** (DeepSeek: enllaços externs auditats, imatges Markdown en WebP responsiu, certificat de blog.pocallum.cat verificat).
+> Última actualització: **2026-12-12** (DeepSeek: cada fitxa de projecte destaca com accedir-hi — web o repositori).
 
 ---
 
@@ -29,6 +29,30 @@
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-12 (DeepSeek)
+
+**Cada fitxa de projecte destaca com accedir-hi**
+
+- Frontmatter nou a **les 35 fitxes (CA+EN)**: `web:` (lloc en línia) i `repo:` (codi font,
+  que és l'accés en el cas de les aplicacions). Cada fitxa en porta un o tots dos.
+  `web`/`repo` són *params* de Hugo: **no** fer servir `url:`, que canvia l'adreça de la pàgina.
+- `layouts/projectes/single.html`: bloc `.project-access` **dins del `header`, sota el títol**
+  (abans de la imatge, perquè es vegi sense desplaçar): «Com accedir-hi» + `→ Veure el web`
+  amb el domini i `→ Codi font` amb la ruta del repositori. Sense JS ni imatges;
+  `aria-labelledby`; el domini es treu del camp (sense `https://`, `www.` ni barra final).
+- `i18n/ca.toml` + `en.toml`: `access_title`, `access_web`, `access_repo`.
+- JSON-LD del projecte: `sameAs` amb les URLs de `web`/`repo` (CreativeWork i
+  SoftwareApplication).
+- `.project-access` a `assets/css/main.css`: fons `--accent-faint`, filet esquerre accent i
+  enllaços monoespaiats amb `→` (el mono queda reservat a les línies d'enllaç). Contrast
+  6,7:1 (etiqueta) i 4,7:1 (enllaç).
+- **Verificat**: 70/70 fitxes amb bloc (CA+EN), **340 blocs JSON-LD amb 0 errors**, 0 enllaços
+  interns trencats, cap desbordament horitzontal a 390/768/1280 px; totes les URLs del
+  frontmatter responen **200** (comprovades amb `curl` el 12/12).
+- **Troballa**: `github.com/112books/estenop` dona **404** (el `CLAUDE.md` §17 el donava com a
+  repo públic MIT). Estenop queda només amb `web:`; si es torna a publicar el codi, afegir-hi
+  `repo:`. `app-positivador` continua sense repositori (el seu no existeix).
 
 ### Sessió — 2026-12-07 (DeepSeek)
 
@@ -510,7 +534,8 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
   destacats de `content/projectes/_index.{ca,en}.md` (verificat el 2026-12-06: 35 fitxes = 35 targetes).
 - Imatges en Markdown: `![alt](fitxer.png)` dins d'un page bundle → el render hook les serveix en
   WebP responsiu amb dimensions. **No** cal shortcode per a imatges d'un bundle.
-- Projecte nou: `date:` (data de producció), `perfils:` si escau, imatge via `image:`.
+- Projecte nou: `date:` (data de producció), `perfils:` si escau, imatge via `image:`, i
+  **`web:` o `repo:`** (com accedir-hi: el lloc en línia o, en aplicacions, el repositori).
 - Servidor: **mai** `rsync --delete`; `www/formularis/` i `www/apps/taro/` intocables.
 - Secrets mai al repo.
 - Commits: `tipus: descripció en català` (feat · fix · style · content · config · docs · refactor).

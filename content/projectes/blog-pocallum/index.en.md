@@ -12,6 +12,7 @@ description: "Blog.pocallum.cat: from Blogger to WordPress and now to static Hug
 lastmod: "2026-09-15"
 draft: false
 serveis: ["migracio-wordpress"]
+web: "https://blog.pocallum.cat/"
 image: "blog-pocallum-01.png"
 ---
 

@@ -12,6 +12,7 @@ description: "Anys administrant el web de la Federació d'Associacions de Veïns
 lastmod: "2026-11-19"
 draft: false
 serveis: ["web-a-mida", "plataforma-editorial"]
+web: "https://favb.cat/"
 image: "01-favb.png"
 ---
 

@@ -13,6 +13,7 @@ description: "Website for Carrer.cat, the magazine of Barcelona's neighbourhood 
 lastmod: "2026-11-19"
 draft: false
 serveis: ["web-a-mida", "plataforma-editorial"]
+web: "https://carrer.cat/"
 image: "01-carrer.png"
 ---
 

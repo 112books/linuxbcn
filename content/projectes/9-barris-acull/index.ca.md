@@ -13,6 +13,7 @@ description: "Aplicació web amb Drupal per a la gestió de tràmits d'usuaris, 
 lastmod: "2026-06-25"
 draft: false
 serveis: ["web-a-mida"]
+web: "https://9bacull.org/"
 ---
 
 ## Una entitat necessària

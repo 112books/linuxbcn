@@ -13,6 +13,7 @@ description: "Web de Carrer.cat, la revista del moviment veïnal de Barcelona: a
 lastmod: "2026-11-19"
 draft: false
 serveis: ["web-a-mida", "plataforma-editorial"]
+web: "https://carrer.cat/"
 image: "01-carrer.png"
 ---
 

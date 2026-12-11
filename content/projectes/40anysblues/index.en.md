@@ -12,6 +12,7 @@ description: "Photographic and biographical archive of Barcelona's blues scene: 
 lastmod: "2026-11-19"
 draft: false
 serveis: ["web-a-mida", "multilingual", "seo"]
+web: "https://40anysblues.112books.eu/"
 image: "40anysblues.png"
 ---
 

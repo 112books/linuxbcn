@@ -12,6 +12,7 @@ description: "112 Revelats — projecte de fotografia analògica. Web lleuger al
 lastmod: "2026-06-24"
 draft: false
 serveis: ["plataforma-editorial", "migracio-wordpress"]
+web: "https://112revelats.112books.eu/"
 image: "112revelats-screenshot.png"
 ---
 

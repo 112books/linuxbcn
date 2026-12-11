@@ -11,6 +11,8 @@ description: "Open-source WordPress plugin to integrate GoatCounter: cookieless 
 lastmod: "2026-07-16"
 draft: false
 serveis: ["tema-wordpress", "cas-propi"]
+web: "https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/"
+repo: "https://github.com/112books/goatcounter-wp"
 image: "goatcounter-wp-temporal.png"
 ---
 
