@@ -23,7 +23,7 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: com accedir-hi a cada fitxa de projecte (web o repositori)` (`224a068`) + docs de tancament (`b635a2d`) |
+| Darrer commit | `fix: troba el repo privat de clients al costat si no es dins del web` (`9795792`) · docs de tancament (`989136c`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): «Com accedir-hi» a les 35 fitxes (CA+EN), CSS `f4acc03` servit, 4 fitxes comprovades amb `?v=` i **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min o s'evita amb `?v=` |
 | Staging | ✅ al dia (2026-12-12): `gh-pages` `3f155d0` (build `--environment staging`, `noindex`); verificat en línia amb el bloc d'accés |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
