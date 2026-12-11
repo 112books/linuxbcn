@@ -55,6 +55,16 @@
   repo públic MIT). Estenop queda només amb `web:`; si es torna a publicar el codi, afegir-hi
   `repo:`. `app-positivador` continua sense repositori (el seu no existeix).
 
+**Tancament — sincronització del repo privat**
+
+- `sync-linuxbcn.sh`: el clon de clients és a `linuxbcn-2026/privat` (al costat del web), però el
+  valor per defecte era `$SCRIPT_DIR/privat` (dins del web), que no existeix: cada sync avisava
+  «Sense còpia local del repo privat» i **no sincronitzava res**. Ara busca primer `./privat` i, si
+  no hi és, `../privat` (l'opció `PRIVATE_DIR` continua manant). Commit `9795792`.
+- Sí que es podia forçar amb `PRIVATE_DIR=… echo 2 | ./sync-linuxbcn.sh`; ara ja no cal.
+- **Lliçó ja coneguda i tornada a veure**: el `sync` de l'opció 2 avorta si hi ha canvis sense
+  cometre (demana el missatge per stdin). Cometre abans de cridar-lo.
+
 ### Sessió — 2026-12-07 (DeepSeek)
 
 **Comptador de visites per a l'app Positivador**
