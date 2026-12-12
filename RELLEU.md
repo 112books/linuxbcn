@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-12** (DeepSeek: portada amb variants i xifres; Favàritx i Set Me Free amb descripcions de Homebrew; sessió tancada).
+> Última actualització: **2026-12-12** (DeepSeek: plugin de GoatCounter — import de Google Analytics, selector d'any i el cas de favb.cat).
 
 ---
 
@@ -23,12 +23,50 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: descripcions de Favàritx i Set Me Free amb Homebrew` (`40b6f59`) · docs `3066b8b` |
-| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants aleatòries i xifres animades; Favàritx i Set Me Free amb Homebrew (instal·lació i descripcions); imatges a mida real; codi i taules sense desbordar. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
-| Staging | ✅ al dia (2026-12-12): `gh-pages` `d72336a` (build `--environment staging`, `noindex`) |
+| Darrer commit | `content: plugin de GoatCounter — import de Google Analytics, selector d any i el cas de favb.cat` (`b60b48b`) |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants i xifres; Favàritx i Set Me Free amb Homebrew; fitxa del plugin de GoatCounter amb import de Google Analytics, selector d'any i el cas de favb.cat; imatges a mida real. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
+| Staging | ✅ al dia (2026-12-12): `gh-pages` `6414e9b` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-12 (sessió 5, DeepSeek)
+
+**Plugin de GoatCounter: import de Google Analytics i el cas de favb.cat**
+
+- Punt de partida: tres captures noves al repo `goatcounter-wp` (arrel), fetes amb les dades reals de
+  **favb.cat**. Versió del plugin: **1.3.2**.
+- `content/projectes/linuxbcn-analytics-for-goatcounter/index.{ca,en}.md`:
+  - Les tres captures antigues (Temporal, Pàgines, Dispositius) se substitueixen per les noves **amb
+    els mateixos noms de fitxer** al page bundle (923×902, 925×885, 927×933 → es mostren a 723 px,
+    sense ampliar). La de configuració es manté.
+  - Secció nova **«Un cas real: favb.cat»**: export de l'històric de GA4 des de Looker Studio (CSV) →
+    import a *Analytics → Import* (dates originals, lots de 250, represa si es tanca la pestanya) →
+    fora el script de Google. S'avisa que l'import és aproximat per disseny: dia i pàgina sí, hores,
+    navegadors i països no.
+  - «Tres pestanyes i un selector d'any»: el filtre per any natural (v1.3.1) i per a què serveix
+    (memòria anual, comparar anys sense exportar res).
+  - «Última actualització: v1.3.2» amb els tres canvis (1.3.0 import, 1.3.1 filtre, 1.3.2 correcció)
+    i l'estat real: la **1.3.2 ja és al directori de WordPress.org** (al JSON-LD de la fitxa,
+    `softwareVersion: 1.3.2`), pendent que surti com a **actualització automàtica** als webs que ja
+    la tenen.
+  - `description` ≤160 caràcters i `lastmod: 2026-12-12`; enllaç a la guia de migració del repo.
+- **Verificat amb el skill `browser-automation`** (headless): HTTP 200, **0 errors de consola**,
+  **0 peticions fallides**, **0 desbordament** a 390 i 1280 px, i les quatre captures carreguen.
+  Complementa el que ja fèiem amb `chrome-headless-shell --dump-dom`.
+- 340 blocs JSON-LD (0 errors), 0 enllaços interns trencats. Desplegat a producció (IndexNow 200, 124
+  URLs) i staging `gh-pages` `6414e9b`.
+
+**Lliçó operativa (per a futurs agents):** l'agent no pot veure imatges i Vision falla segons el
+sandbox. Per identificar captures de pantalla, OCR amb el framework Vision de macOS:
+
+```bash
+TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift imatge.png
+```
+
+`VNRecognizeTextRequest` amb `.accurate` dona `unknownError` en aquest sandbox; amb `.fast`
+funciona. Amb això es va confirmar que les tres captures són Temporal (anys 2023–2026), Pàgines
+(seccions) i Dispositius.
 
 ### Sessió — 2026-12-12 (sessió 4, DeepSeek)
 

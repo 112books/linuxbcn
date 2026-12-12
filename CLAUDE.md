@@ -1754,5 +1754,28 @@ es vegi gran, cal servir-la gran (no s'amplia res al navegador).
 **Norma nova:** si una app s'instal·la amb Homebrew, la `description` de la fitxa ho ha de dir
 (és el text que surt a les metes i a les targetes socials).
 
+---
+
+## 55. Historial de tasques — 2026-12-12 (sessió 4)
+
+**Fitxa del plugin de GoatCounter: import de Google Analytics, any a any i el cas de favb.cat**
+
+- Versió del plugin: **1.3.2**. Tres captures noves (dades reals de favb.cat) substitueixen les
+  antigues dashboard del page bundle, amb els mateixos noms de fitxer.
+- Contingut CA+EN: secció nova **«Un cas real: favb.cat»** (export de GA4 des de Looker Studio →
+  import a *Analytics → Import* amb dates originals → fora el script de Google; import aproximat:
+  dia i pàgina sí, hores/navegadors/països no) i **«Tres pestanyes i un selector d'any»**
+  (filtre per any natural, v1.3.1). «Última actualització: v1.3.2» amb l'estat real: publicada al
+  directori de WordPress.org, pendent que surti com a actualització automàtica.
+- `description` ≤160 i `lastmod: 2026-12-12`; enllaç a la guia de migració del repo.
+- **Verificació nova:** skill `browser-automation` (headless): 0 errors de consola, 0 peticions
+  fallides, 0 desbordament a 390/1280 px. Complementa `chrome-headless-shell --dump-dom`.
+- 340 blocs JSON-LD (0 errors), 0 enllaços interns trencats. Desplegat a producció (IndexNow 200,
+  124 URLs) i staging `6414e9b`.
+
+**Lliçó operativa:** l'agent no veu imatges. Per identificar una captura de pantalla, OCR amb
+Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift img.png` amb
+`VNRecognizeTextRequest` a nivell `.fast` (el `.accurate` dona `unknownError` en aquest sandbox).
+
 *Última actualització: 2026-12-12*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
