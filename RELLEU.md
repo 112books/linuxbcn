@@ -38,12 +38,15 @@
   (3 variants a més de la principal). L'HTML serveix sempre la variant principal —la que indexen els
   cercadors i la que es veu sense JS—; `static/js/hero.js` en tria una a l'atzar amb un empat de
   0,16 s i, amb `prefers-reduced-motion`, la canvia sense animació.
-- **Xifres animades** (`layouts/partials/home-stats.html`), calculades a cada build: anys des del
-  1999 (27), projectes (35), clients («Més de 15»: 17 entrades diferents, arrodonit a 5),
-  projectes web (24) i aplicacions (9). `static/js/home-counter.js` compta de 0 al total quan el
+- **Xifres animades** (`layouts/partials/home-stats.html`). Versió final, decidida amb Joan el
+  12/12 després de veure l'històric de facturació: **27 anys** (des del 1999, calculat), **més de
+  150 clients i encàrrecs** (`$clientsFloor`, arrodonit a la baixa), **35 casos documentats** (les
+  fitxes), **24 projectes web** i **9 aplicacions** (calculats pels serveis) i **100 % programari
+  lliure**. Abans deia «35 projectes realitzats» i «més de 15 clients», que es llegia com el total
+  de 27 anys quan només era el portfolio. `static/js/home-counter.js` compta de 0 al total quan el
   bloc entra a la pantalla; sense JS o amb moviment reduït el valor final ja és a l'HTML. Els dos
   scripts es carreguen amb `?v=<hash del fitxer>` perquè el `.htaccess` els dona un any de caché.
-  Claus i18n noves: `home_stats_aria`, `home_stat_{years,projects,clients,web,apps}`, `home_stat_more`.
+  Claus i18n: `home_stats_aria`, `home_stat_{years,projects,clients,web,apps,free}`, `home_stat_more`.
 - **Imatges sense ampliar** (`render-image.html`): abans es generaven variants de 400/800/1400 px
   encara que l'original fos més petit; ara els candidats no passen de l'amplada original i
   `width`/`height` són les de l'original. A `.project-content img` `width: 100%` passa a
@@ -61,6 +64,13 @@
   desbordament a 390 i 1280 px**, taules idèntiques en contingut abans i després del hook, portada
   correcta amb moviment reduït (canvi sense animació, xifres al valor final).
 - Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `59d61be`.
+- **Decisió de les xifres (Joan, 12/12)**: l'històric de facturació des del 1999 supera els
+  **200 clients i encàrrecs** (Tattoo-Sum, FAVB, Casal de Barri de Prosperitat, Marhaba,
+  Twototango, Hotel Peninsular, Autoescola Magí, Lomo y Queso, Dominiques de l'Ensenyament…),
+  però al web només hi ha una part dels darrers anys. Per això la portada deixa de dir «35
+  projectes realitzats» i «més de 15 clients» (es llegia com el total de la vida professional) i
+  passa a «35 casos documentats» i «més de 150 clients i encàrrecs», amb **100 % programari
+  lliure** al final. El recompte exacte de factures no cal: `$clientsFloor` és un mínim.
 - **Material de referència**: l'anunci i la nota de correcció del web viuen a
   `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (repo de l'app, commit `efd6597`). La pàgina
   ja no els necessita —està tot aplicat— i **no s'ha de reutilitzar enlloc més**: LinuxBCN no té

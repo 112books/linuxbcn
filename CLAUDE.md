@@ -1706,9 +1706,14 @@ la URL que faci link a la pàgina o al repositori en el cas d'aplicacions.»
   amb un empat de 0,16 s i respectant `prefers-reduced-motion`.
 
 *Portada — xifres*
-- `layouts/partials/home-stats.html` calcula a cada build: anys des del 1999 (27), projectes (35),
-  clients («Més de 15»), projectes web (24) i aplicacions (9). Icones SVG en línia, números en
-  monoespaiat.
+- `layouts/partials/home-stats.html`: **27 anys** (des del 1999), **més de 150 clients i
+  encàrrecs** (`$clientsFloor`: mínim arrodonit a la baixa — l'històric de facturació en té més
+  de 200), **35 casos documentats**, **24 projectes web**, **9 aplicacions** (les tres últimes
+  calculades dels serveis de cada fitxa) i **100 % programari lliure**. Icones SVG en línia,
+  números en monoespaiat.
+- Per què: amb «35 projectes realitzats» i «més de 15 clients» la portada semblava el total de 27
+  anys quan només és la part documentada al web (decidit amb Joan el 12/12). La graella és de 2
+  columnes en mòbil i 3 (3 × 2) a partir de 640 px.
 - `static/js/home-counter.js`: comptador de 0 al total quan el bloc entra a la pantalla
   (IntersectionObserver + rAF, amb xarxa de seguretat). Sense JS o amb moviment reduït, el valor
   final ja és a l'HTML.
