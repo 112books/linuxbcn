@@ -61,10 +61,10 @@
   desbordament a 390 i 1280 px**, taules idèntiques en contingut abans i després del hook, portada
   correcta amb moviment reduït (canvi sense animació, xifres al valor final).
 - Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `59d61be`.
-- **Material pendent d'ús**: l'anunci i la nota de correcció del web viuen a
+- **Material de referència**: l'anunci i la nota de correcció del web viuen a
   `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (repo de l'app, commit `efd6597`). La pàgina
-  ja no els necessita —tot aplicat—, però es conserven com a base per a una **entrada de blog** o
-  una **nota de premsa** sobre el llançament amb Homebrew (decisió de Joan, encara pendent).
+  ja no els necessita —està tot aplicat— i **no s'ha de reutilitzar enlloc més**: LinuxBCN no té
+  blog i no fa notes de premsa (confirmat per Joan el 12/12).
 
 ### Sessió — 2026-12-12 (sessió 2, DeepSeek)
 
@@ -583,9 +583,9 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
    morta (la plantilla ja no en fa res visible i el CSS només té regles neutres) — es pot treure
    o deixar-ho.
 5. ~~Deploy de les guies / fase 1b / llista de destacats CA-EN~~ — **FETS** (2026-11-19 i 2026-11-27).
-6. **Set Me Free (decisió de Joan):** l'anunci i la nota de correcció són a
-   `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (repo de l'app, `efd6597`). La pàgina ja no
-   els necessita; queden com a base per a una entrada de blog o una nota de premsa, si es volen fer.
+6. **Set Me Free:** aplicat a la pàgina (instal·lació amb Homebrew, uninstall i notes). L'anunci
+   original és a `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (repo de l'app, `efd6597`) com a
+   referència tècnica. **No hi ha blog ni notes de premsa** en aquest projecte: no se n'ha de fer res.
 
 ---
 
