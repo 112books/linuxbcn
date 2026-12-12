@@ -7,8 +7,8 @@ year: 2026
 date: 2026-07-13
 client: "LinuxBCN"
 sector: "tools"
-description: "Open-source WordPress plugin to integrate GoatCounter: cookieless analytics with a full stats dashboard in the WordPress admin."
-lastmod: "2026-07-16"
+description: "Open-source WordPress plugin for GoatCounter: cookieless analytics, Google Analytics history import and year-by-year reports."
+lastmod: "2026-12-12"
 draft: false
 serveis: ["tema-wordpress", "cas-propi"]
 web: "https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/"
@@ -38,23 +38,39 @@ We built the plugin from scratch.
 
 ---
 
-## Three tabs, five periods
+## Three tabs and a year selector
 
-The stats dashboard is organised in three views:
+The stats dashboard is organised in three views. The screenshots come from the **real favb.cat case** (the migration is explained further down):
 
-![Temporal tab — period selector, summary cards, SVG chart and day-of-week distribution](goatcounter-wp-temporal.png)
+![Temporal tab with favb.cat data — year selector (2023–2026), monthly chart, summary metrics and day-of-week distribution](goatcounter-wp-temporal.png)
 
 **Temporal** — The main view. Shows visits over time with an SVG bar chart, a summary of key metrics (total visits, page views, countries, top browser), and a day-of-week distribution with percentage and visit count.
 
-![Pages tab — top pages with WordPress title, direct link and percentage bar](goatcounter-wp-pages.png)
+![Pages tab with favb.cat's most visited sections and the date range of the selected year](goatcounter-wp-pages.png)
 
-**Pages** — Most visited pages with the WordPress page title (not just the URL), percentage, and a direct link.
+**Pages** — Most visited pages and sections with the WordPress page title (not just the URL), percentage, and a direct link.
 
 ![Devices tab — browsers, operating systems and countries with percentage bars](goatcounter-wp-devices.png)
 
 **Devices** — Browsers, operating systems and countries, all with visual percentage bars.
 
 The period selector is a five-option navigation bar: today, 7 days, 30 days, quarter (90 days) and year (365 days). The active tab is remembered across page reloads using localStorage.
+
+And since **v1.3.1**, above the chart there is a **year selector**: only years with visits are listed (2023, 2024, 2025, 2026…) and, once you pick one, the monthly chart, the heading and the date range follow that calendar year. That is what makes it possible to close an **annual report** with real data, or compare one year with another without exporting anything.
+
+---
+
+## A real case: favb.cat
+
+The Barcelona Federation of Neighbourhood Associations (FAVB) had years of history in Google Analytics and wanted out without losing the past. The whole switch:
+
+1. **Export** the Google Analytics 4 history from Looker Studio as a CSV.
+2. **Import it** into the plugin, under *Analytics → Import*: past visits reach GoatCounter with their original date, in batches, with a progress bar and no terminal. If you close the tab, it resumes where it was.
+3. **Cut the cord**: out goes the Google script. From that moment on, no cookies and no data to Google.
+
+The screenshots above are favb.cat's: whole years of history inside the site's own WordPress dashboard.
+
+The import is approximate by design: daily visits per page are kept, but hours, browsers and countries for those years are not. It's explained in the [migration guide](https://github.com/112books/goatcounter-wp/blob/main/docs/migrating-from-google-analytics.md).
 
 ---
 
@@ -65,7 +81,7 @@ The bar chart is SVG generated directly in PHP. It adapts its granularity automa
 - **Today**: bars per hour
 - **7 days**: bars per day
 - **30 days** and **quarter**: bars per week
-- **Year**: bars per month
+- **Year** or any calendar year from the selector: bars per month
 
 Brand red gradient fill, horizontal grid lines with values, and date labels adapted in Catalan (Mon–Sun for weekly periods).
 
@@ -75,7 +91,7 @@ Brand red gradient fill, horizontal grid lines with values, and date labels adap
 
 GoatCounter does not use cookies. It does not collect IP addresses or any personal data. Therefore, **no GDPR consent banner is required**.
 
-Data stays on GoatCounter's servers (or your own if you self-host). Nothing goes to Google, Meta, or any advertising platform.
+Data stays on GoatCounter's servers (or your own if you self-host). Nothing goes to Google, Meta, or any advertising platform. At favb.cat it translated into something very concrete: the site no longer loads any Google script and needs no banner at all.
 
 ---
 
@@ -89,9 +105,13 @@ Data stays on GoatCounter's servers (or your own if you self-host). Nothing goes
 
 ---
 
-## Latest update: v1.2.6
+## Latest update: v1.3.2
 
-As of v1.2.6, filters are unified: the **Pages** tab and **Sections** block use the same period selector as the metric cards and the timeline chart, with the corresponding date range.
+- **v1.3.0 — Google Analytics import**: new *Analytics → Import* screen to upload the Looker Studio CSV and send the history to GoatCounter through the API, keeping the original dates, in batches of 250 visits, with a progress bar and resume if the tab is closed. Automatic column detection in Catalan, Spanish and English.
+- **v1.3.1 — calendar-year filter**: 2023, 2024, 2025, 2026… Only years with visits are listed, and the chart, heading and date range follow the selected year.
+- **v1.3.2**: if the API query fails, the year filter no longer gets stuck on a single year.
+
+The new version is already in the WordPress.org directory. We are working on getting sites that already have the plugin to receive it as an **automatic update**, like any other plugin in the catalogue.
 
 ## Open source · Approved by WordPress.org
 
@@ -111,10 +131,11 @@ The full source code is also available on GitHub:
 
 ## Technology
 
-PHP · WordPress Plugin API · GoatCounter API v0 · SVG · CSS Grid · JavaScript · localStorage · GitHub Actions
+PHP · WordPress Plugin API · GoatCounter API v0 · CSV import (Looker Studio) · SVG · CSS Grid · JavaScript · localStorage · GitHub Actions
 
 ---
 
 → [wordpress.org/plugins/linuxbcn-analytics-for-goatcounter](https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/)
 → [github.com/112books/goatcounter-wp](https://github.com/112books/goatcounter-wp)
+→ [Guide: migrating from Google Analytics](https://github.com/112books/goatcounter-wp/blob/main/docs/migrating-from-google-analytics.md)
 → [112books.eu website — related project](/en/projectes/112books-theme/)

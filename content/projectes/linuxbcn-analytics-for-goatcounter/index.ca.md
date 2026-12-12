@@ -7,8 +7,8 @@ year: 2026
 date: 2026-07-13
 client: "LinuxBCN"
 sector: "eines"
-description: "Plugin de WordPress de codi obert per integrar GoatCounter: analítica sense cookies amb panell d'estadístiques al tauler d'administració."
-lastmod: "2026-07-16"
+description: "Plugin de WordPress de codi obert per integrar GoatCounter: analítica sense cookies, import de l'històric de Google Analytics i informes any a any."
+lastmod: "2026-12-12"
 draft: false
 serveis: ["tema-wordpress", "cas-propi"]
 web: "https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/"
@@ -38,23 +38,39 @@ Vam construir el plugin des de zero.
 
 ---
 
-## Tres pestanyes, cinc períodes
+## Tres pestanyes i un selector d'any
 
-El panell d'estadístiques s'organitza en tres vistes:
+El panell d'estadístiques s'organitza en tres vistes. Les captures són del **cas real de favb.cat** (més avall t'expliquem la migració):
 
-![Pestanya Temporal — selector de període, targetes de resum, gràfic SVG i distribució per dia de la setmana](goatcounter-wp-temporal.png)
+![Pestanya Temporal amb les dades de favb.cat — selector d'any (2023–2026), gràfic mensual, resum de mètriques i distribució per dia de la setmana](goatcounter-wp-temporal.png)
 
 **Temporal** — La vista principal. Mostra les visites en el temps amb un gràfic de barres SVG, resum de mètriques (visites totals, pàgines vistes, països, navegador principal) i la distribució per dia de la setmana amb percentatge i nombre de visites.
 
-![Pestanya Pàgines — pàgines més visitades amb títol, link i barra de percentatge](goatcounter-wp-pages.png)
+![Pestanya Pàgines amb les seccions més visitades de favb.cat i el rang de dates de l'any triat](goatcounter-wp-pages.png)
 
-**Pàgines** — Les pàgines més visitades amb el títol de la pàgina WordPress (no la URL), percentatge i accés directe a la pàgina.
+**Pàgines** — Les pàgines i seccions més visitades amb el títol de la pàgina WordPress (no la URL), percentatge i accés directe a la pàgina.
 
 ![Pestanya Dispositius — navegadors, sistemes operatius i països](goatcounter-wp-devices.png)
 
 **Dispositius** — Navegadors, sistemes operatius i països, tots amb barres de percentatge visuals.
 
 El selector de període és una barra de navegació de cinc opcions: avui, 7 dies, 30 dies, trimestre (90 dies) i any (365 dies). La pestanya activa es recorda entre recàrregues de pàgina gràcies a localStorage.
+
+I, des de la **v1.3.1**, a sobre del gràfic hi ha un **selector d'any**: només surten els anys que tenen visites (2023, 2024, 2025, 2026…) i, en triar-ne un, el gràfic mensual, el títol i el rang de dates segueixen aquell any natural. És el que permet tancar una **memòria anual** amb dades reals o comparar un any amb un altre sense exportar res.
+
+---
+
+## Un cas real: favb.cat
+
+La Federació d'Associacions de Veïns de Barcelona tenia anys d'històric a Google Analytics i volia sortir-ne sense perdre el passat. El canvi, sencer:
+
+1. **Exportar** l'històric de Google Analytics 4 des de Looker Studio, en CSV.
+2. **Importar-lo** al plugin, a *Analytics → Import*: les visites antigues arriben a GoatCounter amb la data original, per lots, amb barra de progrés i sense cap terminal. Si tanques la pestanya, es reprèn on era.
+3. **Tallar el cordó**: fora el script de Google. Des d'aquell moment, cap cookie i cap dada cap a Google.
+
+Les captures de dalt són les de favb.cat: anys sencers d'històric dins del tauler de WordPress del propi web.
+
+L'import és aproximat per disseny: es conserven les visites per dia i per pàgina, però no les hores, els navegadors ni els països d'aquells anys. Ho expliquem a la [guia de migració](https://github.com/112books/goatcounter-wp/blob/main/docs/migrating-from-google-analytics.md).
 
 ---
 
@@ -65,7 +81,7 @@ El gràfic de barres és SVG generat directament en PHP. Adapta la granularitat 
 - **Avui**: barres per hora
 - **7 dies**: barres per dia
 - **30 dies** i **trimestre**: barres per setmana
-- **Any**: barres per mes
+- **Any** o un any natural del selector: barres per mes
 
 Degradat vermell corporatiu, línies de guia horitzontals amb valors, i etiquetes de dates adaptades en català (Dl, Dt, Dc, Dj, Dv, Ds, Dg per als períodes setmanals).
 
@@ -75,7 +91,7 @@ Degradat vermell corporatiu, línies de guia horitzontals amb valors, i etiquete
 
 GoatCounter no fa servir cookies. No recull adreces IP ni cap altra dada personal. Per tant, **no cal cap banner de consentiment GDPR**.
 
-Les dades queden als servidors de GoatCounter (o als teus propis si el fas servir en mode self-hosted). Cap dada va a Google, Meta ni cap plataforma publicitària.
+Les dades queden als servidors de GoatCounter (o als teus propis si el fas servir en mode self-hosted). Cap dada va a Google, Meta ni cap plataforma publicitària. A favb.cat es va traduir en una cosa molt concreta: el web ja no carrega cap script de Google i no necessita cap banner.
 
 ---
 
@@ -89,9 +105,13 @@ Les dades queden als servidors de GoatCounter (o als teus propis si el fas servi
 
 ---
 
-## Última actualització: v1.2.6
+## Última actualització: v1.3.2
 
-A partir de la v1.2.6 els filtres s'han unificat: la pestanya **Pàgines** i el bloc **Seccions** fan servir el mateix selector de període que les mètriques i el gràfic temporal, amb el rang de dates corresponent.
+- **v1.3.0 — import des de Google Analytics**: pantalla nova *Analytics → Import* per pujar el CSV de Looker Studio i enviar l'històric a GoatCounter per API, amb les dates originals, lots de 250 visites, barra de progrés i represa si tanques la pestanya. Detecció automàtica de columnes en català, castellà i anglès.
+- **v1.3.1 — filtre per any natural**: 2023, 2024, 2025, 2026… Només surten els anys amb visites, i el gràfic, el títol i el rang de dates segueixen l'any triat.
+- **v1.3.2**: si la consulta a l'API falla, el filtre d'any ja no es queda encallat en un sol any.
+
+La versió nova ja és al directori de WordPress.org. Estem treballant perquè els webs que ja tenen el plugin la rebin com a **actualització automàtica**, com qualsevol altre plugin del catàleg.
 
 ## Codi obert · Aprovat per WordPress.org
 
@@ -111,10 +131,11 @@ El codi font és també accessible a GitHub:
 
 ## Tecnologia
 
-PHP · WordPress Plugin API · GoatCounter API v0 · SVG · CSS Grid · JavaScript · localStorage · GitHub Actions
+PHP · WordPress Plugin API · GoatCounter API v0 · Import de CSV (Looker Studio) · SVG · CSS Grid · JavaScript · localStorage · GitHub Actions
 
 ---
 
 → [wordpress.org/plugins/linuxbcn-analytics-for-goatcounter](https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/)
 → [github.com/112books/goatcounter-wp](https://github.com/112books/goatcounter-wp)
+→ [Guia: migrar des de Google Analytics](https://github.com/112books/goatcounter-wp/blob/main/docs/migrating-from-google-analytics.md)
 → [Web de 112books.eu — projecte relacionat](/ca/projectes/112books-theme/)
