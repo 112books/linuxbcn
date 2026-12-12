@@ -7,11 +7,11 @@ year: 2026
 date: 2026-12-04
 client: "LinuxBCN"
 sector: "MacOSX Apps"
-description: "DNS firewall for macOS: encrypts lookups (DNS-over-HTTPS), blocks 270,000 ad and tracking domains, and runs from the menu bar. Free software."
+description: "DNS firewall for macOS: encrypts lookups (DNS-over-HTTPS), blocks 270,000 ad and tracking domains and installs with Homebrew."
 image: "favaritx-logo.png"
 image_style: "icon"
 card_image_contain: true
-lastmod: "2026-12-04"
+lastmod: "2026-12-12"
 draft: false
 serveis: ["macos-app", "cas-propi"]
 repo: "https://github.com/112books/favaritx"

@@ -7,7 +7,7 @@ year: 2026
 date: 2026-12-04
 client: "LinuxBCN"
 sector: "MacOSX Apps"
-description: "Free macOS app that shows memory pressure, tells you what is using your RAM, and lets you quit apps or purge memory in one click. Built for 8 GB Macs."
+description: "Free macOS app that shows memory pressure, tells you what is using your RAM, and lets you quit apps or purge memory in one click. Installs with Homebrew."
 image: "setmefree-icona.png"
 lastmod: "2026-12-12"
 draft: false

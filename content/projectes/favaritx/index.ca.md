@@ -7,11 +7,11 @@ year: 2026
 date: 2026-12-04
 client: "LinuxBCN"
 sector: "MacOSX Apps"
-description: "Tallafoc de DNS per a macOS: xifra les consultes (DNS-over-HTTPS), bloqueja 270.000 dominis de publicitat i rastreig i es controla des de la barra de menús."
+description: "Tallafoc de DNS per a macOS: xifra les consultes (DNS-over-HTTPS), bloqueja 270.000 dominis de publicitat i rastreig i s'instal·la amb Homebrew."
 image: "favaritx-logo.png"
 image_style: "icon"
 card_image_contain: true
-lastmod: "2026-12-04"
+lastmod: "2026-12-12"
 draft: false
 serveis: ["macos-app", "cas-propi"]
 repo: "https://github.com/112books/favaritx"

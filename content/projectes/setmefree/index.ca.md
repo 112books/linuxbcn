@@ -7,7 +7,7 @@ year: 2026
 date: 2026-12-04
 client: "LinuxBCN"
 sector: "MacOSX Apps"
-description: "App lliure per a macOS que mostra la pressió de memòria, diu qui gasta més RAM i permet tancar programes o purgar memòria amb un clic."
+description: "App lliure per a macOS: mostra la pressió de memòria, diu qui gasta més RAM i permet tancar programes o purgar memòria. S'instal·la amb Homebrew."
 image: "setmefree-icona.png"
 lastmod: "2026-12-12"
 draft: false
