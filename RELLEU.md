@@ -23,9 +23,9 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: plugin de GoatCounter — import de Google Analytics, selector d any i el cas de favb.cat` (`b60b48b`) |
+| Darrer commit | `content: el plugin de GoatCounter ja s'actualitza sol des de WordPress.org` (`8a06730`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants i xifres; Favàritx i Set Me Free amb Homebrew; fitxa del plugin de GoatCounter amb import de Google Analytics, selector d'any i el cas de favb.cat; imatges a mida real. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
-| Staging | ✅ al dia (2026-12-12): `gh-pages` `6414e9b` (build `--environment staging`, `noindex`) |
+| Staging | ✅ al dia (2026-12-12): `gh-pages` `ec03903` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
@@ -46,16 +46,17 @@
     navegadors i països no.
   - «Tres pestanyes i un selector d'any»: el filtre per any natural (v1.3.1) i per a què serveix
     (memòria anual, comparar anys sense exportar res).
-  - «Última actualització: v1.3.2» amb els tres canvis (1.3.0 import, 1.3.1 filtre, 1.3.2 correcció)
-    i l'estat real: la **1.3.2 ja és al directori de WordPress.org** (al JSON-LD de la fitxa,
-    `softwareVersion: 1.3.2`), pendent que surti com a **actualització automàtica** als webs que ja
-    la tenen.
+  - «Última actualització: v1.3.2» amb els tres canvis (1.3.0 import, 1.3.1 filtre, 1.3.2 correcció).
+    **L'actualització automàtica ja funciona**: Joan la va veure sortir al tauler de nau bostik el
+    12/12, així que la pàgina diu que arriba com a actualització automàtica (abans deia que hi
+    estàvem treballant).
   - `description` ≤160 caràcters i `lastmod: 2026-12-12`; enllaç a la guia de migració del repo.
 - **Verificat amb el skill `browser-automation`** (headless): HTTP 200, **0 errors de consola**,
   **0 peticions fallides**, **0 desbordament** a 390 i 1280 px, i les quatre captures carreguen.
   Complementa el que ja fèiem amb `chrome-headless-shell --dump-dom`.
 - 340 blocs JSON-LD (0 errors), 0 enllaços interns trencats. Desplegat a producció (IndexNow 200, 124
-  URLs) i staging `gh-pages` `6414e9b`.
+  URLs) i staging `gh-pages` `6414e9b`; després, amb la nota de l'actualització automàtica,
+  `gh-pages` `ec03903`.
 
 **Lliçó operativa (per a futurs agents):** l'agent no pot veure imatges i Vision falla segons el
 sandbox. Per identificar captures de pantalla, OCR amb el framework Vision de macOS:

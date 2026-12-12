@@ -1772,6 +1772,9 @@ es vegi gran, cal servir-la gran (no s'amplia res al navegador).
   fallides, 0 desbordament a 390/1280 px. Complementa `chrome-headless-shell --dump-dom`.
 - 340 blocs JSON-LD (0 errors), 0 enllaços interns trencats. Desplegat a producció (IndexNow 200,
   124 URLs) i staging `6414e9b`.
+- **L'actualització automàtica ja surt** (comprovat per Joan a nau bostik, 12/12): la pàgina diu que
+  el plugin «arriba com a actualització automàtica al tauler de WordPress»; abans deia que hi
+  estàvem treballant. Desplegat de nou (staging `ec03903`).
 
 **Lliçó operativa:** l'agent no veu imatges. Per identificar una captura de pantalla, OCR amb
 Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift img.png` amb
