@@ -62,12 +62,13 @@ La condició principal era que **no es pogués perdre mai cap feina**:
 
 El codi és lliure (llicència MIT) i és a GitHub: **[github.com/112books/set-me-free](https://github.com/112books/set-me-free)**.
 
-**La manera més fàcil — Homebrew:** l'app és **instal·lable amb Homebrew des del nostre tap** ([112books/homebrew-tap](https://github.com/112books/homebrew-tap)), amb dues ordres:
+**La manera més fàcil — Homebrew:** l'app és **instal·lable amb Homebrew des del nostre tap** ([112books/homebrew-tap](https://github.com/112books/homebrew-tap)), amb una sola ordre:
 
 ```bash
-brew tap 112books/tap
-brew install --cask set-me-free
+brew install --cask 112books/tap/set-me-free
 ```
+
+Homebrew et preguntarà si vols confiar en aquesta cask (respondre «y»): des de la versió 6, les casks de taps de tercers no es carreguen sense permís explícit. Només autoritza aquesta cask, no la resta del tap.
 
 I per actualitzar-la quan surti una versió nova:
 
@@ -75,7 +76,7 @@ I per actualitzar-la quan surti una versió nova:
 brew upgrade --cask set-me-free
 ```
 
-Cal fer el `tap` primer: `brew install --cask set-me-free` tot sol no la troba, perquè no és al catàleg central de Homebrew. El tap s'actualitza poques hores després de cada versió.
+El **nom complet** és important: `brew install --cask set-me-free` tot sol no la troba, perquè no és al catàleg central de Homebrew. Si prefereixes separar els passos (o ja tens el tap), l'equivalent és `brew tap 112books/tap`, `brew trust --cask 112books/tap/set-me-free` i `brew install --cask set-me-free`. El tap s'actualitza poques hores després de cada versió.
 
 Funciona a **macOS 14 o posterior amb Apple Silicon**; el binari publicat és arm64.
 
@@ -102,6 +103,16 @@ o bé amb **Configuració del Sistema → Privadesa i seguretat → Obrir igualm
 **Opcional:** per defecte, cada purga demana la contrasenya o Touch ID. Si vols purgar sense que te la demani, executa `./scripts/install-sudoers.sh`. Aquest script crea una regla que només permet executar `purge`.
 
 ## Com desinstal·lar-la
+
+Si l'has instal·lada amb Homebrew:
+
+```bash
+brew uninstall --zap --cask set-me-free
+```
+
+(`--zap` esborra també les preferències.) Si vols revocar la confiança del tap: `brew untrust --cask 112books/tap/set-me-free`.
+
+Si l'has compilada des del codi:
 
 ```bash
 ./scripts/uninstall.sh

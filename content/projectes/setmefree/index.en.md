@@ -62,12 +62,13 @@ The main requirement was that **no work could ever be lost**:
 
 The code is free software (MIT licence) and lives on GitHub: **[github.com/112books/set-me-free](https://github.com/112books/set-me-free)**.
 
-**The easy way — Homebrew:** the app is **installable with Homebrew from our tap** ([112books/homebrew-tap](https://github.com/112books/homebrew-tap)), in two commands:
+**The easy way — Homebrew:** the app is **installable with Homebrew from our tap** ([112books/homebrew-tap](https://github.com/112books/homebrew-tap)), in a single command:
 
 ```bash
-brew tap 112books/tap
-brew install --cask set-me-free
+brew install --cask 112books/tap/set-me-free
 ```
+
+Homebrew will ask whether to trust this cask (answer "y"): since version 6, casks from third-party taps are not loaded without explicit permission. It only authorises this one cask, not the whole tap.
 
 And to update it when a new version comes out:
 
@@ -75,7 +76,7 @@ And to update it when a new version comes out:
 brew upgrade --cask set-me-free
 ```
 
-You need the `tap` first: `brew install --cask set-me-free` on its own won't find it, because it isn't in Homebrew's central catalogue. The tap is updated a few hours after each release.
+The **fully qualified name** matters: `brew install --cask set-me-free` on its own won't find it, because it isn't in Homebrew's central catalogue. If you'd rather split the steps (or already have the tap), the equivalent is `brew tap 112books/tap`, `brew trust --cask 112books/tap/set-me-free` and `brew install --cask set-me-free`. The tap is updated a few hours after each release.
 
 It runs on **macOS 14 or later with Apple Silicon**; the published binary is arm64.
 
@@ -102,6 +103,16 @@ or **System Settings → Privacy & Security → Open Anyway**.
 **Optional:** by default, each purge asks for your password or Touch ID. To purge without being asked, run `./scripts/install-sudoers.sh`. The script creates a rule that only allows running `purge`.
 
 ## How to uninstall it
+
+If you installed it with Homebrew:
+
+```bash
+brew uninstall --zap --cask set-me-free
+```
+
+(`--zap` also removes the preferences.) To revoke trust in the tap: `brew untrust --cask 112books/tap/set-me-free`.
+
+If you built it from source:
 
 ```bash
 ./scripts/uninstall.sh
