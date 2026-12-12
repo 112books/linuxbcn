@@ -1738,5 +1738,21 @@ la URL que faci link a la pàgina o al repositori en el cas d'aplicacions.»
 **Norma nova:** les imatges del contingut es mostren a la seva mida intrínseca; perquè una captura
 es vegi gran, cal servir-la gran (no s'amplia res al navegador).
 
+---
+
+## 54. Historial de tasques — 2026-12-12 (sessió 3)
+
+**Favàritx i Set Me Free: descripcions amb Homebrew**
+
+- Handoff de l'altra sessió a `AppsMacOSx/set-me-free/docs/handoff-linuxbcn-homebrew.md` (`ea1ca89`).
+  La fitxa de Favàritx CA+EN amb la instal·lació per Homebrew ja la va fer aquella sessió (`b7b7272`);
+  verificat en viu amb els tres `curl` del handoff.
+- Aquí només quedava el punt 2: **`description` i `lastmod`** de Favàritx i Set Me Free (CA+EN) amb
+  Homebrew, ≤160 caràcters (144/125 i 145/153). És el text de les metes, de l'OG i del JSON-LD.
+- Desplegat a producció (IndexNow 200, 124 URLs) i staging `d72336a`.
+
+**Norma nova:** si una app s'instal·la amb Homebrew, la `description` de la fitxa ho ha de dir
+(és el text que surt a les metes i a les targetes socials).
+
 *Última actualització: 2026-12-12*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*

@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-12** (DeepSeek: portada amb missatge aleatori i xifres animades; imatges, codi i taules sense desbordar; sessió tancada).
+> Última actualització: **2026-12-12** (DeepSeek: portada amb variants i xifres; Favàritx i Set Me Free amb descripcions de Homebrew).
 
 ---
 
@@ -23,12 +23,31 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `docs: l'anunci de set me free queda per a blog o nota de premsa` (`20462e2`) |
+| Darrer commit | `content: descripcions de Favàritx i Set Me Free amb Homebrew` (`40b6f59`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants aleatòries i xifres animades, Set Me Free amb Homebrew (nom complet de la cask), imatges a mida real, codi i taules sense desbordar. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
-| Staging | ✅ al dia (2026-12-12): `gh-pages` `59d61be` (build `--environment staging`, `noindex`) |
+| Staging | ✅ al dia (2026-12-12): `gh-pages` `d72336a` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-12 (sessió 4, DeepSeek)
+
+**Favàritx i Set Me Free: descripcions amb Homebrew**
+
+- Punt de partida: el handoff de l'altra sessió, `AppsMacOSx/set-me-free/docs/handoff-linuxbcn-homebrew.md`
+  (repo de l'app, commit `ea1ca89`), que recomanava verificar abans de tocar res.
+- **Ja era fet per l'altra sessió** (commit `b7b7272`): la fitxa de Favàritx CA+EN amb la secció
+  d'instal·lació (ordre única `brew install --cask 112books/tap/favaritz`, avís del `brew trust`
+  d'Homebrew 6, actualitzar/desinstal·lar, contrasenya pel dimoni `com.favaritx.dnsd` i `install.sh`
+  auditable). Verificat en viu amb els tres `curl` del handoff: 1 coincidència a cada pàgina.
+- **Fet aquí (l'únic que quedava)**: `description` i `lastmod` de Favàritx i Set Me Free (CA+EN)
+  amb Homebrew —és el text de les metes i del JSON-LD—, a ≤160 caràcters:
+  144/125 (Favàritx) i 145/153 (Set Me Free).
+- **No fet, a posta**: el punt 3 (fets tècnics) i el 4 (deploy) del handoff ja estaven aplicats; no
+  s'ha copiat el handoff al repo (és material de traspàs, no de web) i l'entrada de blog queda
+  descartada: LinuxBCN no té blog ni fa notes de premsa.
+- Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `d72336a`; noms de versió
+  i `sha256` de les casks verificats pel handoff (favaritz 1.1.1, set-me-free 0.2.2).
 
 ### Sessió — 2026-12-12 (sessió 3, DeepSeek)
 
