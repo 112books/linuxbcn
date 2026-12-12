@@ -47,12 +47,40 @@ That has one good consequence and one bad one:
 ## Requirements
 
 - macOS 14 or later.
-- The *Command Line Tools* (`xcode-select --install`). **You don't need full Xcode.**
-- Willingness to spend half an hour in the terminal. There is no graphical installer.
+- Administrator rights: the DNS daemon and the pf rules belong to the system.
+- The published binary is **arm64** (Apple Silicon); on an Intel Mac, build it yourself.
+- To build: the *Command Line Tools* (`xcode-select --install`). **You don't need full Xcode.**
 
-It's free software (**GPL-3.0**) and needs no subscription. It isn't signed with Apple's paid certificate, so it isn't distributed as a double-click `.dmg`: you build it from source. For a technical user that's even better, because you know exactly what's inside.
+It's free software (**GPL-3.0**) and needs no subscription. It isn't signed with Apple's paid certificate, so it isn't in the App Store and isn't shipped as a double-click `.dmg`. You install it with Homebrew or from the release zip, and in both cases the thing doing the work is the project's own `install.sh`, which you can read first.
 
 ## Installation
+
+**The easy way — Homebrew:**
+
+```bash
+brew install --cask 112books/tap/favaritz
+```
+
+Two things to know before using it:
+
+- **It asks for your password.** The cask runs the project's `install.sh` with
+  administrator rights, because it installs a system daemon, edits `/etc/pf.conf` and
+  points the Mac's DNS at the local proxy.
+- **Homebrew will ask whether to trust the cask.** Since Homebrew 6, casks from
+  third-party taps are not loaded without explicit permission; answering "y" authorises
+  only this cask, not the whole tap.
+
+Update: `brew upgrade --cask favaritz` · Uninstall: `brew uninstall --cask favaritz`
+
+**With the release zip** (no Homebrew, nothing to compile): download the latest version
+from the [releases page](https://github.com/112books/favaritx/releases/latest), unzip it
+and run:
+
+```bash
+sudo ./install.sh
+```
+
+**From source** (on an Intel Mac or to change the code):
 
 ```bash
 git clone https://github.com/112books/favaritx.git
@@ -113,6 +141,14 @@ sudo ./install.sh --set dnsFallback=false   # proxy only, no fallback
 ```
 
 ## Uninstalling
+
+If you installed it with Homebrew:
+
+```bash
+brew uninstall --cask favaritz
+```
+
+If you installed it from the zip or from source:
 
 ```bash
 sudo ./uninstall.sh           # restores DNS, removes rules, binaries and the app
