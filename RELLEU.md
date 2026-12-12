@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-12** (DeepSeek: portada amb missatge aleatori i xifres animades; imatges, codi i taules sense desbordar).
+> Última actualització: **2026-12-12** (DeepSeek: portada amb missatge aleatori i xifres animades; imatges, codi i taules sense desbordar; sessió tancada).
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `feat: portada amb missatge aleatori i xifres animades; imatges, codi i taules que no desborden` (`5e0fa2b`) |
+| Darrer commit | `docs: l'anunci de set me free queda per a blog o nota de premsa` (`20462e2`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants aleatòries i xifres animades, Set Me Free amb Homebrew (nom complet de la cask), imatges a mida real, codi i taules sense desbordar. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
 | Staging | ✅ al dia (2026-12-12): `gh-pages` `59d61be` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
@@ -576,13 +576,16 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
    correus `joan@` i `hola@`, esborrar el token vell de GoatCounter i captura de `votacio-public`
    (l'app va obrir l'**1/12**). ~~Certificat de `blog.pocallum.cat` (22/12)~~ → **resolt**: vàlid
    fins al 2027-02-21.
-3. **Staging:** al dia (`gh-pages` `0dbd928`, build del 6/12). Ordre quan es toqui res:
+3. **Staging:** al dia (`gh-pages` `59d61be`, build del 12/12). Ordre quan es toqui res:
    build staging → opció 4 → build producció → opció 5.
 4. **Opcional (neteja):** ~~bundles amb majúscules o punts~~ → **fet** (`app-positivador`,
    `linuxbcn-analytics-for-goatcounter`). Queda: `featured: true` al frontmatter és metadata
    morta (la plantilla ja no en fa res visible i el CSS només té regles neutres) — es pot treure
    o deixar-ho.
 5. ~~Deploy de les guies / fase 1b / llista de destacats CA-EN~~ — **FETS** (2026-11-19 i 2026-11-27).
+6. **Set Me Free (decisió de Joan):** l'anunci i la nota de correcció són a
+   `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (repo de l'app, `efd6597`). La pàgina ja no
+   els necessita; queden com a base per a una entrada de blog o una nota de premsa, si es volen fer.
 
 ---
 
