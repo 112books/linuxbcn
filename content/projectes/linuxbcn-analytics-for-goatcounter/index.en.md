@@ -111,7 +111,7 @@ Data stays on GoatCounter's servers (or your own if you self-host). Nothing goes
 - **v1.3.1 — calendar-year filter**: 2023, 2024, 2025, 2026… Only years with visits are listed, and the chart, heading and date range follow the selected year.
 - **v1.3.2**: if the API query fails, the year filter no longer gets stuck on a single year.
 
-The new version is already in the WordPress.org directory. We are working on getting sites that already have the plugin to receive it as an **automatic update**, like any other plugin in the catalogue.
+The new version is already in the WordPress.org directory and it arrives as an **automatic update** in the WordPress dashboard, like any other plugin in the catalogue: no ZIP to download and no files to touch.
 
 ## Open source · Approved by WordPress.org
 

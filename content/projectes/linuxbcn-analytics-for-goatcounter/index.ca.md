@@ -111,7 +111,7 @@ Les dades queden als servidors de GoatCounter (o als teus propis si el fas servi
 - **v1.3.1 — filtre per any natural**: 2023, 2024, 2025, 2026… Només surten els anys amb visites, i el gràfic, el títol i el rang de dates segueixen l'any triat.
 - **v1.3.2**: si la consulta a l'API falla, el filtre d'any ja no es queda encallat en un sol any.
 
-La versió nova ja és al directori de WordPress.org. Estem treballant perquè els webs que ja tenen el plugin la rebin com a **actualització automàtica**, com qualsevol altre plugin del catàleg.
+La versió nova ja és al directori de WordPress.org i arriba com a **actualització automàtica** al tauler de WordPress, com qualsevol altre plugin del catàleg: no cal descarregar cap zip ni tocar cap fitxer.
 
 ## Codi obert · Aprovat per WordPress.org
 
