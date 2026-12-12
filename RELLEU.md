@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-12** (DeepSeek: portada amb variants i xifres; Favàritx i Set Me Free amb descripcions de Homebrew).
+> Última actualització: **2026-12-12** (DeepSeek: portada amb variants i xifres; Favàritx i Set Me Free amb descripcions de Homebrew; sessió tancada).
 
 ---
 
@@ -23,8 +23,8 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: descripcions de Favàritx i Set Me Free amb Homebrew` (`40b6f59`) |
-| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants aleatòries i xifres animades, Set Me Free amb Homebrew (nom complet de la cask), imatges a mida real, codi i taules sense desbordar. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
+| Darrer commit | `content: descripcions de Favàritx i Set Me Free amb Homebrew` (`40b6f59`) · docs `3066b8b` |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants aleatòries i xifres animades; Favàritx i Set Me Free amb Homebrew (instal·lació i descripcions); imatges a mida real; codi i taules sense desbordar. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
 | Staging | ✅ al dia (2026-12-12): `gh-pages` `d72336a` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
