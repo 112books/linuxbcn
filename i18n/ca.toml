@@ -86,10 +86,13 @@ other = "LinuxBCN en xifres"
 other = "anys d'ofici"
 
 [home_stat_projects]
-other = "projectes realitzats"
+other = "casos documentats"
 
 [home_stat_clients]
-other = "clients"
+other = "clients i encàrrecs"
+
+[home_stat_free]
+other = "programari lliure"
 
 [home_stat_web]
 other = "projectes web"

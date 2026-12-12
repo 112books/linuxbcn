@@ -86,10 +86,13 @@ other = "LinuxBCN in numbers"
 other = "years of work"
 
 [home_stat_projects]
-other = "projects delivered"
+other = "documented cases"
 
 [home_stat_clients]
-other = "clients"
+other = "clients and jobs"
+
+[home_stat_free]
+other = "free software"
 
 [home_stat_web]
 other = "web projects"

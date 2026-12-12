@@ -441,8 +441,15 @@ hr {
   margin: 2.5rem 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-  gap: 1.75rem 1.5rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem 1.25rem;
+}
+
+/* Sis xifres: 2 columnes al mòbil, 3 a partir de tauleta (3 × 2 files) */
+@media (min-width: 640px) {
+  .home-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 .home-stat {
@@ -464,7 +471,7 @@ hr {
 }
 
 .home-stat__num,
-.home-stat__plus {
+.home-stat__suffix {
   font-family: var(--mono);
   font-size: 1.85rem;
   line-height: 1;
@@ -473,9 +480,9 @@ hr {
   letter-spacing: -0.02em;
 }
 
-.home-stat__plus {
+.home-stat__suffix {
   color: var(--accent-text);
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   padding-top: 0.1rem;
 }
 
