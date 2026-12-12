@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-12** (DeepSeek: «com accedir-hi» a les fitxes; Set Me Free amb Homebrew).
+> Última actualització: **2026-12-12** (DeepSeek: portada amb missatge aleatori i xifres animades; imatges, codi i taules sense desbordar).
 
 ---
 
@@ -23,12 +23,44 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: set me free — instal·lació amb Homebrew i fora el zip 0.2.1` (`0638994`) |
-| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): «Com accedir-hi» a les 35 fitxes (CA+EN) i Set Me Free amb Homebrew, CSS `f4acc03`, comprovació amb `?v=` i **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min o s'evita amb `?v=` |
-| Staging | ✅ al dia (2026-12-12): `gh-pages` `64a86b9` (build `--environment staging`, `noindex`); verificat en línia amb el bloc d'accés i la pàgina de Set Me Free |
+| Darrer commit | `feat: portada amb missatge aleatori i xifres animades; imatges, codi i taules que no desborden` (`5e0fa2b`) |
+| Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants aleatòries i xifres animades, Set Me Free amb Homebrew (nom complet de la cask), imatges a mida real, codi i taules sense desbordar. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
+| Staging | ✅ al dia (2026-12-12): `gh-pages` `59d61be` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-12 (sessió 3, DeepSeek)
+
+**Portada dinàmica, xifres i correcció del codi i les imatges**
+
+- **Missatge principal aleatori**: `hero_variants` al frontmatter de `content/_index.{ca,en}.md`
+  (3 variants a més de la principal). L'HTML serveix sempre la variant principal —la que indexen els
+  cercadors i la que es veu sense JS—; `static/js/hero.js` en tria una a l'atzar amb un empat de
+  0,16 s i, amb `prefers-reduced-motion`, la canvia sense animació.
+- **Xifres animades** (`layouts/partials/home-stats.html`), calculades a cada build: anys des del
+  1999 (27), projectes (35), clients («Més de 15»: 17 entrades diferents, arrodonit a 5),
+  projectes web (24) i aplicacions (9). `static/js/home-counter.js` compta de 0 al total quan el
+  bloc entra a la pantalla; sense JS o amb moviment reduït el valor final ja és a l'HTML. Els dos
+  scripts es carreguen amb `?v=<hash del fitxer>` perquè el `.htaccess` els dona un any de caché.
+  Claus i18n noves: `home_stats_aria`, `home_stat_{years,projects,clients,web,apps}`, `home_stat_more`.
+- **Imatges sense ampliar** (`render-image.html`): abans es generaven variants de 400/800/1400 px
+  encara que l'original fos més petit; ara els candidats no passen de l'amplada original i
+  `width`/`height` són les de l'original. A `.project-content img` `width: 100%` passa a
+  `max-width` (i a la regla parell, `max-width: 88%`). Efecte: la captura del panell de Set Me Free
+  (319 px) es veu a la seva mida —abans s'estirava a 636 px i es veia borrosa—; les imatges grans no
+  canvien. Variants processades: 429 → 420.
+- **Codi**: la CSP (`style-src 'self'`) bloquejava els estils en línia de Chroma, i els blocs de
+  codi sortien sense estil i desbordaven en mòbil. Ara `[markup.highlight] noClasses = false` i una
+  paleta pròpia `.chroma` a `main.css`, amb `pre { overflow-x: auto }`.
+- **Taules**: `render-table.html` les embolcalla en `.table-wrap` (desplaçament horitzontal propi,
+  `tabindex="0"` i `role="region"`): la taula de `/guies/hugo-vs-wordpress/` desbordava 111 px a
+  390 px. També `overflow-wrap: break-word` als enllaços del contingut (una URL llarga feia 8 px de
+  desbordament a `favaritx`).
+- **Verificat**: 340 blocs JSON-LD amb 0 errors, 0 enllaços interns trencats, **12 pàgines sense
+  desbordament a 390 i 1280 px**, taules idèntiques en contingut abans i després del hook, portada
+  correcta amb moviment reduït (canvi sense animació, xifres al valor final).
+- Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `59d61be`.
 
 ### Sessió — 2026-12-12 (sessió 2, DeepSeek)
 

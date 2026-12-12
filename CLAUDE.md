@@ -1694,5 +1694,44 @@ la URL que faci link a la pàgina o al repositori en el cas d'aplicacions.»
 
 **Norma nova:** cada projecte nou ha de portar `web:` o `repo:` al frontmatter (o els dos).
 
+---
+
+## 53. Historial de tasques — 2026-12-12 (sessió 2)
+
+**Portada dinàmica, xifres animades, imatges a mida real i codi sense desbordar**
+
+*Portada — missatge aleatori*
+- `hero_variants` al frontmatter de `content/_index.{ca,en}.md`: 3 variants més de la principal.
+  L'HTML serveix sempre la principal (SEO + sense JS); `static/js/hero.js` en tria una a l'atzar,
+  amb un empat de 0,16 s i respectant `prefers-reduced-motion`.
+
+*Portada — xifres*
+- `layouts/partials/home-stats.html` calcula a cada build: anys des del 1999 (27), projectes (35),
+  clients («Més de 15»), projectes web (24) i aplicacions (9). Icones SVG en línia, números en
+  monoespaiat.
+- `static/js/home-counter.js`: comptador de 0 al total quan el bloc entra a la pantalla
+  (IntersectionObserver + rAF, amb xarxa de seguretat). Sense JS o amb moviment reduït, el valor
+  final ja és a l'HTML.
+- Els scripts porten `?v=<hash del fitxer>`: el `.htaccess` els dona un any de caché.
+
+*Imatges*
+- `render-image.html` ja no amplia: candidats ≤ amplada original i `width`/`height` de l'original.
+- `.project-content img`: `width: 100%` → `max-width` (`max-width: 88%` a la regla parell).
+  La captura del panell de Set Me Free (319 px) es veu a la seva mida; les grans, igual que abans.
+
+*Codi i taules*
+- CSP `style-src 'self'` bloquejava els estils en línia de Chroma → `[markup.highlight] noClasses = false`
+  i paleta pròpia `.chroma`; `pre { overflow-x: auto }`.
+- `render-table.html` embolcalla les taules en `.table-wrap` (desplaçament propi, `tabindex` i
+  `role="region"`). `overflow-wrap: break-word` als enllaços del contingut.
+
+*Verificació*
+- 340 blocs JSON-LD (0 errors), 0 enllaços interns trencats, 12 pàgines sense desbordament a 390 i
+  1280 px, taules idèntiques abans/després del hook, portada correcta amb moviment reduït.
+- Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `59d61be`.
+
+**Norma nova:** les imatges del contingut es mostren a la seva mida intrínseca; perquè una captura
+es vegi gran, cal servir-la gran (no s'amplia res al navegador).
+
 *Última actualització: 2026-12-12*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
