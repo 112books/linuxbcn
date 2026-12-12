@@ -110,7 +110,7 @@ If you installed it with Homebrew:
 brew uninstall --zap --cask set-me-free
 ```
 
-(`--zap` also removes the preferences.) To revoke trust in the tap: `brew untrust --cask 112books/tap/set-me-free`.
+(`--zap` also removes the preferences.) Homebrew revokes the cask trust when you uninstall it; if you reinstall often, the convenient option is to trust the whole tap once: `brew trust --tap 112books/tap`.
 
 If you built it from source:
 

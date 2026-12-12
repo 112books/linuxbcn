@@ -61,6 +61,10 @@
   desbordament a 390 i 1280 px**, taules idèntiques en contingut abans i després del hook, portada
   correcta amb moviment reduït (canvi sense animació, xifres al valor final).
 - Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `59d61be`.
+- **Material pendent d'ús**: l'anunci i la nota de correcció del web viuen a
+  `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (repo de l'app, commit `efd6597`). La pàgina
+  ja no els necessita —tot aplicat—, però es conserven com a base per a una **entrada de blog** o
+  una **nota de premsa** sobre el llançament amb Homebrew (decisió de Joan, encara pendent).
 
 ### Sessió — 2026-12-12 (sessió 2, DeepSeek)
 
@@ -68,10 +72,11 @@
 
 - Punt de partida: `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (fora d'aquest repo).
 - `content/projectes/setmefree/index.{ca,en}.md`: la secció «Com obtenir-la i instal·lar-la» ara
-  comença per **Homebrew**, amb les dues ordres (`brew tap 112books/tap` +
-  `brew install --cask set-me-free`), la d'actualitzar (`brew upgrade --cask set-me-free`) i
-  l'avís que **sense el `tap` primer no la troba**; enllaç a `112books/homebrew-tap`.
-  No es diu «ja som a Homebrew» a seques: es diu «instal·lable amb Homebrew des del nostre tap».
+  comença per **Homebrew**. *(Corregit més tard, a la sessió 3: amb Homebrew 6 les dues ordres
+  `brew tap` + `brew install --cask set-me-free` fallen amb «untrusted tap»; la pàgina fa servir
+  l'ordre única `brew install --cask 112books/tap/set-me-free`.)* Enllaç a
+  `112books/homebrew-tap`. No es diu «ja som a Homebrew» a seques: es diu «instal·lable amb
+  Homebrew des del nostre tap».
 - El zip directe passa a **alternativa** («si prefereixes no fer servir Homebrew») i apunta a
   `SetMeFree-0.2.2.zip` o posterior de la pàgina de versions; s'avisa que el vell
   `SetMeFree-0.2.1.zip` té el defecte d'AppleDouble i en Apple Silicon pot no arrencar. A la
