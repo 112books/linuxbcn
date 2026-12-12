@@ -79,6 +79,30 @@ other = "Visit the site"
 [access_repo]
 other = "Source code"
 
+[home_stats_aria]
+other = "LinuxBCN in numbers"
+
+[home_stat_years]
+other = "years of work"
+
+[home_stat_projects]
+other = "projects delivered"
+
+[home_stat_clients]
+other = "clients"
+
+[home_stat_web]
+other = "web projects"
+
+[home_stat_apps]
+other = "applications"
+
+[home_stat_more]
+other = "More than"
+
+[table_label]
+other = "Table"
+
 [footer_link_services]
 other = "Services"
 

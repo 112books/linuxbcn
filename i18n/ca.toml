@@ -79,6 +79,30 @@ other = "Veure el web"
 [access_repo]
 other = "Codi font"
 
+[home_stats_aria]
+other = "LinuxBCN en xifres"
+
+[home_stat_years]
+other = "anys d'ofici"
+
+[home_stat_projects]
+other = "projectes realitzats"
+
+[home_stat_clients]
+other = "clients"
+
+[home_stat_web]
+other = "projectes web"
+
+[home_stat_apps]
+other = "aplicacions"
+
+[home_stat_more]
+other = "Més de"
+
+[table_label]
+other = "Taula"
+
 [footer_link_services]
 other = "Serveis"
 

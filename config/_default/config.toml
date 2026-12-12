@@ -92,6 +92,10 @@ defaultContentLanguageInSubdir = true
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+  # Codi amb classes (.chroma) en lloc d'estils en línia: la CSP és style-src 'self'
+  # i bloqueja els atributs style. Els colors són a assets/css/main.css.
+  [markup.highlight]
+    noClasses = false
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

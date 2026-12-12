@@ -3,20 +3,34 @@
      explícites: sense això es publicaven els PNG originals (fins a 3 MB) sense
      width/height i el navegador no podia reservar l'espai (CLS) ni triar mida.
 
+     Mai s'amplia: si l'original fa menys de 400 px, es publica a la seva mida
+     (abans es generaven variants de 400/800/1400 ampliades, que es veien borroses
+     i pesaven de més). width/height són les de l'original, així el navegador no
+     l'estira mai més enllà de la seva resolució.
+
      Fallback: qualsevol imatge que no sigui un recurs processable (URL externa,
      fitxer de /static, SVG…) es deixa com abans. */ -}}
 {{- $dest := .Destination -}}
 {{- $alt := .Text -}}
 {{- $img := .Page.Resources.GetMatch $dest -}}
 {{- if and $img (in (slice "jpeg" "png" "gif" "webp" "tiff" "bmp") $img.MediaType.SubType) -}}
-  {{- $w1 := $img.Resize "400x webp" -}}
-  {{- $w2 := $img.Resize "800x webp" -}}
-  {{- $w3 := $img.Resize "1400x webp" -}}
-  <img src="{{ $w2.RelPermalink }}"
-       srcset="{{ $w1.RelPermalink }} 400w, {{ $w2.RelPermalink }} 800w, {{ $w3.RelPermalink }} 1400w"
+  {{- $widths := slice -}}
+  {{- range (slice 400 800 1400) -}}
+    {{- if le . $img.Width -}}{{- $widths = $widths | append . -}}{{- end -}}
+  {{- end -}}
+  {{- if and (lt $img.Width 1400) (not (in $widths $img.Width)) -}}
+    {{- $widths = $widths | append $img.Width -}}
+  {{- end -}}
+  {{- if eq (len $widths) 0 -}}{{- $widths = slice $img.Width -}}{{- end -}}
+  {{- $cands := slice -}}
+  {{- range $widths -}}{{- $cands = $cands | append ($img.Resize (printf "%dx webp" .)) -}}{{- end -}}
+  {{- $src := index $cands 0 -}}
+  {{- range $cands -}}{{- if le .Width 800 -}}{{- $src = . -}}{{- end -}}{{- end -}}
+  <img src="{{ $src.RelPermalink }}"
+       srcset="{{ range $i, $c := $cands }}{{ if $i }}, {{ end }}{{ $c.RelPermalink }} {{ $c.Width }}w{{ end }}"
        sizes="(max-width: 860px) 100vw, 800px"
        alt="{{ $alt }}"
-       width="{{ $w2.Width }}" height="{{ $w2.Height }}"
+       width="{{ $img.Width }}" height="{{ $img.Height }}"
        loading="lazy" decoding="async">
 {{- else -}}
   {{- $src := $dest -}}

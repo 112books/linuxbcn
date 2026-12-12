@@ -2,12 +2,35 @@
 
 <section class="hero">
   <div class="page-label">Consultoria · Identitat digital</div>
-  <h1>{{ with .Params.heading }}{{ . | safeHTML }}{{ else }}{{ .Title }}{{ end }}</h1>
-  <p class="subtitle">{{ .Params.subtitle }}</p>
+  <div class="hero-copy" data-hero>
+    <h1 data-hero-heading>{{ with .Params.heading }}{{ . | safeHTML }}{{ else }}{{ .Title }}{{ end }}</h1>
+    <p class="subtitle" data-hero-subtitle>{{ .Params.subtitle }}</p>
+  </div>
+
+  {{/* Variants del missatge principal: l'HTML en serveix una (indexable); el JS en
+       tria una a l'atzar en carregar. Vegeu static/js/hero.js. */}}
+  {{ with .Params.hero_variants }}
+  <div class="hero-variants" hidden>
+    {{ range . }}
+    <div class="hero-variant">
+      <div class="hero-variant__heading">{{ .heading | safeHTML }}</div>
+      <div class="hero-variant__subtitle">{{ .subtitle }}</div>
+    </div>
+    {{ end }}
+  </div>
+  {{ end }}
+
+  {{ partial "home-stats.html" . }}
 </section>
 
 <section class="content">
   {{ partial "content.html" . }}
 </section>
+
+{{/* ?v= amb el hash del fitxer: el .htaccess els dona un any de caché */}}
+{{ $heroV := readFile "static/js/hero.js" | sha256 | truncate 8 "" }}
+{{ $counterV := readFile "static/js/home-counter.js" | sha256 | truncate 8 "" }}
+<script src="{{ "js/hero.js" | relURL }}?v={{ $heroV }}" defer></script>
+<script src="{{ "js/home-counter.js" | relURL }}?v={{ $counterV }}" defer></script>
 
 {{ end }}
