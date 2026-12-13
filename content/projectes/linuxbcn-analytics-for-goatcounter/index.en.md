@@ -8,7 +8,7 @@ date: 2026-07-13
 client: "LinuxBCN"
 sector: "tools"
 description: "Open-source WordPress plugin for GoatCounter: cookieless analytics, Google Analytics history import and year-by-year reports."
-lastmod: "2026-12-12"
+lastmod: "2026-12-13"
 draft: false
 serveis: ["tema-wordpress", "cas-propi"]
 web: "https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/"
@@ -105,11 +105,13 @@ Data stays on GoatCounter's servers (or your own if you self-host). Nothing goes
 
 ---
 
-## Latest update: v1.3.2
+## Latest update: v1.4.1
 
-- **v1.3.0 — Google Analytics import**: new *Analytics → Import* screen to upload the Looker Studio CSV and send the history to GoatCounter through the API, keeping the original dates, in batches of 250 visits, with a progress bar and resume if the tab is closed. Automatic column detection in Catalan, Spanish and English.
-- **v1.3.1 — calendar-year filter**: 2023, 2024, 2025, 2026… Only years with visits are listed, and the chart, heading and date range follow the selected year.
+- **v1.4.1 — Settings page notice**: a reminder for users to keep a copy of their site code and API token in a safe place. If they are lost (for instance after reinstalling the plugin), the API token needs to be regenerated at GoatCounter.
+- **v1.4.0 — full internationalisation**: every UI string now goes through WordPress's translation API. The plugin can be translated from [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/linuxbcn-analytics-for-goatcounter/). The Catalan translation (143 strings) ships bundled with the package.
 - **v1.3.2**: if the API query fails, the year filter no longer gets stuck on a single year.
+- **v1.3.1 — calendar-year filter**: 2023, 2024, 2025, 2026… Only years with visits are listed, and the chart, heading and date range follow the selected year.
+- **v1.3.0 — Google Analytics import**: new *Analytics → Import* screen to upload the Looker Studio CSV and send the history to GoatCounter through the API, keeping the original dates, in batches of 250 visits, with a progress bar and resume if the tab is closed. Automatic column detection in Catalan, Spanish and English.
 
 The new version is already in the WordPress.org directory and it arrives as an **automatic update** in the WordPress dashboard, like any other plugin in the catalogue: no ZIP to download and no files to touch.
 

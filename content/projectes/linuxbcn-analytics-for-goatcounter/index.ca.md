@@ -8,7 +8,7 @@ date: 2026-07-13
 client: "LinuxBCN"
 sector: "eines"
 description: "Plugin de WordPress de codi obert per integrar GoatCounter: analítica sense cookies, import de l'històric de Google Analytics i informes any a any."
-lastmod: "2026-12-12"
+lastmod: "2026-12-13"
 draft: false
 serveis: ["tema-wordpress", "cas-propi"]
 web: "https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/"
@@ -105,11 +105,13 @@ Les dades queden als servidors de GoatCounter (o als teus propis si el fas servi
 
 ---
 
-## Última actualització: v1.3.2
+## Última actualització: v1.4.1
 
-- **v1.3.0 — import des de Google Analytics**: pantalla nova *Analytics → Import* per pujar el CSV de Looker Studio i enviar l'històric a GoatCounter per API, amb les dates originals, lots de 250 visites, barra de progrés i represa si tanques la pestanya. Detecció automàtica de columnes en català, castellà i anglès.
-- **v1.3.1 — filtre per any natural**: 2023, 2024, 2025, 2026… Només surten els anys amb visites, i el gràfic, el títol i el rang de dates segueixen l'any triat.
+- **v1.4.1 — avís a la pàgina de Configuració**: recordatori perquè els usuaris guardin una còpia del codi de lloc i del token API en un lloc segur. Si es perden (per exemple després d'una reinstal·lació), cal regenerar el token a GoatCounter.
+- **v1.4.0 — internacionalització completa**: tots els textos de la interfície passen per l'API de traducció de WordPress. El plugin ja es pot traduir des de [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/linuxbcn-analytics-for-goatcounter/). La traducció catalana (143 cadenes) arriba inclosa dins el paquet.
 - **v1.3.2**: si la consulta a l'API falla, el filtre d'any ja no es queda encallat en un sol any.
+- **v1.3.1 — filtre per any natural**: 2023, 2024, 2025, 2026… Només surten els anys amb visites, i el gràfic, el títol i el rang de dates segueixen l'any triat.
+- **v1.3.0 — import des de Google Analytics**: pantalla nova *Analytics → Import* per pujar el CSV de Looker Studio i enviar l'històric a GoatCounter per API, amb les dates originals, lots de 250 visites, barra de progrés i represa si tanques la pestanya. Detecció automàtica de columnes en català, castellà i anglès.
 
 La versió nova ja és al directori de WordPress.org i arriba com a **actualització automàtica** al tauler de WordPress, com qualsevol altre plugin del catàleg: no cal descarregar cap zip ni tocar cap fitxer.
 
