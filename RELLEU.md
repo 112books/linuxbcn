@@ -43,9 +43,12 @@
     translate.wordpress.org). La resta de versions (1.3.0–1.3.2) es mantenen com a historial.
 - Verificat: build net, secció v1.4.1 a CA i EN, **340 blocs JSON-LD amb 0 errors**.
 - Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `1174659`.
-- **Pendent per a Joan** (del brief, fora d'aquest repo): reinstal·lar el plugin a naubostik.com i
-  tornar a posar-hi el codi de lloc i el token; opcionalment importar el `.po` català a
-  translate.wordpress.org quan el projecte hi aparegui (~24 h).
+- **Fet per Joan (13/12)**: reinstal·lat el plugin a **naubostik.com** i **ha conservat les dades i
+  la configuració** (codi de lloc i token). Té sentit: actualitzar o reinstal·lar amb `--force` no
+  executa `uninstall.php`, que és l'únic que esborra les credencials (per això l'avís de la v1.4.1
+  és per a desinstal·lacions, no per a actualitzacions).
+- **Pendent**: opcionalment importar el `.po` català a translate.wordpress.org quan el projecte hi
+  aparegui (~24 h).
 
 ### Sessió — 2026-12-12 (sessió 5, DeepSeek)
 
