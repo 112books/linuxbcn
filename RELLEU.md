@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-12** (DeepSeek: plugin de GoatCounter — import de Google Analytics, selector d'any i el cas de favb.cat).
+> Última actualització: **2026-12-13** (DeepSeek: plugin de GoatCounter — v1.4.1, i18n completa i avís de credencials).
 
 ---
 
@@ -23,12 +23,29 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: el plugin de GoatCounter ja s'actualitza sol des de WordPress.org` (`8a06730`) |
+| Darrer commit | `content: plugin de GoatCounter — v1.4.1: i18n completa i avis de credencials` (`99adf28`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants i xifres; Favàritx i Set Me Free amb Homebrew; fitxa del plugin de GoatCounter amb import de Google Analytics, selector d'any i el cas de favb.cat; imatges a mida real. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
-| Staging | ✅ al dia (2026-12-12): `gh-pages` `ec03903` (build `--environment staging`, `noindex`) |
+| Staging | ✅ al dia (2026-12-13): `gh-pages` `1174659` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-13 (DeepSeek)
+
+**Plugin de GoatCounter v1.4.1**
+
+- Seguint el brief de l'altra sessió, `goatcounter-wp/docs/linuxbcn-com-update-v1.4.md`.
+- `content/projectes/linuxbcn-analytics-for-goatcounter/index.{ca,en}.md`:
+  - `lastmod: 2026-12-13`.
+  - Secció «Última actualització» reescrita a **v1.4.1**: avís a Configuració per guardar el codi de
+    lloc i el token API (si es perden, cal regenerar el token a GoatCounter) i **internacionalització
+    completa** (143 cadenes; traducció catalana dins el paquet; es pot traduir des de
+    translate.wordpress.org). La resta de versions (1.3.0–1.3.2) es mantenen com a historial.
+- Verificat: build net, secció v1.4.1 a CA i EN, **340 blocs JSON-LD amb 0 errors**.
+- Desplegat a producció (IndexNow 200, 124 URLs) i staging `gh-pages` `1174659`.
+- **Pendent per a Joan** (del brief, fora d'aquest repo): reinstal·lar el plugin a naubostik.com i
+  tornar a posar-hi el codi de lloc i el token; opcionalment importar el `.po` català a
+  translate.wordpress.org quan el projecte hi aparegui (~24 h).
 
 ### Sessió — 2026-12-12 (sessió 5, DeepSeek)
 

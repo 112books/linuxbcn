@@ -1780,5 +1780,19 @@ es vegi gran, cal servir-la gran (no s'amplia res al navegador).
 Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift img.png` amb
 `VNRecognizeTextRequest` a nivell `.fast` (el `.accurate` dona `unknownError` en aquest sandbox).
 
-*Última actualització: 2026-12-12*
+---
+
+## 56. Historial de tasques — 2026-12-13
+
+**Plugin de GoatCounter v1.4.1**
+
+- Seguint `goatcounter-wp/docs/linuxbcn-com-update-v1.4.md`: secció «Última actualització» reescrita
+  a **v1.4.1** (avís per guardar el codi de lloc i el token API; **i18n completa**, 143 cadenes, amb
+  el català dins el paquet i traducible des de translate.wordpress.org) i `lastmod: 2026-12-13`.
+- Build net, 340 blocs JSON-LD amb 0 errors. Producció desplegada (IndexNow 200, 124 URLs) i
+  staging `gh-pages` `1174659`.
+- **Pendent de Joan:** reinstal·lar el plugin a naubostik.com i reintroduir-hi les credencials;
+  opcionalment importar el `.po` català a translate.wordpress.org.
+
+*Última actualització: 2026-12-13*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
