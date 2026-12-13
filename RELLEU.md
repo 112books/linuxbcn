@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-13** (DeepSeek: plugin de GoatCounter — v1.4.1, i18n completa i avís de credencials).
+> Última actualització: **2026-12-13** (DeepSeek: plugin de GoatCounter — v1.4.1, i18n completa i avís de credencials; reinstal·lació verificada a naubostik.com; sessió tancada).
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `content: plugin de GoatCounter — v1.4.1: i18n completa i avis de credencials` (`99adf28`) |
+| Darrer commit | `docs: reinstal·lacio del plugin a naubostik sense perdre dades` (`fe69957`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants i xifres; Favàritx i Set Me Free amb Homebrew; fitxa del plugin de GoatCounter amb import de Google Analytics, selector d'any i el cas de favb.cat; imatges a mida real. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
 | Staging | ✅ al dia (2026-12-13): `gh-pages` `1174659` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
