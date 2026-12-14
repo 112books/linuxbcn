@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-13** (DeepSeek: plugin de GoatCounter — v1.4.1, i18n completa i avís de credencials; reinstal·lació verificada a naubostik.com; sessió tancada).
+> Última actualització: **2026-12-14** (DeepSeek: traducció catalana del plugin validada i a punt per importar a translate.wordpress.org).
 
 ---
 
@@ -47,8 +47,16 @@
   la configuració** (codi de lloc i token). Té sentit: actualitzar o reinstal·lar amb `--force` no
   executa `uninstall.php`, que és l'únic que esborra les credencials (per això l'avís de la v1.4.1
   és per a desinstal·lacions, no per a actualitzacions).
-- **Pendent**: opcionalment importar el `.po` català a translate.wordpress.org quan el projecte hi
-  aparegui (~24 h).
+- **Traducció catalana a translate.wordpress.org (13/12)**: el projecte ja existeix
+  (`…/wp-plugins/linuxbcn-analytics-for-goatcounter/stable/ca/default/`) i és a **0 % — 150 cadenes,
+  0 en espera**. El `.po` local està validat: `msgfmt -c` correcte, **128 cadenes úniques** (145
+  entrades comptant plurals), sense fuzzy, placeholders coherents i **1:1 amb el `.pot` del ZIP
+  1.4.1** publicat. Passada a Joan la guia per importar-lo (cal iniciar sessió com a autor del
+  plugin: pàgina `stable/ca/default` → «Import Translations» → pujar el `.po`).
+- **Pendent de Joan**: fer la importació. Si les cadenes queden en **Waiting**, caldrà que un
+  **editor de traducció del català** (PTE/GTE) les aprovi — o demanar ser PTE de `ca` / passar-ho
+  per #polyglots. No canvia res per als usuaris actuals: el `.mo` ja viatja dins la release; el que
+  guanya és el «Catalan — 100 %» al directori i el language pack.
 
 ### Sessió — 2026-12-12 (sessió 5, DeepSeek)
 
@@ -674,6 +682,9 @@ I passar 1 URL pel validador: https://validator.schema.org/ (o Rich Results Test
 6. **Set Me Free:** aplicat a la pàgina (instal·lació amb Homebrew, uninstall i notes). L'anunci
    original és a `AppsMacOSx/set-me-free/docs/annunci-homebrew.md` (repo de l'app, `efd6597`) com a
    referència tècnica. **No hi ha blog ni notes de premsa** en aquest projecte: no se n'ha de fer res.
+7. **Traducció catalana del plugin de GoatCounter:** el `.po` és validat i a punt; falta que Joan
+   l'importi a translate.wordpress.org (autor del plugin) i que un editor de traducció del català
+   l'aprovi si queda en «Waiting». Detall a la sessió del 13/12.
 
 ---
 

@@ -1794,7 +1794,11 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
 - **Fet (13/12):** reinstal·lat a **naubostik.com** i ha **conservat les dades i la configuració**.
   L'actualització/reinstal·lació no executa `uninstall.php` (l'únic que esborra les credencials);
   l'avís de la v1.4.1 és per a desinstal·lacions.
-- **Pendent:** opcionalment importar el `.po` català a translate.wordpress.org.
+- **Traducció catalana (13/12):** el `.po` és validat (`msgfmt -c` correcte, 128 cadenes úniques,
+  placeholders coherents, 1:1 amb el `.pot` del ZIP 1.4.1). El projecte de translate.wordpress.org
+  existeix i és a **0 % (150 cadenes)**. **Pendent de Joan:** importar-lo com a autor del plugin
+  (`stable/ca/default` → «Import Translations»); si queda en «Waiting», cal un editor de traducció
+  del català (PTE/GTE) o demanar ser-ne.
 
-*Última actualització: 2026-12-13*
+*Última actualització: 2026-12-14*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
