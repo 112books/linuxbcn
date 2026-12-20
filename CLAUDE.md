@@ -1800,5 +1800,46 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
   (`stable/ca/default` → «Import Translations»); si queda en «Waiting», cal un editor de traducció
   del català (PTE/GTE) o demanar ser-ne.
 
-*Última actualització: 2026-12-14*
+---
+
+## 57. Historial de tasques — 2026-12-20
+
+**Dashboard d'estadístiques — el total estava subestimat (1839 en lloc de 2025)**
+
+*Causa (API de GoatCounter, comprovada)*
+- `/stats/hits` **mai no retorna més de 100 pàgines**: el paràmetre `limit` no el supera
+  (limit=50 → 50; limit=500 → 100). La suma per pàgina no arriba al total del lloc.
+- `/stats/total` **no accepta `limit`**: amb `limit` retorna **HTTP 400**. El codi el cridava amb
+  `$params` (que incloïa `limit => 50`) → `$total_real` quedava `null` i el total sortia del
+  *fallback* (suma de les 50 pàgines). A linuxbcn: **1839 en lloc de 2025** (−9 %).
+- La mitjana/dia dividia pels dies **amb alguna visita** (219), no pels dies naturals.
+
+*Canvis*
+- `static/admin/fetch-analytics.php`: `/stats/total` sense `limit` (total + sèrie diària completa);
+  `/stats/hits` amb `limit => 100` només per al rànquing de pàgines/seccions/idiomes; dies amb 0
+  inclosos (retallant els previs a la primera visita); `paths_capped` per senyalar quan la cua de
+  pàgines queda fora; `consultes` = `total_events` (l'esdeveniment `/formulari-enviat` no surt a
+  `/stats/hits`: **3 consultes en lloc de 0**).
+- `static/admin/admin.js` + `index.html`: mitjana/dia = total / **dies naturals** des de la primera
+  visita (8,1 en lloc de 8,4) i subtítols amb el tram real de dades.
+- Desplegat a producció (còpia directa a `www/admin/`), caché regenerada i verificada amb Chrome
+  headless: total 2025, avui 3, 7d 130, 30d 448, mitjana 8,1, consultes 3.
+
+*Família de dashboards (mateix patró, tots corregits)*
+- `llumatics` (PHP): total 2662 → **3201** (finestra amb avui inclòs) — sumava les 100 pàgines que
+  retorna `/stats/hits`; també `end` = avui (excloïa el dia en curs). Desplegat i caché regenerada.
+- `elglobusvermell.org` (`scripts/build-stats.py`) i `goatcounter-dashboard` (plantilla:
+  `process-analytics.py` + `fetch_goatcounter_analytics.py`): total i sèrie diària de `/stats/total`.
+- `112revelats`, `terraifoc.cat`, `cuinetes.linuxbcn.com`, `pocallum.cat`, `about-pocallum`,
+  `resona`, `awpcp`, `blog.pocallum.cat`, `machiroku`: sèrie diària de `/stats/total` (el total ja
+  era correcte) i mitjana/dia per dies naturals.
+- `BarcelonaBigBluesBand`, `bratiamusic`, `ivankovacevic`: workflows sense `/stats/total` → afegit
+  (fetch, `total_data` al `build-analytics-json.py` i override al `process-analytics.py`).
+- Tots els canvis verificats amb dades sintètiques (total 999 i sèrie de 3 dies) i `py_compile`.
+
+*Norma nova*
+- El total de GoatCounter **sempre** de `/stats/total` (sense `limit`); `/stats/hits` només per a
+  rànquings de pàgines (sostre de 100) i mai per sumar el total.
+
+*Última actualització: 2026-12-20*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*

@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-14** (DeepSeek: traducció catalana del plugin validada i a punt per importar a translate.wordpress.org).
+> Última actualització: **2026-12-20** (DeepSeek: corregit el dashboard d'estadístiques — el total sortia de sumar les 100 pàgines que retorna `/stats/hits` i quedava en 1839 en lloc de 2025; fix aplicat també a la família de dashboards).
 
 ---
 
@@ -23,12 +23,28 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `docs: reinstal·lacio del plugin a naubostik sense perdre dades` (`fe69957`) |
+| Darrer commit | `fix: el dashboard d'estadistiques comptava nomes les 100 pagines principals` (`6176310`) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants i xifres; Favàritx i Set Me Free amb Homebrew; fitxa del plugin de GoatCounter amb import de Google Analytics, selector d'any i el cas de favb.cat; imatges a mida real. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
 | Staging | ✅ al dia (2026-12-13): `gh-pages` `1174659` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-20 (DeepSeek)
+
+**Estadístiques — el total no era el real**
+
+- El dashboard sumava `/stats/hits`, que **retorna com a màxim 100 pàgines**; `/stats/total` es
+  cridava amb `limit` i responia **400**, així que el total queia al *fallback*: **1839 en lloc de
+  2025** (i la sèrie diària curta en els dies amb trànsit a pàgines de cua).
+- Ara: total i sèrie diària de `/stats/total`; `/stats/hits` només per als rànquings; dies a 0
+  inclosos (retallant els previs a la primera visita); mitjana/dia per **dies naturals** (8,1 en
+  lloc de 8,4); `consultes` per `total_events` (**3 en lloc de 0**: l'esdeveniment
+  `/formulari-enviat` no surt a `/stats/hits`).
+- Desplegat a producció i caché regenerada. Verificat amb Chrome headless.
+- **Mateix fix a la família** (`llumatics` 2662 → 3201, `elglobusvermell`, `goatcounter-dashboard`
+  i els 10 projectes amb `scripts/process-analytics.py`). Detall a `CLAUDE.md` §57. Commits fets,
+  **pendents de push** (especialment `goatcounter-dashboard`, que és la plantilla).
 
 ### Sessió — 2026-12-13 (DeepSeek)
 
