@@ -92,13 +92,25 @@ function extract_section(string $path): string {
 
 $end   = date('Y-m-d', strtotime('+1 day'));  // GoatCounter: end = 00:00 d'aquell dia → +1 per incloure avui
 $start = date('Y-m-d', strtotime('-365 days'));
-$params = ['start' => $start, 'end' => $end, 'limit' => 50];
+// /stats/total NO accepta 'limit': amb limit retorna 400 i es perd el total
+// real. /stats/hits, en canvi, mai no retorna més de 100 pàgines (el 'limit'
+// no el pot superar), així que la seva suma no coincideix amb el total del lloc.
+$range  = ['start' => $start, 'end' => $end];
+$params = $range + ['limit' => 100];
 
-// ── Total real (evita el cap de limit:50 pàgines) ────────────────────────────
+// ── Total real + sèrie diària completa (/stats/total) ────────────────────────
+// Aquesta és l'única font del total: inclou les pàgines de cua que /stats/hits
+// no retorna, i els esdeveniments (total_events) van per separat.
 
-$total_raw = gc_fetch('/stats/total', $params);
+$total_raw   = gc_fetch('/stats/total', $range);
 usleep(400000);
-$total_real = isset($total_raw['total']) ? (int)$total_raw['total'] : null;
+$total_real  = isset($total_raw['total']) ? (int)$total_raw['total'] : null;
+$events_real = isset($total_raw['total_events']) ? (int)$total_raw['total_events'] : 0;
+$days_total  = [];
+foreach (($total_raw['stats'] ?? []) as $st) {
+    $date = substr((string)($st['day'] ?? ''), 0, 10);
+    if (strlen($date) === 10) $days_total[$date] = (int)($st['daily'] ?? 0);
+}
 
 // ── Crida principal: hits per pàgina ─────────────────────────────────────────
 
@@ -169,7 +181,24 @@ ksort($hits_by_day);
 arsort($by_section);
 arsort($hits_pages);
 
-$hbd_arr   = array_map(fn($d, $c) => ['date' => $d, 'count' => $c], array_keys($hits_by_day), array_values($hits_by_day));
+// Sèrie diària: la de /stats/total (completa, amb els dies a zero), no la
+// suma per pàgina, que només cobreix les 100 pàgines que retorna /stats/hits.
+if ($days_total) {
+    ksort($days_total);
+    $today_str = date('Y-m-d');
+    // Retalla els dies previs a la primera visita (GoatCounter encara no
+    // comptava): el gràfic i els «dies sense visites» comencen allà.
+    $first = null;
+    foreach ($days_total as $date => $count) { if ($count > 0) { $first = $date; break; } }
+    $hbd_arr = [];
+    foreach ($days_total as $date => $count) {
+        if ($date > $today_str) continue;                           // end és demà (exclusiu)
+        if ($first === null || $date < $first) continue;
+        $hbd_arr[] = ['date' => $date, 'count' => $count];
+    }
+} else {
+    $hbd_arr = array_map(fn($d, $c) => ['date' => $d, 'count' => $c], array_keys($hits_by_day), array_values($hits_by_day));
+}
 $hits_list = [];
 foreach (array_slice($hits_pages, 0, 30, true) as $path => $count) {
     $hits_list[] = ['path' => $path, 'count' => $count];
@@ -218,7 +247,12 @@ $output = [
     'period'      => ['start' => $start, 'end' => $end],
     'total'       => $total_real ?? $total,
     'total_unique'=> 0,
-    'consultes'   => $consultes,
+    // El formulari de contacte envia l'esdeveniment /formulari-enviat (event:true).
+    // Els esdeveniments no surten a /stats/hits: es compten amb total_events.
+    'consultes'   => $consultes ?: $events_real,
+    // /stats/hits retorna com a màxim 100 pàgines: si n'arriben 100, la cua de
+    // pàgines no hi és i els agregats per pàgina/secció/idioma queden curts.
+    'paths_capped'=> count($hits_pages) >= 100,
     'hits_by_day' => $hbd_arr,
     'hits'        => $hits_list,
     'by_lang'     => $by_lang,

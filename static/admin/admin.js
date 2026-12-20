@@ -187,10 +187,18 @@ function _renderAllBase(data) {
   setText('kpi-7d',    fmt(set7));
   setText('kpi-30d',   fmt(mes30));
   setText('kpi-total', fmt(total));
-  setText('sub-total', p.start && p.end ? fmtPeriod(p.start, p.end) : '');
 
-  const daysWithData = hbd.filter(d => d.count > 0).length;
-  setText('kpi-pps', daysWithData > 0 ? (total / daysWithData).toFixed(1) : '—');
+  // Mitjana per dia = total / dies naturals del tram amb dades (del primer dia
+  // amb visites fins avui). Dividir pels dies que tenen alguna visita, com es
+  // feia abans, n'infla el resultat.
+  const first = hbd.find(d => d.count > 0);
+  const days  = first ? Math.round((new Date(today + 'T12:00:00') - new Date(first.date + 'T12:00:00')) / 86400000) + 1 : 0;
+  setText('kpi-pps', days > 0 ? (total / days).toFixed(1) : '—');
+  setText('sub-pps', days > 0
+    ? 'des del ' + fmtDateLong(first.date) + ' (' + fmt(days) + ' dies)'
+    : 'sense dades');
+  setText('sub-total', first ? 'del ' + fmtDateLong(first.date) + ' al ' + fmtDateLong(today)
+                             : (p.start && p.end ? fmtPeriod(p.start, p.end) : ''));
   setText('kpi-consultes', fmt(data.consultes || 0));
 
   setTopbarGen(data.generated);
@@ -753,6 +761,11 @@ function fmtDateShort(str) {
   if (!str) return '';
   const d = new Date(str + 'T12:00:00');
   return d.toLocaleDateString('ca-ES', { day: 'numeric', month: 'short' });
+}
+function fmtDateLong(str) {
+  if (!str) return '';
+  const d = new Date(str + 'T12:00:00');
+  return d.toLocaleDateString('ca-ES', { day: 'numeric', month: 'short', year: 'numeric' });
 }
 function fmtMonth(ym) {
   const [y, m] = ym.split('-');
