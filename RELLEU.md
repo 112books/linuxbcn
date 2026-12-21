@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-20** (DeepSeek: corregit el dashboard d'estadístiques — el total sortia de sumar les 100 pàgines que retorna `/stats/hits` i quedava en 1839 en lloc de 2025; fix aplicat també a la família de dashboards).
+> Última actualització: **2026-12-21** (DeepSeek: fix d'estadístiques pujat a tots els repos; deploy de pocallum.cat arreglat; secrets de llumatics fora del repo; trobat que Avast posava en quarantena la Guia de recursos d'awpcp).
 
 ---
 
@@ -23,12 +23,29 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `fix: el dashboard d'estadistiques comptava nomes les 100 pagines principals` (`6176310`) |
+| Darrer commit | `docs: dashboard d estadistiques, deploy de pocallum i secrets de llumatics` (vegeu §58) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants i xifres; Favàritx i Set Me Free amb Homebrew; fitxa del plugin de GoatCounter amb import de Google Analytics, selector d'any i el cas de favb.cat; imatges a mida real. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
 | Staging | ✅ al dia (2026-12-13): `gh-pages` `1174659` (build `--environment staging`, `noindex`) |
 | Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-21 (DeepSeek)
+
+**Tancament: pujades, deploy, secrets i Avast**
+
+- Tots els commits del fix d'estadístiques són a `origin` (16 repos). `machiroku_hugo` tenia un
+  conflicte real (el remot havia reescrit el workflow) → resolt i pushat.
+- `pocallum.cat`: el deploy fallava amb **rsync codi 23** (l'usuari SSH no pot fer `chmod` a
+  l'arrel del docroot; és de `www-data`) → afegida la mateixa tolerància que al blog +
+  `--delay-updates`/reintents. **Deploy correcte** (`6e8063bb`, run 50757821109).
+- `awpcp.org`: els 3 `content/links/index.*.md` «esborrats» eren **Avast File Shield**
+  (`MD:httpRequest-inf/susp`) posant-los en quarantena una vegada i una altra. Cal exclusió
+  d'Avast + restaurar-los de la quarantena. El push, fet (`5cbaa54`).
+- Secrets de llumatics moguts a `/home/llumatics/.llumatics-secrets.php` (600, mateixos valors) i
+  remotes amb token passats a SSH. **Pendent de decisió**: rotar-los (continuen a l'historial).
+- Avast també salta amb servidors HTTP locals, Chrome `--no-sandbox`, base64 per SSH i `tgb`
+  (`api.telegram.org`): evitar-ho a les properes sessions.
 
 ### Sessió — 2026-12-20 (DeepSeek)
 

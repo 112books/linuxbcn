@@ -1841,5 +1841,58 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
 - El total de GoatCounter **sempre** de `/stats/total` (sense `limit`); `/stats/hits` només per a
   rànquings de pàgines (sostre de 100) i mai per sumar el total.
 
-*Última actualització: 2026-12-20*
+---
+
+## 58. Historial de tasques — 2026-12-21
+
+**Tancament del fix d'estadístiques: pujades, deploy de pocallum.cat i secrets de llumatics**
+
+*Pujada dels 16 repos*
+- Tots els commits del fix d'estadístiques són a `origin` (`linuxbcn` main `bdb3854`, `llumatics`
+  develop `32da5aa27`, `goatcounter-dashboard`, `elglobusvermell.org`, `112revelats`,
+  `terraifoc.cat`, `cuinetes.linuxbcn.com`, `pocallum.cat`, `about-pocallum`, `resona`, `awpcp.org`,
+  `blog.pocallum.cat`, `BarcelonaBigBluesBand.com/web`, `bratiamusic`, `ivankovacevic.com`,
+  `machiroku_hugo`).
+- **machiroku_hugo**: el `pull --rebase` va quedar aturat per un conflicte real al workflow —
+  el remot l'havia reescrit (`fetch_json` → `fetch_to_file`). Resolt mantenint la versió del remot
+  i afegint-hi la línia de `/stats/total`. Push `c7f21554`.
+- **awpcp.org**: push `5cbaa54`. Els «3 fitxers esborrats sense cometre» que bloquejaven el rebase
+  **no eren canvis de ningú**: eren els `content/links/index.{ca,en,es}.md` que **Avast** posava en
+  quarantena (`MD:httpRequest-inf/susp`, heurística sobre fitxers amb molts enllaços HTTP: la Guia
+  de recursos, 73 enllaços). Cada cop que git els reescrivia, Avast se'ls tornava a endur → el
+  rebase deia «canvis unstaged». Solució: **exclusió d'Avast** per a la carpeta del projecte i
+  restaurar els 3 fitxers de la quarantena.
+
+*pocallum.cat — el deploy tornava codi 23 des del 18/12*
+- Causa: l'usuari SSH de Dinahosting no pot fer `chmod` sobre l'**arrel** del docroot (`www-data`
+  n'és l'amo) → `rsync: [generator] failed to modify permissions on ".../www/.": Operation not
+  permitted` i sortida **23** *després* d'haver transferit i aplicat tot. Mateix cas que ja estava
+  resolt a `blog.pocallum.cat` (allà documentat el 2026-12-15).
+- `deploy-prod.yml`: tolerància **només** d'aquest cas exacte (codi 23 + cap altre error d'rsync +
+  senyal que s'ha transferit), `--delay-updates` + `--delete-delay` (la web no queda a mitges si
+  cau la connexió), `--omit-dir-times`, `ServerAlive*`/`ConnectTimeout` i 3 reintents.
+  Push `6e8063bb` → **deploy correcte** (run 50757821109).
+- El fallit de `blog.pocallum.cat` (21:00Z) era un `ssh: connect to host *** port 22: Connection
+  timed out` transitori de Dinahosting: el deploy de les 20:10Z, posterior al fix, havia passat.
+
+*Secrets de llumatics fora del repo*
+- `/home/llumatics/.llumatics-secrets.php` (600, fora del webroot) amb `GC_TOKEN`, `ADMIN_TOKEN`
+  i `ADMIN_PASSWORD` — **els mateixos valors**, només moguts de lloc (no s'ha generat res).
+- Fora de `fetch-analytics.php` (token de GoatCounter i `?token=`) i de `vals.php`,
+  `alumnes.php`, `subscriptors.php`, `impacte.php` (la contrasenya dels panells privats també era
+  en clar en un repo públic). Desplegat, `php82 -l` net i comprovat: 200 als panells, 403 amb token
+  dolent, refresc correcte amb el bo.
+- Remotes de `goatcounter-dashboard` i `machiroku_hugo`: URL amb token de GitHub → SSH.
+- **Pendent de Joan (decisió):** els secrets continuen a l'**historial** de git dels repos públics.
+  Rotar-los és canviar el fitxer de secrets del servidor + el token a GoatCounter/GitHub.
+  `llumatics/static/admin/index.html` encara porta la contrasenya al client (reixeta del dashboard
+  i `?token=` del refresc).
+
+*Avast File Shield (macOS) — norma per a futures sessions*
+- `python3 -m http.server` (escoltant a totes les interfícies), Chrome amb `--no-sandbox`, els
+  payloads **base64 per SSH** i els avisos per `api.telegram.org` (`tgb`) disparessin l'EDR d'Abast
+  / Avast. El servidor local es va matar; la resta s'evita.
+- Verificació del dashboard: **llegint el JSON**, no amb navegador headless ni servidor local.
+
+*Última actualització: 2026-12-21*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
