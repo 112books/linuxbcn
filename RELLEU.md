@@ -2,7 +2,7 @@
 
 > Fitxer de traspàs entre sessions i agents (Claude, DeepSeek o qui sigui).
 > Llegeix-lo **sencer** abans de tocar res. Actualitza'l en acabar cada sessió.
-> Última actualització: **2026-12-21** (DeepSeek: fix d'estadístiques pujat a tots els repos; deploy de pocallum.cat arreglat; secrets de llumatics fora del repo; trobat que Avast posava en quarantena la Guia de recursos d'awpcp).
+> Última actualització: **2026-12-22** (DeepSeek: Rellotge de laboratori passa a ser el primer projecte de /projectes/ i el telèfon de Bizum fora de la pàgina; GitHub Sponsors de 112books dona 404).
 
 ---
 
@@ -23,12 +23,31 @@
 
 | Què | Estat |
 |---|---|
-| Darrer commit | `docs: dashboard d estadistiques, deploy de pocallum i secrets de llumatics` (vegeu §58) |
+| Darrer commit | `content: rellotge de laboratori, primer projecte a /projectes/` (vegeu §59) |
 | Producció | ✅ desplegada i verificada en línia (**2026-12-12**): portada amb variants i xifres; Favàritx i Set Me Free amb Homebrew; fitxa del plugin de GoatCounter amb import de Google Analytics, selector d'any i el cas de favb.cat; imatges a mida real. Verificat amb `?v=`, **IndexNow 200 (124 URLs)**. Les peticions `PURGE` del CDN tornen **405** (el proxy no accepta el mètode): la caché expira sola en ~15 min |
 | Staging | ✅ al dia (2026-12-13): `gh-pages` `1174659` (build `--environment staging`, `noindex`) |
-| Projectes al portfolio | 35 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 20 destacats |
+| Projectes al portfolio | 36 fitxes a `/projectes/` (graella automàtica per `date`); el contingut manual enllaça 22 projectes (10 destacats + 9 propis + 3 migracions) |
 | Fases fetes | 0, 1, 1a, **1b**, 1c, 2, 3, 4 i la **guia 5 de l'eix músics** (taula a `PLA-SEO-2026-11.md` §8) |
 | Fase següent | **5** (tancar): només la revisió de Search Console (cal Joan) · i després els externs (GBP, backlinks) |
+
+### Sessió — 2026-12-22 (DeepSeek)
+
+**Rellotge de laboratori, primer de tots — i el telèfon fora de la pàgina**
+
+- `/projectes/` (CA+EN): el Rellotge és la **primera targeta** de la graella (date 2026-01-10 →
+  2026-12-22, la fitxa es va publicar el 22/12; la graella s'ordena per `date` desc) i el
+  **primer enllaç** de «Projectes destacats» (tret de «Projectes propis»).
+- **El número de Bizum (+34 687 836 757) ja no es publica**: era en text pla a la fitxa (en
+  producció) i també a la captura `04-ajustos-quimica-donacions.png`. Captura substituïda per
+  `04-ajustos-quimica.png` (bloc de donacions amagat) i text nou: la donació es demana per la
+  pàgina de contacte.
+- **Troballa:** `github.com/sponsors/112books/button` → **404** (control amb un compte
+  sponsoritzable → 200): el compte `112books` **no pot rebre patrocini amb targeta**.
+  L'enllaç s'ha tret de la pàgina.
+- **Pendent de Joan:** decidir la via pública de donació (obrir GitHub Sponsors, o passar
+  l'adreça de Ko-fi / PayPal.me / Liberapay — `lab-timer/donacions.js` ja els suporta omplint
+  la `url`), i si el Bizum surt també de l'app (ara hi és, amb el número partit en trossos).
+- **Norma nova:** mai publicar el telèfon (ni el de Bizum) en text pla en cap pàgina del web.
 
 ### Sessió — 2026-12-21 (DeepSeek)
 

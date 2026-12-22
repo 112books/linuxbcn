@@ -1894,5 +1894,42 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
   / Avast. El servidor local es va matar; la resta s'evita.
 - Verificació del dashboard: **llegint el JSON**, no amb navegador headless ni servidor local.
 
-*Última actualització: 2026-12-21*
+## 59. Historial de tasques — 2026-12-22
+
+**Rellotge de laboratori, primer a /projectes/ — i el telèfon fora de la pàgina**
+
+*Ordre del portfolio*
+- `content/projectes/rellotge-laboratori/index.{ca,en}.md`: `date: 2026-01-10` → **`date: 2026-12-22`**
+  (i `lastmod`). La fitxa es va publicar el 22/12 i la graella de `/projectes/` s'ordena per
+  `date` desc → el Rellotge passa a ser la **primera targeta** (abans era la 24a).
+- `content/projectes/_index.{ca,en}.md`: el Rellotge passa a la primera línia de **«Projectes
+  destacats»** i es treu de «Projectes propis» (el llistat manual és a mà, no auto-generat).
+- Verificat al build: primera targeta de la graella i primer enllaç de la llista, en CA i EN.
+
+*El número de telèfon ja no es publica*
+- La pàgina del projecte duia `**Bizum:** +34 687 836 757` **en text pla** (CA+EN) i ja era en
+  producció, contra la norma de §8 («cap número de telèfon públic») i contra l'avís legal
+  («no oferim telèfon d'atenció pública; el canal és el correu»).
+- La captura `04-ajustos-quimica-donacions.png` de la galeria **també el mostrava**: el panell
+  d'ajustos de l'app pinta el bloc de donacions. Substituïda per `04-ajustos-quimica.png`
+  (regenerada amb Playwright from `AppsMacOSx/lab-timer/dist`, amagant `#bloc-donacions`;
+  comprovat per text: el número hi era abans i no hi és després).
+- Text nou (CA+EN): la donació es queda, però **es demana per la pàgina de contacte**
+  (Bizum o transferència). «les dades no es publiquen aquí».
+- L'app (`lab-timer/donacions.js`, un altre repo) **manté** el Bizum amb el número partit en
+  trossos (`['+34','687','836','757']`), que és una mesura anti-cercadors, no privacitat.
+  Decisió pendent: treure'l també d'allà o deixar-lo.
+
+*Troballa: el link de GitHub Sponsors era mort*
+- `https://github.com/sponsors/112books/button` torna **404** (control: `sindresorhus/button`
+  → 200) → el compte `112books` **no està habilitat** per rebre patrocini amb targeta.
+- Per això s'ha tret l'enllaç de la pàgina: no té sentit un botó de donar que no porta enlloc.
+  **Pendent de Joan:** obrir GitHub Sponsors (o Ko-fi / PayPal.me / Liberapay) i passar
+  l'adreça — `donacions.js` ja suporta Ko-fi i PayPal només omplint la `url`.
+
+*Norma nova*
+- Mai publicar el número de telèfon (ni de Bizum) en text pla en cap pàgina del web. Si cal
+  oferir Bizum, es dona per resposta des del formulari de contacte.
+
+*Última actualització: 2026-12-22*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
