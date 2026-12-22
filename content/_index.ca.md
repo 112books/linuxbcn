@@ -39,8 +39,6 @@ Concretament:
 
 {{< serveis >}}
 
-{{< aplicacions >}}
-
 No fem webs de catàleg.
 No apliquem plantilles.
 No recomanem tecnologia de moda.

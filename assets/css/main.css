@@ -2317,29 +2317,30 @@ a.lbcn-servei-title:focus-visible {
 }
 
 /* =====================
-   APLICACIONS (home)
+   APLICACIONS (apartat de Serveis)
+   Targetes petites amb el nom; la informació surt en passar-hi el ratolí
+   o en enfocar-les amb el teclat.
    ===================== */
 
 .lbcn-apps {
   list-style: none;
   padding: 0;
-  margin: 1.5rem 0;
+  margin: 1.5rem 0 1.25rem;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 0.5rem;
 }
 
 .lbcn-app {
+  position: relative;
   background: var(--accent-faint);
-  padding: 1rem 1.1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
+  padding: 0.7rem 0.9rem;
 }
 
 .lbcn-app-nom {
+  display: block;
   font-family: var(--mono);
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   font-weight: 600;
   color: var(--ink);
   text-decoration: none;
@@ -2351,28 +2352,69 @@ a.lbcn-servei-title:focus-visible {
   text-decoration: underline;
 }
 
+.lbcn-app-info {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: block;
+  padding: 0.65rem 0.9rem 0.75rem;
+  background: var(--ink);
+  color: #fdf6ef;
+  box-shadow: 0 10px 24px rgba(17, 17, 16, 0.18);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s ease, visibility 0.15s ease;
+  pointer-events: none;
+}
+
+.lbcn-app:hover .lbcn-app-info,
+.lbcn-app:focus-within .lbcn-app-info {
+  opacity: 1;
+  visibility: visible;
+}
+
 .lbcn-app-desc {
-  font-size: 0.86rem;
-  color: var(--ink2);
-  line-height: 1.55;
+  display: block;
+  font-size: 0.8rem;
+  line-height: 1.5;
 }
 
 .lbcn-app-meta {
+  display: block;
+  margin-top: 0.4rem;
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: 0.66rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--ink3);
-  margin-top: auto;
+  color: #d9c9b8;
 }
 
-.lbcn-apps-cta {
-  margin: 0 0 2.5rem;
+/* Sense ratolí (mòbil, tauleta) la informació es veu sempre, dins de la targeta */
+@media (hover: none) {
+  .lbcn-app-info {
+    position: static;
+    padding: 0.35rem 0 0;
+    background: transparent;
+    color: var(--ink2);
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .lbcn-app-desc {
+    font-size: 0.78rem;
+  }
+
+  .lbcn-app-meta {
+    color: var(--ink3);
+  }
 }
 
-@media (max-width: 640px) {
-  .lbcn-apps {
-    grid-template-columns: 1fr;
+@media (prefers-reduced-motion: reduce) {
+  .lbcn-app-info {
+    transition: none;
   }
 }
 

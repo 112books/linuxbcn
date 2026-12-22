@@ -40,8 +40,6 @@ Concretely:
 
 {{< serveis-en >}}
 
-{{< aplicacions-en >}}
-
 We don't make catalogue websites.
 We don't apply templates.
 We don't recommend trendy technology.

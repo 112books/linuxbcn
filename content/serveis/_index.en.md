@@ -4,12 +4,16 @@ seo_title: "Services: websites, migrations and apps | LinuxBCN"
 subtitle: "What we do, without endless catalogues"
 description: "Custom websites, WordPress migrations, web applications, hosting and respectful analytics. What we do, how we do it and who it is for."
 weight: 1
-lastmod: "2026-11-18"
+lastmod: "2026-12-22"
 ---
 
 Every project starts by understanding what it really needs, not by picking a template. These are the jobs we do most often; if yours is not here, ask anyway.
 
 The most common entry point is **leaving WordPress**: a site that publishes content but demands too much maintenance. If that is you, start with the migration pillar.
+
+## The services {#serveis}
+
+{{< serveis-llista >}}
 
 ## How we approach a job
 
@@ -33,5 +37,21 @@ If what you want is to decide with information rather than be sold something, we
 - **Your visitors' data** is not sold or sent to third parties.
 - **You end up understanding it**: training and written notes, not dependency.
 - **Accessibility and legal compliance** as part of the work, not as an extra.
+
+---
+
+## Custom applications {#aplicacions}
+
+When we come across a problem that keeps coming back — or a job that gets in the way — we try to solve it with a small application that does exactly that and nothing more. Some of them we built for ourselves; others for collectives and businesses that asked us to.
+
+Most are **web applications**: they open in the browser, there is nothing to install, no account is needed and no data is kept. That way anyone can use them, on any device, today and ten years from now. And almost all of them are **free software**: the code is public and can be reviewed, copied or adapted.
+
+{{< aplicacions-en >}}
+
+Hover over a card — or focus it with the keyboard — to see what it does. The name leads to the project page.
+
+Got a job that keeps repeating, or a problem that eats your hours? [Tell us about it](/contacte/) and we will see whether a small tool like these can solve it.
+
+---
 
 → [How we work](/com-treballem/) · [About us](/qui-som/) · [Contact](/contacte/)

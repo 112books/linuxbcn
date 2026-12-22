@@ -1,0 +1,7 @@
+<ul class="lbcn-serveis-llista">
+{{- range .Page.Pages.ByWeight }}
+  <li>
+    <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>{{ with .Description }} — {{ . | plainify }}{{ end }}
+  </li>
+{{- end }}
+</ul>

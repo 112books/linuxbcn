@@ -8,14 +8,6 @@
 
   <div class="content">
     {{ partial "content.html" . }}
-
-    <ul>
-      {{ range .Pages.ByWeight }}
-      <li>
-        <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a>{{ with .Description }} — {{ . }}{{ end }}
-      </li>
-      {{ end }}
-    </ul>
   </div>
 </article>
 

@@ -1,25 +1,20 @@
-{{- /* Aplicacions i web apps: es construeix sol des dels projectes amb servei
-       aplicacio-web o macos-app, per data de producció (les més noves primer). */ -}}
+{{- /* Targetes de les aplicacions fetes (les que tenen servei aplicacio-web o
+       macos-app), per data de producció. El títol porta a la fitxa del projecte;
+       la resta d'informació surt en passar-hi el ratolí o en enfocar-la. */ -}}
 {{- $apps := where site.RegularPages "Section" "projectes" -}}
 {{- $web  := where $apps "Params.serveis" "intersect" (slice "aplicacio-web") -}}
 {{- $mac  := where $apps "Params.serveis" "intersect" (slice "macos-app") -}}
 {{- $all  := sort ($web | union $mac) "Date" "desc" -}}
-
-<h3 id="aplicacions">Aplicacions a mida</h3>
-
-<p>Quan ens trobem un problema que es repeteix —o una feina que fa nosa— mirem de resoldre'l amb una aplicació petita que faci justament allò i res més. Unes quantes les hem fet per a nosaltres; d'altres, per a col·lectius i negocis que ens ho han demanat.</p>
-
-<p>La majoria són <strong>aplicacions web</strong>: s'obren al navegador, no s'instal·len, no demanen compte i no es queden les dades. Així les pot fer servir tothom, des de qualsevol aparell, avui i d'aquí a deu anys. I gairebé totes són de <strong>programari lliure</strong>: el codi és públic i es pot revisar, copiar o adaptar.</p>
 
 <ul class="lbcn-apps">
 {{- range $all }}
   {{- $s := .Params.serveis | default (slice) }}
   <li class="lbcn-app">
     <a class="lbcn-app-nom" href="{{ .RelPermalink }}">{{ index (split .Title " — ") 0 }}</a>
-    <span class="lbcn-app-desc">{{ with .Params.description }}{{ . | plainify | truncate 118 }}{{ end }}</span>
-    <span class="lbcn-app-meta">{{ if in $s "macos-app" }}app d'escriptori · macOS{{ else }}aplicació web{{ end }}{{ with .Params.client }} · {{ . }}{{ end }}</span>
+    <span class="lbcn-app-info">
+      <span class="lbcn-app-desc">{{ with .Params.description }}{{ . | plainify }}{{ end }}</span>
+      <span class="lbcn-app-meta">{{ if in $s "macos-app" }}app d'escriptori · macOS{{ else }}aplicació web{{ end }}{{ with .Params.client }} · {{ . }}{{ end }}</span>
+    </span>
   </li>
 {{- end }}
 </ul>
-
-<p class="lbcn-apps-cta">Tens una feina que es repeteix o un problema que et menja hores? <a href="{{ "/contacte/" | relLangURL }}">Explica-nos-el</a> i mirem si es pot resoldre amb una eina així.</p>
