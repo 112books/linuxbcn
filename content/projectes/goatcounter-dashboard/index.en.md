@@ -10,7 +10,7 @@ sector: "tools"
 description: "Cookieless, self-hosted analytics dashboard on the GoatCounter API: privacy by design, built by LinuxBCN."
 lastmod: "2026-06-24"
 draft: false
-serveis: ["cas-propi", "tema-wordpress"]
+serveis: ["cas-propi", "tema-wordpress", "aplicacio-web"]
 repo: "https://github.com/112books/goatcounter-dashboard"
 image: "goatcounter-dashboard-kpis.png"
 ---

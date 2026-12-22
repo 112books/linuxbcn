@@ -10,7 +10,7 @@ sector: "eines"
 description: "Dashboard d'analítica web self-hosted sense cookies, sobre l'API de GoatCounter: privacitat per disseny per a clients de LinuxBCN."
 lastmod: "2026-06-24"
 draft: false
-serveis: ["cas-propi", "tema-wordpress"]
+serveis: ["cas-propi", "tema-wordpress", "aplicacio-web"]
 repo: "https://github.com/112books/goatcounter-dashboard"
 image: "goatcounter-dashboard-kpis.png"
 ---

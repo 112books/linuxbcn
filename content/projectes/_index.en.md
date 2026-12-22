@@ -15,6 +15,7 @@ draft: false
 → [Darkroom Timer](/projectes/rellotge-laboratori/) — red safelight timer for developing photographic paper
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — rhythm & blues big band, from WordPress to Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — double bassist: four languages and one agenda, from WordPress to Hugo
+→ [Blog de Pocallum](/projectes/blog-pocallum/) — 15 years of a photography blog, from WordPress to Hugo
 → [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — this very website
 → [Bratia](/projectes/bratia/) — Balkan Gypsy Jazz band
 → [Machiroku](/projectes/machiroku/) — Japanese restaurant in central Barcelona
@@ -46,10 +47,6 @@ draft: false
 ## 9 Barris Imatge — static migration
 
 → [9 Barris Imatge](/projectes/migracio-blogger-9barrisimatge/) — from Blogger to Taro Photo App: 3,006 articles, zero errors and URLs preserved
-
-## Blog de Pocallum — static migration
-
-→ [Blog de Pocallum](/projectes/blog-pocallum/) — 15 years of a photography blog, from WordPress to Hugo
 
 ---
 

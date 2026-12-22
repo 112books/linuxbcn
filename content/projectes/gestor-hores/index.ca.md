@@ -11,7 +11,7 @@ description: "Sistema de seguiment de temps per a projectes de client, integrat 
 image: "gestor-hores-central.png"
 lastmod: "2026-08-11"
 draft: false
-serveis: ["cas-propi", "productivitat"]
+serveis: ["cas-propi", "productivitat", "aplicacio-web"]
 repo: "https://codeberg.org/linuxbcn/gestor-hores"
 ---
 

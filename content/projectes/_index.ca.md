@@ -15,6 +15,7 @@ draft: false
 → [Rellotge de laboratori](/projectes/rellotge-laboratori/) — rellotge de cambra fosca amb llum vermella per al revelat de paper
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — big band de rhythm & blues, de WordPress a Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — contrabaixista: quatre idiomes i agenda unificada, de WordPress a Hugo
+→ [Blog de Pocallum](/projectes/blog-pocallum/) — 15 anys de blog fotogràfic, de WordPress a Hugo
 → [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — consultoria digital amb criteri
 → [Bratia](/projectes/bratia/) — banda de Balkan Gypsy Jazz
 → [Machiroku](/projectes/machiroku/) — restaurant japonès al centre de Barcelona
@@ -46,10 +47,6 @@ draft: false
 ## 9 Barris Imatge — migració a estàtic
 
 → [9 Barris Imatge](/projectes/migracio-blogger-9barrisimatge/) — de Blogger a Taro Photo App: 3.006 articles, zero errors i URLs conservades
-
-## Blog de Pocallum — migració a estàtic
-
-→ [Blog de Pocallum](/projectes/blog-pocallum/) — 15 anys de blog fotogràfic, de WordPress a Hugo
 
 ---
 

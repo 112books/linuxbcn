@@ -1,0 +1,25 @@
+{{- /* Aplicacions i web apps: es construeix sol des dels projectes amb servei
+       aplicacio-web o macos-app, per data de producció (les més noves primer). */ -}}
+{{- $apps := where site.RegularPages "Section" "projectes" -}}
+{{- $web  := where $apps "Params.serveis" "intersect" (slice "aplicacio-web") -}}
+{{- $mac  := where $apps "Params.serveis" "intersect" (slice "macos-app") -}}
+{{- $all  := sort ($web | union $mac) "Date" "desc" -}}
+
+<h3 id="aplicacions">Custom applications</h3>
+
+<p>When we come across a problem that keeps coming back — or a job that gets in the way — we try to solve it with a small application that does exactly that and nothing more. Some of them we built for ourselves; others for collectives and businesses that asked us to.</p>
+
+<p>Most are <strong>web applications</strong>: they open in the browser, there is nothing to install, no account is needed and no data is kept. That way anyone can use them, on any device, today and ten years from now. And almost all of them are <strong>free software</strong>: the code is public and can be reviewed, copied or adapted.</p>
+
+<ul class="lbcn-apps">
+{{- range $all }}
+  {{- $s := .Params.serveis | default (slice) }}
+  <li class="lbcn-app">
+    <a class="lbcn-app-nom" href="{{ .RelPermalink }}">{{ index (split .Title " — ") 0 }}</a>
+    <span class="lbcn-app-desc">{{ with .Params.description }}{{ . | plainify | truncate 118 }}{{ end }}</span>
+    <span class="lbcn-app-meta">{{ if in $s "macos-app" }}desktop app · macOS{{ else }}web application{{ end }}{{ with .Params.client }} · {{ . }}{{ end }}</span>
+  </li>
+{{- end }}
+</ul>
+
+<p class="lbcn-apps-cta">Got a job that keeps repeating, or a problem that eats your hours? <a href="{{ "/contacte/" | relLangURL }}">Tell us about it</a> and we will see whether a small tool like these can solve it.</p>

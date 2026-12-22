@@ -11,7 +11,7 @@ description: "Time tracking for client projects, built into Claude Code: automat
 image: "gestor-hores-central.png"
 lastmod: "2026-09-27"
 draft: false
-serveis: ["cas-propi", "productivitat"]
+serveis: ["cas-propi", "productivitat", "aplicacio-web"]
 repo: "https://codeberg.org/linuxbcn/gestor-hores"
 ---
 
