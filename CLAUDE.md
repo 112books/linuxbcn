@@ -1931,5 +1931,34 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
 - Mai publicar el número de telèfon (ni de Bizum) en text pla en cap pàgina del web. Si cal
   oferir Bizum, es dona per resposta des del formulari de contacte.
 
+**El deploy ja no dona codi 23 (rsync)**
+- `rsync` acabava sempre amb **codi 23** i `rsync: [generator] failed to modify permissions on
+  "…/www/.": Operation not permitted`: l'usuari SSH (`linuxbcn0`) no és l'amo de l'arrel del
+  docroot (és de `www-data`, mode `170`) i openrsync (el rsync de macOS) envia els atributs
+  del directori destí igualment — el rsync remot (3.5.0) intenta el `chmod` i falla.
+- Comprovat que **no és evitable** des del client: idèntic amb `--no-perms`, `--no-times`,
+  `--omit-dir-times` o sense cap d'aquests.
+- `sync-linuxbcn.sh`: nova funció `rsync_to_prod()` que captura la sortida d'error i **només**
+  tolera aquest cas exacte (codi 23 + un únic error, aquest) amb un avís; qualsevol altre error
+  atura el deploy amb el log. Afegit també `ssh -o ConnectTimeout/ServerAliveInterval`.
+  Mateixa solució que el deploy de pocallum.cat.
+
+**Dashboard: visites de TOTS els projectes (també els nous)**
+- `/stats/hits` retorna com a màxim 100 pàgines: els projectes nous no hi arribaven i el
+  dashboard només ensenyava els 60 camins de projecte que hi cabien. A més, la pàgina
+  `/ca/projectes` (198 visites) sortia com si fos un projecte.
+- `fetch-analytics.php`: llegeix el sitemap publicat (`www/{ca,en}/sitemap.xml`) → totes les
+  fitxes de projecte, i fa **una crida extra** `/stats/hits` amb `path_by_name=true` +
+  `include_paths` per tenir-les totes de cop. Escriu `projects` (slug, count, daily, last,
+  lastmod) a la cache.
+  - **GoatCounter desa els camins sense barra final** (`/ca/projectes/slug`) i
+    `include_paths` és **un sol valor separat per comes** (si es repeteix el paràmetre només
+    agafa el primer). Totes dues coses comprovades en viu.
+- `admin.js`: «visites per projecte» surt de `data.projects` (36 fitxes, les que tenen
+  visites i les que no), respecta el filtre de període, i la frase d'insight compta quants
+  projectes encara no han tingut cap visita. Amb cache antic cau al càlcul anterior.
+- Resultat real (2026-12-22): **36 projectes, 540 visites**; el més visitat `cuida` (61) i el
+  més nou `rellotge-laboratori` amb 2.
+
 *Última actualització: 2026-12-22*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*

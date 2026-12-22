@@ -48,6 +48,14 @@
   l'adreça de Ko-fi / PayPal.me / Liberapay — `lab-timer/donacions.js` ja els suporta omplint
   la `url`), i si el Bizum surt també de l'app (ara hi és, amb el número partit en trossos).
 - **Norma nova:** mai publicar el telèfon (ni el de Bizum) en text pla en cap pàgina del web.
+- **Deploy sense codi 23:** `sync-linuxbcn.sh::rsync_to_prod()` tolera només l'error conegut dels
+  permisos de l'arrel del docroot (l'amo és `www-data`; openrsync envia els atributs del
+  directori destí i el rsync remot 3.5.0 no pot fer el `chmod`). No és evitable amb cap
+  bandera; qualsevol altre error atura el deploy.
+- **Dashboard:** «visites per projecte» surt de `data.projects`, que `fetch-analytics.php` omple
+  amb totes les fitxes del sitemap (una crida extra a `/stats/hits` amb `include_paths`;
+  camins **sense barra final** i **separats per comes**). 36 projectes i 540 visites; també ha
+  desaparegut el `/ca/projectes` que comptava com si fos un projecte.
 
 ### Sessió — 2026-12-21 (DeepSeek)
 
