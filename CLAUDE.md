@@ -2017,6 +2017,19 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
 - **Norma:** abans de pujar res, `git pull --rebase`; i després de sincronitzar, comprovar que
   el telèfon no ha tornat (`grep '687' content/`) — dues màquines editant el mateix repo.
 
+**Rellotge: portada de tauleta i «qualsevol aparell amb navegador» (20:10)**
+- La portada deixa de ser la captura del mòbil (vertical, i per això mig ampla): és una **vista
+  de tauleta apaïsada** (`01-rellotge-laboratori-tableta.png`, 1644×1260), feta amb Playwright
+  des de `dist/rellotge-laboratori.html` a 1024×768 amb vora de tauleta **genèrica** (sense
+  marca ni botons: res que faci pensar en Apple). `image:` apunta a aquesta i **es treu
+  `image_style: "logo"`** (un 4:3 ja va bé a amplada completa: 723×554). La captura del mòbil
+  es queda a la galeria.
+- Text (CA+EN): el web deixa clar que funciona a **qualsevol aparell amb navegador web**
+  (mòbil, tauleta o ordinador; Android, iPhone, iPad, Windows, macOS o Linux) i que no és cap
+  aplicació d'una plataforma ni s'instal·la de cap botiga. Títol de secció: «Funciona sense
+  internet (i en aparells vells)». «Safari de l'iPad» → «el navegador que facis servir
+  (Safari, Chrome, Firefox, Edge…)». La `description` també deixa d'esmentar només iPads.
+
 ---
 
 **Fitxa del tema hugo-theme-pocallum a /projectes/ (2026-12-21)**

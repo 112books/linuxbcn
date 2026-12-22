@@ -67,8 +67,14 @@
 - **Sincronització amb l'altra màquina (19:20):** el commit del Rellotge amb els tres nivells de
   patrocini (`a168b72`) tornava a publicar el número de Bizum i la captura antiga —
   **re-aplicada la retirada** (CA+EN) i esborrats els fitxers vells del servidor.
-- **Portada del Rellotge a la meitat:** `image_style: "logo"` → `.hero-image--logo`
-  (`max-width: 50%` centrat; 362 px dins 723 px). La captura és un mòbil vertical.
+- **Portada del Rellotge:** ara és una **vista de tauleta apaïsada**
+  (`01-rellotge-laboratori-tableta.png`, 1024×768 amb vora genèrica, sense marca), feta amb
+  Playwright des de `dist/rellotge-laboratori.html`; es treu `image_style: "logo"` (un 4:3 va
+  bé a amplada completa: 723×554). La captura del mòbil es queda a la galeria.
+- **«Qualsevol aparell amb navegador»:** el text (CA+EN) ho diu explícitament (mòbil, tauleta o
+  ordinador; Android, iPhone, iPad, Windows, macOS, Linux) i que no s'instal·la de cap botiga.
+  Títol: «Funciona sense internet (i en aparells vells)»; «Safari de l'iPad» → «el navegador que
+  facis servir»; la `description` deixa d'esmentar només iPads.
 - **Norma:** `git pull --rebase` abans de pujar res i, després de sincronitzar, comprovar que
   el telèfon no ha tornat (`grep '687' linuxbcn/content/`).
 
