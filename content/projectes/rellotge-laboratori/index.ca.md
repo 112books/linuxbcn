@@ -4,11 +4,11 @@ seo_title: "Rellotge de laboratori: rellotge de cambra fosca amb llum vermella |
 slug: "rellotge-laboratori"
 weight: 4
 year: 2026
-date: 2026-01-10
+date: 2026-12-22
 client: "projecte propi"
 sector: "fotografia"
 description: "Rellotge de cambra fosca amb llum vermella per al revelat de paper fotogràfic. Funciona sense internet i també en iPads vells. Programari lliure."
-lastmod: "2026-01-10"
+lastmod: "2026-12-22"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 web: "https://112books.github.io/rellotge-laboratori/"
@@ -41,7 +41,7 @@ Cada bany acabat queda apuntat en un **registre** amb la data i la durada, que e
 
 Els límits de partida són els que recomana el fabricant per a 1 litre i còpies de 20×25 cm (ILFORD MULTIGRADE 1+9, 100 còpies; ILFOSTOP 1+19, 60 còpies de paper RC; RAPID FIXER 1+4, 40 còpies), i es poden adaptar a la teva química i a la teva manera de treballar.
 
-{{< gallery "02-control-horari.png" "04-ajustos-quimica-donacions.png" >}}
+{{< gallery "02-control-horari.png" "04-ajustos-quimica.png" >}}
 
 ---
 
@@ -83,12 +83,7 @@ A canvi, el vostre nom o logotip apareix a la pàgina del projecte i al peu de l
 
 ## Convida'm a un chupito de Rodinal
 
-El rellotge és gratuït i es manté amb temps voluntari. Si t'ha estalviat una còpia o una estona a la cambra fosca, pots fer una donació des del panell d'ajustos de l'aplicació:
-
-- **Bizum:** +34 687 836 757
-- **[GitHub Sponsors](https://github.com/sponsors/112books)** (targeta, puntual o mensual)
-
-Es fa servir per pagar hores de proves i mantenir el projecte viu.
+El rellotge és gratuït i es manté amb temps voluntari. Si t'ha estalviat una còpia o una estona a la cambra fosca i vols contribuir a pagar les hores de proves, escriu-nos des de la [pàgina de contacte](/contacte/) i t'expliquem com fer-ho (Bizum o transferència): les dades no es publiquen aquí.
 
 → [112books.github.io/rellotge-laboratori](https://112books.github.io/rellotge-laboratori/)
 → [Codi font a GitHub](https://github.com/112books/rellotge-laboratori)

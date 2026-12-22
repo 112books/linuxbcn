@@ -12,6 +12,7 @@ draft: false
 
 ## Projectes destacats
 
+→ [Rellotge de laboratori](/projectes/rellotge-laboratori/) — rellotge de cambra fosca amb llum vermella per al revelat de paper
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — big band de rhythm & blues, de WordPress a Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — contrabaixista: quatre idiomes i agenda unificada, de WordPress a Hugo
 → [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — consultoria digital amb criteri
@@ -32,7 +33,6 @@ draft: false
 → [MalditasMaquinas.com](/projectes/malditasmaquinas/) — consultoria tecnològica per hores
 → [112 Revelats](/projectes/112revelats/) — fotografia analògica, web lleuger a GitHub Pages
 → [Positivador WebApp](/projectes/app-positivador/) — eina per a fotografia analògica
-→ [Rellotge de laboratori](/projectes/rellotge-laboratori/) — rellotge de cambra fosca amb llum vermella per al revelat de paper
 → [112Books.eu](/projectes/112books/) — editorial independent de fotografia
 → [Pocallum.cat](/projectes/pocallum/) — serveis fotogràfics
 → [Llumàtics](/projectes/llumatics/) — fotografia analògica i experimental

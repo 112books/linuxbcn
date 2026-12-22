@@ -4,11 +4,11 @@ seo_title: "Darkroom Timer: a red safelight timer for darkrooms | LinuxBCN"
 slug: "rellotge-laboratori"
 weight: 4
 year: 2026
-date: 2026-01-10
+date: 2026-12-22
 client: "own project"
 sector: "photography"
 description: "A darkroom timer with a red safelight interface for developing photographic paper. Works offline and on old iPads. Free software."
-lastmod: "2026-01-10"
+lastmod: "2026-12-22"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 web: "https://112books.github.io/rellotge-laboratori/"
@@ -41,7 +41,7 @@ Every finished bath is logged with its date and duration, and the log can be exp
 
 The default limits are the manufacturer's recommendations for 1 litre and 20×25 cm prints (ILFORD MULTIGRADE 1+9, 100 prints; ILFOSTOP 1+19, 60 RC prints; RAPID FIXER 1+4, 40 prints), and you can adapt them to your own chemistry and habits.
 
-{{< gallery "02-control-horari.png" "04-ajustos-quimica-donacions.png" >}}
+{{< gallery "02-control-horari.png" "04-ajustos-quimica.png" >}}
 
 ---
 
@@ -83,12 +83,7 @@ In return, your name or logo appears on this project page and in the app footer 
 
 ## Buy me a shot of Rodinal
 
-The timer is free and maintained on volunteer time. If it has saved you a print or an evening in the darkroom, you can donate from the app's settings panel:
-
-- **Bizum (Spain):** +34 687 836 757
-- **[GitHub Sponsors](https://github.com/sponsors/112books)** (card, one-off or monthly)
-
-It pays for testing hours and keeps the project alive.
+The timer is free and maintained on volunteer time. If it has saved you a print or an evening in the darkroom and you want to help cover the testing hours, write to us from the [contact page](/en/contacte/) and we will tell you how (Bizum or bank transfer): those details are not published here.
 
 → [112books.github.io/rellotge-laboratori](https://112books.github.io/rellotge-laboratori/)
 → [Source code on GitHub](https://github.com/112books/rellotge-laboratori)
