@@ -13,6 +13,7 @@ draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 web: "https://112books.github.io/rellotge-laboratori/"
 image: "01-rellotge-laboratori.png"
+image_style: "logo"
 ---
 
 ## Un rellotge que no enlluerna
@@ -41,7 +42,7 @@ Cada bany acabat queda apuntat en un **registre** amb la data i la durada, que e
 
 Els límits de partida són els que recomana el fabricant per a 1 litre i còpies de 20×25 cm (ILFORD MULTIGRADE 1+9, 100 còpies; ILFOSTOP 1+19, 60 còpies de paper RC; RAPID FIXER 1+4, 40 còpies), i es poden adaptar a la teva química i a la teva manera de treballar.
 
-{{< gallery "02-control-horari.png" "04-ajustos-quimica-donacions.png" >}}
+{{< gallery "02-control-horari.png" "04-ajustos-quimica.png" >}}
 
 ---
 
@@ -90,12 +91,7 @@ Tot és sempre material de fotografia analògica i tot és sempre **en vermell s
 
 ## Convida'm a un chupito de Rodinal
 
-El rellotge és gratuït i es manté amb temps voluntari. Si t'ha estalviat una còpia o una estona a la cambra fosca, pots fer una donació des del panell d'ajustos de l'aplicació:
-
-- **Bizum:** +34 687 836 757
-- **[GitHub Sponsors](https://github.com/sponsors/112books)** (targeta, puntual o mensual)
-
-Es fa servir per pagar hores de proves i mantenir el projecte viu.
+El rellotge és gratuït i es manté amb temps voluntari. Si t'ha estalviat una còpia o una estona a la cambra fosca i vols contribuir a pagar les hores de proves, escriu-nos des de la [pàgina de contacte](/contacte/) i t'expliquem com fer-ho (Bizum o transferència): les dades no es publiquen aquí.
 
 → [112books.github.io/rellotge-laboratori](https://112books.github.io/rellotge-laboratori/)
 → [Codi font a GitHub](https://github.com/112books/rellotge-laboratori)
