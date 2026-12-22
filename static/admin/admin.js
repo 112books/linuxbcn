@@ -108,9 +108,11 @@ document.querySelectorAll('.pg-btn').forEach(btn => {
     updatePagesPeriodUI(globalData);
     renderSections(globalData);
     renderPages(globalData);
+    renderProjects(globalData);
     renderPaginesInsight(globalData);
     animateWidths(document.getElementById('sections-wrap'));
     animateWidths(document.getElementById('pages-wrap'));
+    animateWidths(document.getElementById('projects-wrap'));
   });
 });
 
@@ -483,16 +485,40 @@ function renderPages(data) {
 }
 
 function renderProjects(data) {
-  const hits = data.hits || [];
-  const grouped = {};
-  hits.forEach(h => {
-    if (!h.path || !h.path.includes('/projectes/') || h.path.endsWith('/projectes/')) return;
-    const name = h.path.replace(/\/(ca|en)\/projectes\//, '').replace(/\/$/, '') || h.path;
-    grouped[name] = (grouped[name] || 0) + h.count;
-  });
-  const items = Object.entries(grouped)
-    .map(([name, count]) => ({ name, count }))
-    .sort((a, b) => b.count - a.count);
+  const range = pagesPeriodRange(pagesPeriod);
+  let items;
+
+  if (Array.isArray(data.projects) && data.projects.length) {
+    // Totes les fitxes de projecte del web: les que tenen visites i les que encara
+    // no en tenen (projectes nous, que no arriben al top 100 de GoatCounter).
+    items = data.projects.map(p => {
+      let count = p.count || 0;
+      if (pagesPeriod !== 'all' && p.daily) {
+        count = 0;
+        Object.entries(p.daily).forEach(([date, c]) => {
+          if (!range.from || (date >= range.from && date <= range.to)) count += (c || 0);
+        });
+      }
+      const nou = String(p.lastmod || '').slice(0, 10);
+      return { name: p.slug, count: count, lastmod: nou, last: p.last || '' };
+    });
+  } else {
+    // Cache antic (sense 'projects'): només les pàgines que retorna /stats/hits
+    const grouped = {};
+    (data.hits || []).forEach(h => {
+      if (!h.path) return;
+      const m = String(h.path).match(/\/(ca|en)\/projectes\/([a-z0-9-]+)\/?$/);
+      if (!m) return;
+      grouped[m[2]] = (grouped[m[2]] || 0) + h.count;
+    });
+    items = Object.entries(grouped).map(([name, count]) => ({ name, count, lastmod: '' }));
+  }
+
+  items.sort((a, b) =>
+    (b.count - a.count) ||
+    String(b.lastmod).localeCompare(String(a.lastmod)) ||
+    String(a.name).localeCompare(String(b.name)));
+
   renderBars('projects-wrap', items, 'name');
 }
 
@@ -862,12 +888,27 @@ function renderPaginesInsight(data) {
   const contacteHits = hits.filter(h => h.path && h.path.includes('/contacte')).reduce((s, h) => s + h.count, 0);
   if (contacteHits > 0) lines.push(`<em>${fmt(contacteHits)} visites</em> al formulari de contacte.`);
 
-  // Projecte amb més interès
-  const projectHits = hits.filter(h => h.path && h.path.includes('/projectes/') && !h.path.endsWith('/projectes/'));
-  if (projectHits.length) {
-    const top = projectHits.reduce((a, b) => a.count > b.count ? a : b);
-    const name = top.path.replace(/\/(ca|en)\/projectes\//, '').replace(/\/$/, '');
-    lines.push(`El projecte amb més interès és <em>${esc(name)}</em> (${fmt(top.count)} visites).`);
+  // Projecte amb més interès (de la llista completa, si el cache la porta)
+  let projectList = [];
+  if (Array.isArray(data.projects) && data.projects.length) {
+    projectList = data.projects.map(p => ({ name: p.slug, count: p.count || 0, lastmod: p.lastmod || '' }));
+  } else {
+    projectList = hits
+      .map(h => ({ m: String(h.path || '').match(/\/(ca|en)\/projectes\/([a-z0-9-]+)\/?$/), count: h.count }))
+      .filter(x => x.m)
+      .map(x => ({ name: x.m[2], count: x.count, lastmod: '' }));
+  }
+  if (projectList.length) {
+    const top = projectList.reduce((a, b) => a.count >= b.count ? a : b);
+    if (top.count > 0) {
+      lines.push(`El projecte amb més interès és <em>${esc(top.name)}</em> (${fmt(top.count)} visites).`);
+    }
+    const sense = projectList.filter(p => (p.count || 0) === 0);
+    if (sense.length) {
+      const recents = sense.slice().sort((a, b) => String(b.lastmod).localeCompare(String(a.lastmod))).slice(0, 3);
+      lines.push(`${fmt(sense.length)} projectes encara no han tingut cap visita` +
+        (recents.length ? ` — els més recents: ${recents.map(p => '<em>' + esc(p.name) + '</em>').join(', ')}.` : '.'));
+    }
   }
 
   // Refs: cercadors vs social vs directe

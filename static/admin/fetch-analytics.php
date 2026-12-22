@@ -204,6 +204,104 @@ foreach (array_slice($hits_pages, 0, 30, true) as $path => $count) {
     $hits_list[] = ['path' => $path, 'count' => $count];
 }
 
+// ── Estadístiques per projecte ───────────────────────────────────────────────
+// /stats/hits només retorna 100 pàgines: els projectes nous (amb poques o cap
+// visita) no hi surten mai i no se'n podia veure l'impacte. Amb include_paths +
+// path_by_name es demana de cop el recompte de TOTES les fitxes de projecte del
+// web (les que hi ha al sitemap), tinguin les visites que tinguin.
+// GoatCounter desa els camins sense barra final («/ca/projectes/slug»).
+
+function sitemap_projectes(string $site_dir): array {
+    $out = [];
+    foreach (['ca', 'en'] as $lang) {
+        $file = $site_dir . '/' . $lang . '/sitemap.xml';
+        if (!is_file($file)) continue;
+        $xml = (string)@file_get_contents($file);
+        if ($xml === '') continue;
+        if (!preg_match_all('#<url>(.*?)</url>#s', $xml, $urls)) continue;
+        foreach ($urls[1] as $bloc) {
+            if (!preg_match('#<loc>\s*([^<\s]+)\s*</loc>#', $bloc, $lm)) continue;
+            $path = (string)(parse_url($lm[1], PHP_URL_PATH) ?: '');
+            if (!preg_match('#^/(?:ca|en)/projectes/([a-z0-9-]+)/?$#', $path, $pm)) continue;
+            $slug = $pm[1];
+            $out[$slug]['paths'][rtrim($path, '/')] = $lang;
+            if (preg_match('#<lastmod>\s*([0-9]{4}-[0-9]{2}-[0-9]{2})#', $bloc, $dm)) {
+                if (!isset($out[$slug]['lastmod']) || $dm[1] > $out[$slug]['lastmod']) {
+                    $out[$slug]['lastmod'] = $dm[1];
+                }
+            }
+        }
+    }
+    return $out;
+}
+
+$proj_pages = sitemap_projectes(dirname(__DIR__));   // www/ (el sitemap publicat)
+if (!$proj_pages) {
+    // Sense sitemap (proves en local): surt de les pàgines que ja tenim
+    foreach (array_keys($hits_pages) as $p) {
+        if (preg_match('#^/(?:ca|en)/projectes/([a-z0-9-]+)/?$#', $p, $pm)) {
+            $proj_pages[$pm[1]]['paths'][rtrim($p, '/')] = extract_lang($p);
+        }
+    }
+}
+
+$proj_hits = [];       // path => ['total' => n, 'daily' => [data => n]]
+$proj_paths = [];
+foreach ($proj_pages as $info) {
+    foreach (array_keys($info['paths'] ?? []) as $p) $proj_paths[] = $p;
+}
+$proj_paths = array_values(array_unique($proj_paths));
+
+foreach (array_chunk($proj_paths, 100) as $tros) {
+    usleep(400000);
+    // include_paths és UN sol valor separat per comes: si es repeteix el paràmetre,
+    // GoatCounter només es queda amb el primer camí. (Comprovat: repetit → 1 camí;
+    // separat per comes → tots.)
+    $res = gc_fetch('/stats/hits', $range + [
+        'limit'         => 100,
+        'path_by_name'  => 'true',
+        'include_paths' => implode(',', $tros),
+    ]);
+    if (isset($res['__error'])) continue;   // silenciós: la resta del dashboard funciona igual
+    foreach (($res['hits'] ?? []) as $item) {
+        $path = rtrim((string)($item['path'] ?? ''), '/');
+        if (!in_array($path, $tros, true)) continue;
+        $tot = 0; $daily = [];
+        foreach (($item['stats'] ?? []) as $stat) {
+            $date = substr((string)($stat['day'] ?? ''), 0, 10);
+            $d    = $stat['daily'] ?? 0;
+            $n    = is_array($d) ? array_sum($d) : (int)$d;
+            if (!$n) continue;
+            $tot += $n;
+            if (strlen($date) === 10) $daily[$date] = ($daily[$date] ?? 0) + $n;
+        }
+        if ($tot > 0) $proj_hits[$path] = ['total' => $tot, 'daily' => $daily];
+    }
+}
+
+$projects = [];
+foreach ($proj_pages as $slug => $info) {
+    $total = 0; $daily = []; $last = '';
+    foreach (array_keys($info['paths'] ?? []) as $p) {
+        $h = $proj_hits[$p] ?? null;
+        if (!$h) continue;
+        $total += $h['total'];
+        foreach ($h['daily'] as $date => $n) {
+            $daily[$date] = ($daily[$date] ?? 0) + $n;
+            if ($date > $last) $last = $date;
+        }
+    }
+    ksort($daily);
+    $projects[] = [
+        'slug'    => $slug,
+        'count'   => $total,          // visites del període de la cache
+        'daily'   => $daily,          // per dia (per al filtre de període del dashboard)
+        'last'    => $last,           // últim dia amb visites
+        'lastmod' => $info['lastmod'] ?? '',
+    ];
+}
+usort($projects, fn($a, $b) => ($b['count'] <=> $a['count']) ?: strcmp((string)$b['lastmod'], (string)$a['lastmod']));
+
 // Guard: si no hi ha pàgines, conserva la cache anterior (evita buidar-la).
 $prev_has_hits = false;
 if (is_file(CACHE_FILE)) {
@@ -259,6 +357,9 @@ $output = [
     'by_section'  => $by_section,
     'pages_daily'    => $pages_daily,
     'sections_daily' => $sections_daily,
+    // Totes les fitxes de projecte del web, amb visites o sense: els projectes
+    // nous no arriben al top 100 de /stats/hits i quedaven fora del dashboard.
+    'projects'    => $projects,
     'refs'        => $refs_list,
     'browsers'    => $browsers,
     'systems'     => $systems,
