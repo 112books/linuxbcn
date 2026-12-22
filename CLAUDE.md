@@ -2001,5 +2001,14 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
   l'ordre i les aplicacions queden com a apartat final de debò. La línia de navegació
   (Com treballem · Qui som · Contacte) passa al final del tot.
 
+---
+
+**Fitxa del tema hugo-theme-pocallum a /projectes/ (2026-12-21)**
+
+- `content/projectes/hugo-theme-pocallum/` (CA+EN): fitxa nova del tema del blog, publicat amb llicencia MIT (https://github.com/112books/hugo-theme-pocallum). `serveis: ["cas-propi"]`, `repo:` (convencio 52) i portada amb una captura de l exampleSite; galeria de tres captures amb `resources:` per als textos alternatius.
+- Fitxes de **blog-pocallum** sincronitzades amb la versio del 21/12 (Sveltia CMS, dashboard d estadistiques, 2.354 textos alternatius, WebP, tema publicat) i amb `repo:` cap al repositori public del blog.
+- Llistat manual de `/projectes/` (CA+EN): el tema entra a Projectes destacats, just despres del Blog de Pocallum.
+- Tema: `site.Data` passa a `hugo.Data` i `languageCode` a `locale` (build sense avisos), captura al README i `min_version` 0.158; les mateixes plantilles copiades a `themes/blog/` del blog.
+
 *Última actualització: 2026-12-22*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*

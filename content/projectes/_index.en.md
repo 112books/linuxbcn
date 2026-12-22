@@ -6,7 +6,7 @@ intro: "The best we can show is what we've done. Here you'll find the latest pro
 cta_url: "/contacte/"
 cta_label: "Let's talk"
 description: "LinuxBCN project portfolio: websites for musicians, cultural collectives, publishers and businesses in Barcelona. Free software, custom design."
-lastmod: "2026-06-24"
+lastmod: "2026-12-21"
 draft: false
 ---
 
@@ -16,6 +16,7 @@ draft: false
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — rhythm & blues big band, from WordPress to Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — double bassist: four languages and one agenda, from WordPress to Hugo
 → [Blog de Pocallum](/projectes/blog-pocallum/) — 15 years of a photography blog, from WordPress to Hugo
+→ [hugo-theme-pocallum](/projectes/hugo-theme-pocallum/) — the blog's theme, released as open source (MIT)
 → [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — this very website
 → [Bratia](/projectes/bratia/) — Balkan Gypsy Jazz band
 → [Machiroku](/projectes/machiroku/) — Japanese restaurant in central Barcelona

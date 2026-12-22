@@ -6,7 +6,7 @@ intro: "El millor que podem explicar és el que hem fet. Aquí hi trobaràs els 
 cta_url: "/contacte/"
 cta_label: "Parlem"
 description: "Portfolio de projectes de LinuxBCN: webs per a músics, col·lectius culturals, editorials i negocis a Barcelona. Programari lliure, disseny a mida."
-lastmod: "2026-06-24"
+lastmod: "2026-12-21"
 draft: false
 ---
 
@@ -16,6 +16,7 @@ draft: false
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — big band de rhythm & blues, de WordPress a Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — contrabaixista: quatre idiomes i agenda unificada, de WordPress a Hugo
 → [Blog de Pocallum](/projectes/blog-pocallum/) — 15 anys de blog fotogràfic, de WordPress a Hugo
+→ [hugo-theme-pocallum](/projectes/hugo-theme-pocallum/) — el tema del blog, publicat en obert amb llicència MIT
 → [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — consultoria digital amb criteri
 → [Bratia](/projectes/bratia/) — banda de Balkan Gypsy Jazz
 → [Machiroku](/projectes/machiroku/) — restaurant japonès al centre de Barcelona
