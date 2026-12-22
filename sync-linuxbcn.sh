@@ -196,16 +196,45 @@ PY
   ok "IndexNow fet"
 }
 
-deploy_prod() {
-  sync
-  build_prod
-  print "Pujant a Dinahost via SSH..."
+# Puja el build al VPS. Torna 0 si tot ha anat bé o si l'únic error és el
+# conegut dels permisos de l'arrel del docroot (vegeu deploy_prod).
+rsync_to_prod() {
+  local log rc conegut altres
+  log="$(mktemp "${TMPDIR:-/tmp}/lbcn-rsync.XXXXXX")" || return 1
   rsync -rlz --no-times --no-perms --ignore-errors \
+    -e "ssh -o ConnectTimeout=20 -o ServerAliveInterval=30 -o ServerAliveCountMax=6" \
     --exclude='.git' \
     --exclude='/formularis' \
     --exclude='/apps/taro' \
     --exclude='/admin/analytics-cache.json' \
-    $BUILD_DIR/ $SSH_USER@$SSH_HOST:$SSH_PATH
+    $BUILD_DIR/ $SSH_USER@$SSH_HOST:$SSH_PATH 2>"$log"
+  rc=$?
+  # L'usuari SSH (linuxbcn0) no és l'amo de l'arrel del docroot (és de www-data) i
+  # openrsync envia els atributs del directori destí: el rsync remot (3.5) contesta
+  # «failed to modify permissions on "…/www/.": Operation not permitted» i surt amb
+  # codi 23. És inofensiu —els fitxers ja són allà— i no es pot evitar des del
+  # client (ni amb --no-perms ni amb --omit-dir-times). Només es tolera aquest cas
+  # exacte: codi 23, cap error més i com a mínim aquest missatge.
+  conegut="$(grep -cE '^rsync: \[generator\] failed to modify permissions on ".*/www/\.": Operation not permitted' "$log")" || conegut=0
+  altres="$(grep -vE '^\*\*|^$' "$log" | grep -vcE '^rsync: \[generator\] failed to modify permissions on ".*/www/\.": Operation not permitted')" || altres=0
+  if [[ $rc -eq 0 ]]; then
+    ok "Fitxers pujats"
+  elif [[ $rc -eq 23 && $conegut -ge 1 && $altres -eq 0 ]]; then
+    print "Avís: el rsync remot no ha pogut canviar els permisos de www/ (l'amo és www-data). Inofensiu: els fitxers ja són allà."
+  else
+    err "rsync ha fallat (codi $rc)"
+    cat "$log"
+    rm -f "$log"
+    return 1
+  fi
+  rm -f "$log"
+}
+
+deploy_prod() {
+  sync
+  build_prod
+  print "Pujant a Dinahost via SSH..."
+  rsync_to_prod || exit 1
   # Assegura permisos llegibles per Apache (umask del servidor crea fitxers 600)
   ssh "$SSH_USER@$SSH_HOST" 'find ~/www -mindepth 1 -type f -not -perm -o+r -exec chmod 644 {} + 2>/dev/null; find ~/www -mindepth 1 -type d -not -perm -o+x -exec chmod 755 {} + 2>/dev/null' || true
   purge_cache
