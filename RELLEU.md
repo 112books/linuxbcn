@@ -64,6 +64,13 @@
   «Els serveis» al capdamunt.
 - **Blog de Pocallum** passa de la seva secció pròpia a «Projectes destacats» (decisió de Joan;
   supera la norma de §25).
+- **Sincronització amb l'altra màquina (19:20):** el commit del Rellotge amb els tres nivells de
+  patrocini (`a168b72`) tornava a publicar el número de Bizum i la captura antiga —
+  **re-aplicada la retirada** (CA+EN) i esborrats els fitxers vells del servidor.
+- **Portada del Rellotge a la meitat:** `image_style: "logo"` → `.hero-image--logo`
+  (`max-width: 50%` centrat; 362 px dins 723 px). La captura és un mòbil vertical.
+- **Norma:** `git pull --rebase` abans de pujar res i, després de sincronitzar, comprovar que
+  el telèfon no ha tornat (`grep '687' linuxbcn/content/`).
 
 ### Sessió — 2026-12-21 (DeepSeek)
 

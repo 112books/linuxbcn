@@ -2001,6 +2001,22 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
   l'ordre i les aplicacions queden com a apartat final de debò. La línia de navegació
   (Com treballem · Qui som · Contacte) passa al final del tot.
 
+**Sincronització amb l'altra màquina (19:20) — el telèfon tornava a ser-hi**
+- `git pull --rebase` dels dos repos: entren dos commits del web (`fc9a7b7` fitxa del tema
+  `hugo-theme-pocallum` + fitxes del blog; `a168b72` Rellotge amb els **tres nivells de
+  patrocini** i l'avís de mode avió) i nou del privat (patrocini del Rellotge).
+- El commit del Rellotge estava fet **des d'una base anterior** a aquesta sessió: tornava a
+  posar el número de Bizum en text pla i la captura antiga `04-ajustos-quimica-donacions.png`
+  (de fet, en producció ja hi era). **Re-aplicat**: fora el número (CA+EN), captura recuperada
+  de `3438c3d` (`04-ajustos-quimica.png`), esborrada l'antiga, i al servidor els quatre
+  fitxers `04-ajustos-quimica-donacions*` (el deploy no fa `--delete`). El text de patrocini
+  nou (Gold / Silver / Suport) es manté intacte.
+- **Portada del Rellotge a la meitat** (decisió de Joan): `image_style: "logo"` al frontmatter
+  → `.hero-image--logo` (`max-width: 50%` centrat; mesurat: 362 px dins 723 px). La captura és
+  un mòbil vertical i a amplada completa quedava enorme.
+- **Norma:** abans de pujar res, `git pull --rebase`; i després de sincronitzar, comprovar que
+  el telèfon no ha tornat (`grep '687' content/`) — dues màquines editant el mateix repo.
+
 ---
 
 **Fitxa del tema hugo-theme-pocallum a /projectes/ (2026-12-21)**
