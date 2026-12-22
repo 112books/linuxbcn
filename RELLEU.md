@@ -56,10 +56,12 @@
   amb totes les fitxes del sitemap (una crida extra a `/stats/hits` amb `include_paths`;
   camins **sense barra final** i **separats per comes**). 36 projectes i 540 visites; també ha
   desaparegut el `/ca/projectes` que comptava com si fos un projecte.
-- **Portada:** bloc nou «Aplicacions a mida» dins «El que fem» (shortcodes `aplicacions` /
-  `aplicacions-en`), amb 12 aplicacions generades automàticament des de `serveis:`
-  (`aplicacio-web` o `macos-app`), targeta «Aplicacions a mida» a la llista de serveis just
-  després de «Webs» i convit a explicar-nos el problema de cadascú.
+- **Aplicacions: de la portada a Serveis** (decisió de Joan). El bloc és ara l'**apartat
+  final de `/serveis/`** (`#aplicacions`, CA+EN), amb targetes petites (només el títol; la
+  informació surt amb hover/focus) i 12 aplicacions generades des de `serveis:`
+  (`aplicacio-web` o `macos-app`). La targeta «Aplicacions a mida» de «El que fem» hi enllaça.
+  La llista de serveis passa a un shortcode `serveis-llista` dins del contingut, amb el títol
+  «Els serveis» al capdamunt.
 - **Blog de Pocallum** passa de la seva secció pròpia a «Projectes destacats» (decisió de Joan;
   supera la norma de §25).
 

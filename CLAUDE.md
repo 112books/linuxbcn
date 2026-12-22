@@ -1983,5 +1983,23 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
   **La norma de §25** (blogs amb domini propi en un bloc separat) **queda superada** per a
   aquest cas.
 
+**Les aplicacions passen de la portada a Serveis (decisió de Joan)**
+- El bloc «Aplicacions a mida» **surt de la portada** (massa tot en una pàgina) i passa a ser
+  **l'apartat final de `/serveis/`** (`## Aplicacions a mida {#aplicacions}`, CA+EN), amb el
+  mateix relat i un convit a explicar-nos el problema. La targeta «Aplicacions a mida» de «El
+  que fem» hi enllaça (`/serveis/#aplicacions`) i ha quedat com una targeta més del llistat.
+- Targetes noves: **petites, només amb el títol** (graella `auto-fill minmax(200px, 1fr)`,
+  `--mono`); la resta d'informació (descripció + tipus i client) surt **en passar-hi el ratolí
+  o en enfocar amb el teclat** (`.lbcn-app-info`, panell fosc sobreposat: zero salt de
+  maquetació). Amb `@media (hover: none)` (mòbil/tauleta) la informació es veu sempre dins
+  de la targeta. El títol porta a la fitxa del projecte, com abans.
+- `layouts/shortcodes/aplicacions.html` / `-en`: ara només pinten les targetes (el títol i
+  l'explicació són al markdown de Serveis).
+- **`/serveis/` reordenat**: la llista de serveis (abans generada pel template al final de tot)
+  passa a un shortcode `{{< serveis-llista >}}` dins del contingut, amb el títol «Els serveis»
+  i al capdamunt; `layouts/serveis/list.html` ja no la pinta. Així el contingut controla
+  l'ordre i les aplicacions queden com a apartat final de debò. La línia de navegació
+  (Com treballem · Qui som · Contacte) passa al final del tot.
+
 *Última actualització: 2026-12-22*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
