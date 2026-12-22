@@ -32,6 +32,7 @@ draft: false
 → [MalditasMaquinas.com](/projectes/malditasmaquinas/) — on-demand technical consultancy
 → [112 Revelats](/projectes/112revelats/) — analogue photography, lightweight site on GitHub Pages
 → [Positivador WebApp](/projectes/app-positivador/) — tool for analogue photography
+→ [Darkroom Timer](/projectes/rellotge-laboratori/) — red safelight timer for developing photographic paper
 → [112Books](/projectes/112books/) — photography publisher
 → [Pocallum](/projectes/pocallum/) — photography agency
 → [Llumàtics](/projectes/llumatics/) — analogue and experimental photography
