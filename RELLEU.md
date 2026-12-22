@@ -56,6 +56,12 @@
   amb totes les fitxes del sitemap (una crida extra a `/stats/hits` amb `include_paths`;
   camins **sense barra final** i **separats per comes**). 36 projectes i 540 visites; també ha
   desaparegut el `/ca/projectes` que comptava com si fos un projecte.
+- **Portada:** bloc nou «Aplicacions a mida» dins «El que fem» (shortcodes `aplicacions` /
+  `aplicacions-en`), amb 12 aplicacions generades automàticament des de `serveis:`
+  (`aplicacio-web` o `macos-app`), targeta «Aplicacions a mida» a la llista de serveis just
+  després de «Webs» i convit a explicar-nos el problema de cadascú.
+- **Blog de Pocallum** passa de la seva secció pròpia a «Projectes destacats» (decisió de Joan;
+  supera la norma de §25).
 
 ### Sessió — 2026-12-21 (DeepSeek)
 

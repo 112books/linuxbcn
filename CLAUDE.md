@@ -1960,5 +1960,28 @@ Vision de macOS: `TMPDIR=/tmp swift -module-cache-path /tmp/swift-mc ocr.swift i
 - Resultat real (2026-12-22): **36 projectes, 540 visites**; el més visitat `cuida` (61) i el
   més nou `rellotge-laboratori` amb 2.
 
+**Portada: «Aplicacions a mida» dins «El que fem»**
+- `layouts/shortcodes/aplicacions.html` + `aplicacions-en.html` (nous): llista d'aplicacions
+  feta **sola** des dels projectes amb `serveis` que inclogui `aplicacio-web` o `macos-app`,
+  ordenada per data de producció (les més noves primer) — 12 fitxes ara mateix. Cada fitxa:
+  nom curt (tall pel guió llarg del títol), descripció retallada a 118 caràcters i una línia
+  de tipus («aplicació web» / «app d'escriptori · macOS») amb el client.
+- Text: quan un problema es repeteix o una feina fa nosa, es resol amb una aplicació petita;
+  la majoria són web (sense instal·lar res, sense compte, sense dades) i de programari
+  lliure; i convit a explicar-nos-en un (`/contacte/`).
+- `serveis.html` / `serveis-en.html`: targeta nova **«Aplicacions a mida»** just després de
+  «Webs», que enllaça a l'àncora `#aplicacions` del bloc nou.
+- `assets/css/main.css`: classes `.lbcn-apps` (graella de 2 columnes, 1 sota 640 px),
+  `.lbcn-app`, `.lbcn-app-nom/-desc/-meta` i `.lbcn-apps-cta`.
+- Perquè hi surtin totes: `gestor-hores` i `goatcounter-dashboard` passen a portar també
+  `aplicacio-web` a `serveis:` (CA+EN). `linuxbcn-analytics-for-goatcounter` queda fora
+  perquè és un connector de WordPress, no una aplicació.
+
+**Blog de Pocallum passa a «Projectes destacats»**
+- Decisió de Joan: el blog surt de la seva secció pròpia («Blog de Pocallum — migració a
+  estàtic») i entra a la llista de destacats, després d'Ivan Kovačević (per data, 2026-09-15).
+  **La norma de §25** (blogs amb domini propi en un bloc separat) **queda superada** per a
+  aquest cas.
+
 *Última actualització: 2026-12-22*
 *Mantenidor: Joan Martínez Serres — joan@linuxbcn.com*
