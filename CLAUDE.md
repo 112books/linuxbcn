@@ -3,7 +3,7 @@
 > Normes vigents del projecte. **Màxim 200 línies**: es carrega sencer a cada sessió.
 > - Comportament i to dels agents: [`AGENTS.md`](AGENTS.md)
 > - Estat actual, pendents i validació: [`RELLEU.md`](RELLEU.md)
-> - Sessions passades i el perquè de les decisions (§11–§59): [`HISTORIAL.md`](HISTORIAL.md). No el llegeixis sencer: busca-hi amb `grep`.
+> - Sessions passades i el perquè de les decisions (§11 en endavant): [`HISTORIAL.md`](HISTORIAL.md). No el llegeixis sencer: busca-hi amb `grep`.
 >
 > **En acabar una sessió:** el relat va al final de `HISTORIAL.md`; aquí només s'hi afegeix una norma si és nova i permanent.
 
@@ -102,11 +102,11 @@ Mai al repo. Al servidor, `~/.linuxbcn-secrets.php` (600, fora de `www/`); es re
 - Per estilitzar Markdown segons el text, fer-ho al build (`partials/content.html`), no amb `:has()`.
 - Scripts amb hash o `mtime` a la URL (`?v=`): el `.htaccess` els dona un any de caché.
 - **Rendiment:** Core Web Vitals en verd, WebP, `loading="lazy"` excepte above-the-fold.
-- **Abans de cometre:** `hugo --minify --environment production --cleanDestinationDir --destination <dir temporal>` sense errors ni avisos, JSON-LD vàlid (`RELLEU.md` §6) i cap enllaç intern trencat.
+- **Abans de cometre:** `hugo --minify --environment production --cleanDestinationDir --destination <dir temporal>` sense errors ni avisos, JSON-LD vàlid (`RELLEU.md` §4) i cap enllaç intern trencat.
 
 ## 8. Contacte
 
-- Prospects: formulari web i joan@linuxbcn.com. **Cap telèfon públic.**
+- Prospects: formulari web i hola@linuxbcn.com (l'adreça pública del web). **Cap telèfon públic.**
 - Clients actius: canal privat de Telegram i paquets d'hores prepagades.
 - Xarxes: Instagram `@linuxbcn_oficial` (al peu). Fediverse si escau.
 
