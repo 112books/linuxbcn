@@ -12,7 +12,7 @@
    14 commits per darrere i un deploy hauria revertit producció.
 2. Llegeix, en aquest ordre:
    - `AGENTS.md` — propòsit, to, ètica, comportaments prohibits.
-   - `CLAUDE.md` §1–§10 (arquitectura i decisions inamovibles) i §36–§37 (darreres sessions).
+   - `CLAUDE.md` (normes vigents). El detall de sessions passades és a `HISTORIAL.md`: busca-hi, no el llegeixis sencer.
    - `PLA-SEO-2026-11.md` — **el pla que s'està executant**. §3 són principis innegociables.
 3. **El web de LinuxBCN ha de ser exemplar en tot** (paraules de Joan). És el primer que
    avaluen els clients potencials: codi, accessibilitat, schema, textos, rendiment. Cap drecera.
@@ -37,7 +37,7 @@
 - `/projectes/` (CA+EN): el Rellotge és la **primera targeta** de la graella (date 2026-01-10 →
   2026-12-22, la fitxa es va publicar el 22/12; la graella s'ordena per `date` desc) i el
   **primer enllaç** de «Projectes destacats» (tret de «Projectes propis»).
-- **El número de Bizum (+34 687 836 757) ja no es publica**: era en text pla a la fitxa (en
+- **El número de Bizum ([número retirat]) ja no es publica**: era en text pla a la fitxa (en
   producció) i també a la captura `04-ajustos-quimica-donacions.png`. Captura substituïda per
   `04-ajustos-quimica.png` (bloc de donacions amagat) i text nou: la donació es demana per la
   pàgina de contacte.
@@ -108,7 +108,7 @@
   `/formulari-enviat` no surt a `/stats/hits`).
 - Desplegat a producció i caché regenerada. Verificat amb Chrome headless.
 - **Mateix fix a la família** (`llumatics` 2662 → 3201, `elglobusvermell`, `goatcounter-dashboard`
-  i els 10 projectes amb `scripts/process-analytics.py`). Detall a `CLAUDE.md` §57. Commits fets,
+  i els 10 projectes amb `scripts/process-analytics.py`). Detall a `HISTORIAL.md` §57. Commits fets,
   **pendents de push** (especialment `goatcounter-dashboard`, que és la plantilla).
 
 ### Sessió — 2026-12-13 (DeepSeek)
@@ -286,7 +286,7 @@ funciona. Amb això es va confirmar que les tres captures són Temporal (anys 20
   interns trencats, cap desbordament horitzontal a 390/768/1280 px (mesurat amb
   `chrome-headless-shell --dump-dom`); totes les URLs del frontmatter responen **200**
   (comprovades amb `curl` el 12/12). Desplegat a producció (`224a068`) i comprovat en viu.
-- **Troballa**: `github.com/112books/estenop` dona **404** (el `CLAUDE.md` §17 el donava com a
+- **Troballa**: `github.com/112books/estenop` dona **404** (el `HISTORIAL.md` §17 el donava com a
   repo públic MIT). Estenop queda només amb `web:`; si es torna a publicar el codi, afegir-hi
   `repo:`. `app-positivador` continua sense repositori (el seu no existeix).
 
