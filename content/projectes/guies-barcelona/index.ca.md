@@ -80,4 +80,6 @@ des del primer minut.
 
 Moltes gràcies a tot l'equip: en Xavi Ruiz, la Mar Balcells, en Joan Vitòria i la Laia Borau.
 
+El Globus Vermell ho explica al seu web: [Nova web app de les guies d'arquitectura i urbanisme de Barcelona](https://elglobusvermell.org/nova-web-app-guies-darquitectura-i-urbanisme-de-barcelona/).
+
 → [guiesbarcelona.elglobusvermell.org](https://guiesbarcelona.elglobusvermell.org/)

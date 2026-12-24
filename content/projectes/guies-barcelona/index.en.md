@@ -80,4 +80,6 @@ open communication. We have enjoyed this project from the very first minute.
 
 Many thanks to the whole team: Xavi Ruiz, Mar Balcells, Joan Vitòria and Laia Borau.
 
+El Globus Vermell writes about it on their own site: [the new web app for the Barcelona architecture and urbanism guides](https://elglobusvermell.org/nova-web-app-guies-darquitectura-i-urbanisme-de-barcelona/) (in Catalan).
+
 → [guiesbarcelona.elglobusvermell.org](https://guiesbarcelona.elglobusvermell.org/)
