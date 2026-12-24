@@ -2513,5 +2513,5 @@ servei de tercers ni galetes.
 
 - `content/projectes/guies-barcelona/` (CA+EN), etiquetada `web-a-mida` i `migracio-wordpress`, amb captures del web nou, de l'administració i del web antic.
 - Passador de captures a la capçalera: paràmetre `slides` al frontmatter (`layouts/projectes/single.html`, `.hero-slider` a `main.css`, `static/js/slider.js`).
-- Pendent al projecte de les guies: treure la nota antiga de `/instal-la-al-mobil/` i passar els enllaços de Google Maps de les fitxes a OpenStreetMap.
+- Pendent al projecte de les guies: treure la nota antiga de `/instal-la-al-mobil/`.
 

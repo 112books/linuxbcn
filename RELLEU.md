@@ -35,7 +35,7 @@
 - Revisar el to de les guies, sobretot `hugo-vs-wordpress`.
 
 ### Tècnics
-- Guies de Barcelona (repo de les guies): treure la nota antiga de `/instal-la-al-mobil/` i canviar els enllaços de Google Maps per OpenStreetMap.
+- Guies de Barcelona (repo de les guies): treure la nota antiga de `/instal-la-al-mobil/`.
 - `votacio-public`: captura per a `image:` (l'app és oberta des de l'1/12).
 - **Certificat de `blog.pocallum.cat`:** vàlid fins al **2027-02-21**; comprovar-ne la renovació abans.
 - `app-positivador` i `estenop`: sense `repo:` perquè els repositoris no són públics; afegir-lo si es publiquen.
