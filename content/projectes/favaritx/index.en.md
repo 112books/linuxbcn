@@ -14,6 +14,7 @@ card_image_contain: true
 lastmod: "2026-12-12"
 draft: false
 serveis: ["macos-app", "cas-propi"]
+tags: ["Mac app", "FreeSoftware"]
 repo: "https://github.com/112books/favaritx"
 ---
 

@@ -13,6 +13,7 @@ description: "Terra i Foc — web estàtic bilingüe per a un obrador de ceràmi
 lastmod: "2026-07-22"
 draft: false
 serveis: ["web-a-mida"]
+etiquetes: ["HugoServer"]
 web: "https://terraifoc.cat/"
 repo: "https://github.com/112books/terraifoc.cat"
 card_image: "terra-i-fooc-portada.png"

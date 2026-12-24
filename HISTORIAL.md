@@ -2521,3 +2521,5 @@ servei de tercers ni galetes.
 
 
 **Tancament (24/12, tarda):** enllaç a l'article d'El Globus Vermell sobre la nova web app, a la fitxa de les Guies (CA + EN), desplegat a producció.
+
+**Etiquetes de projectes (24/12):** taxonomia `etiquetes`/`tags` (frontmatter de cada fitxa), bloc a la fitxa després dels relacionats i pàgina per etiqueta (`layouts/term.html`), noindex i fora del sitemap. `ProgramariLliure` només per a codi publicat amb llicència lliure.

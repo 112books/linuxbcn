@@ -13,6 +13,7 @@ description: "Ressona — digital identity platform for artists. Fusion of Pocal
 lastmod: "2026-06-24"
 draft: false
 serveis: ["web-a-mida"]
+tags: ["HugoServer"]
 web: "https://ressona.eu/"
 card_image: "ressona.png"
 card_image_contain: true

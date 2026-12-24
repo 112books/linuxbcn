@@ -24,42 +24,7 @@
 <div class="projects-grid" id="projects-grid">
   {{/* Ordre de producció: date desc (frontmatter `date`); empats per weight. sort és estable */}}
   {{ range sort .Pages.ByWeight "Date" "desc" }}
-  {{ $serveis := .Params.serveis | default (slice) }}
-  <a href="{{ .RelPermalink }}"
-     class="project-card{{ if .Params.featured }} project-card--featured{{ end }}"
-     data-serveis="{{ delimit $serveis " " }}">
-    {{ $proj := . }}
-    {{ $cardImgName := or .Params.card_image .Params.image }}
-    <div class="card-thumb{{ if .Params.card_image_contain }} card-thumb--contain{{ end }}">
-      {{ with $cardImgName }}
-        {{ $img := $proj.Resources.GetMatch . }}
-        {{ if $img }}
-          {{ $thumb := $img.Resize "600x webp" }}
-          {{ $thumb2x := $img.Resize "1200x webp" }}
-          <img src="{{ $thumb.RelPermalink }}" srcset="{{ $thumb.RelPermalink }} 600w, {{ $thumb2x.RelPermalink }} 1200w" sizes="(max-width: 540px) 100vw, 40vw" alt="{{ $proj.Title }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy">
-        {{ else }}
-          {{ $slug := path.Base (path.Dir $proj.File.Path) }}
-          {{ $caPath := printf "/ca/projectes/%s/%s" $slug . }}
-          <img src="{{ $caPath | absURL }}" alt="{{ $proj.Title }}" loading="lazy">
-        {{ end }}
-      {{ else }}
-        <div class="card-thumb-placeholder">
-          {{ with $proj.Params.client }}<span>{{ . }}</span>{{ end }}
-        </div>
-      {{ end }}
-    </div>
-    <div class="card-body">
-      {{ with .Params.sector }}
-        <div class="card-sector">{{ . }}</div>
-      {{ end }}
-      <div class="card-title">{{ .Title }}</div>
-      <div class="card-meta">
-        {{ with .Params.client }}{{ . }}{{ end }}
-        {{ with .Params.year }} · {{ . }}{{ end }}
-      </div>
-      <div class="card-arrow">→ {{ with .Params.card_cta }}{{ . }}{{ else }}{{ i18n "see_project" | default "Veure projecte" }}{{ end }}</div>
-    </div>
-  </a>
+  {{ partial "project-card.html" . }}
   {{ end }}
 </div>
 

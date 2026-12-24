@@ -35,6 +35,8 @@
 - **Legal:** signar i arxivar la LIA i el registre de tractaments; arxivar la CGC de Dinahosting.
 - Revisar el to de les guies, sobretot `hugo-vs-wordpress`.
 
+- **Etiquetes de projectes, a revisar:** Konsento (llicència: el README diu «candidat» i la fitxa diu AGPL), Cuida (MIT a README i fitxa, GPL v3 a `LICENSE`), `terraifoc.cat` (repositori públic i enllaçat, hauria de ser privat?), `goatcounter-dashboard` sense `LICENSE`, Gestor d'hores sense etiqueta, Nau Bostik passarà de WordPress a HugoServer.
+
 ### Tècnics
 - `votacio-public`: captura per a `image:` (l'app és oberta des de l'1/12).
 - **Certificat de `blog.pocallum.cat`:** vàlid fins al **2027-02-21**; comprovar-ne la renovació abans.

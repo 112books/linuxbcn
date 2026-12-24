@@ -2925,3 +2925,52 @@ a.lbcn-servei-title:focus-visible {
 .footer-tagline {
   color: var(--accent-text);
 }
+
+/* ─── Etiquetes de projecte ──────────────────────────────────────────────── */
+.project-tags {
+  max-width: var(--max);
+  margin: 2.5rem auto 0;
+  padding: 0 1.5rem;
+}
+
+.project-tags h2 {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-head);
+  margin: 0 0 0.75rem;
+}
+
+.project-tags ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.project-tags a {
+  display: inline-block;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.project-tags a:hover,
+.project-tags a:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-faint);
+}
+
+/* Més aire abans de «Parlem del teu projecte» */
+.project-tags + .project-cta,
+.project-related + .project-cta {
+  margin-top: 3.5rem;
+}

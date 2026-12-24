@@ -1,0 +1,13 @@
+{{ define "main" }}
+
+<header class="page-header">
+  <h1>{{ i18n "tags_title" }}</h1>
+</header>
+
+<nav class="project-tags" aria-label="{{ i18n "tags_title" }}">
+  <ul>
+    {{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+  </ul>
+</nav>
+
+{{ end }}

@@ -1,0 +1,14 @@
+{{ define "main" }}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  <p class="subtitle"><a href="{{ "projectes/" | relLangURL }}">← {{ i18n "tags_all_projects" }}</a></p>
+</header>
+
+<div class="projects-grid">
+  {{ range sort .Pages.ByWeight "Date" "desc" }}
+  {{ partial "project-card.html" . }}
+  {{ end }}
+</div>
+
+{{ end }}

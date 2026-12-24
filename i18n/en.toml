@@ -114,3 +114,9 @@ other = "Guides"
 
 [nav_services]
 other = "Services"
+
+[tags_title]
+other = "Tags"
+
+[tags_all_projects]
+other = "All projects"

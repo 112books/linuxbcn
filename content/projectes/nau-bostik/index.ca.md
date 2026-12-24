@@ -13,6 +13,7 @@ description: "Recuperació d'urgència i replantejament digital per a Nau Bostik
 lastmod: "2026-06-26"
 draft: false
 serveis: ["web-a-mida"]
+etiquetes: ["WordPress"]
 web: "https://naubostik.com/"
 ---
 

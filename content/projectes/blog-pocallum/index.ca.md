@@ -12,6 +12,7 @@ description: "Blog.pocallum.cat: de Blogger a WordPress i, ara, a Hugo estàtic.
 lastmod: "2026-12-21"
 draft: false
 serveis: ["migracio-wordpress"]
+etiquetes: ["HugoServer", "Sveltia CMS", "Migració des de WordPress", "ProgramariLliure"]
 web: "https://blog.pocallum.cat/"
 repo: "https://github.com/112books/blog.pocallum.cat"
 image: "blog-pocallum-01.png"

@@ -12,6 +12,7 @@ description: "hugo-theme-pocallum: el tema Hugo del blog de Pocallum, publicat a
 lastmod: "2026-12-21"
 draft: false
 serveis: ["cas-propi"]
+etiquetes: ["HugoServer", "ProgramariLliure"]
 repo: "https://github.com/112books/hugo-theme-pocallum"
 image: "hugo-theme-pocallum-01.png"
 resources:

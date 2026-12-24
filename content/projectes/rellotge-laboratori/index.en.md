@@ -11,6 +11,7 @@ description: "A darkroom timer with a red safelight interface for developing pho
 lastmod: "2026-12-22"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+tags: ["WebApp", "FreeSoftware"]
 web: "https://112books.github.io/rellotge-laboratori/"
 image: "01-rellotge-laboratori-tableta.png"
 ---

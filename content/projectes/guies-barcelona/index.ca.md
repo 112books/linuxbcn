@@ -12,6 +12,7 @@ description: "Web de les guies d'arquitectura d'El Globus Vermell, migrat de Wor
 lastmod: "2026-12-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]
+etiquetes: ["HugoServer", "Sveltia CMS", "Mapes", "Migració des de WordPress"]
 web: "https://guiesbarcelona.elglobusvermell.org/"
 image: "guies-desktop-portada.png"
 slides: ["guies-desktop-portada.png", "guies-portada-mapa.png", "guies-portada-guies.png"]

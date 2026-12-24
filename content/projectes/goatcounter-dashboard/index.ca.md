@@ -11,6 +11,7 @@ description: "Dashboard d'analítica web self-hosted sense cookies, sobre l'API 
 lastmod: "2026-06-24"
 draft: false
 serveis: ["cas-propi", "tema-wordpress", "aplicacio-web"]
+etiquetes: ["WebApp", "ProgramariLliure"]
 repo: "https://github.com/112books/goatcounter-dashboard"
 image: "goatcounter-dashboard-kpis.png"
 ---

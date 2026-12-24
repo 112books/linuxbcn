@@ -169,6 +169,16 @@
 </nav>
 {{ end }}
 
+<!-- Etiquetes: navegació per tecnologia -->
+{{ with .GetTerms (cond (eq .Site.Language.Lang "ca") "etiquetes" "tags") }}
+<nav class="project-tags" aria-labelledby="project-tags-title">
+  <h2 id="project-tags-title">{{ i18n "tags_title" }}</h2>
+  <ul>
+    {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+  </ul>
+</nav>
+{{ end }}
+
 <!-- CTA -->
 <div class="project-cta">
   <a href="{{ "contacte/" | relLangURL }}">→ {{ i18n "project_cta" | default "Parlem del teu projecte" }}</a>

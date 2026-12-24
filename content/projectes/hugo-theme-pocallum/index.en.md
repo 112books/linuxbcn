@@ -12,6 +12,7 @@ description: "hugo-theme-pocallum: the Hugo theme behind the Pocallum blog, rele
 lastmod: "2026-12-21"
 draft: false
 serveis: ["cas-propi"]
+tags: ["HugoServer", "FreeSoftware"]
 repo: "https://github.com/112books/hugo-theme-pocallum"
 image: "hugo-theme-pocallum-01.png"
 resources:

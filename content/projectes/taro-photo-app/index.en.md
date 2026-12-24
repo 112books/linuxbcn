@@ -12,6 +12,7 @@ description: "Taro Photo App: static website, content manager and voting modules
 lastmod: "2026-10-04"
 draft: false
 serveis: ["aplicacio-web"]
+tags: ["HugoServer", "Sveltia CMS", "WebApp", "FreeSoftware"]
 web: "https://9barrisimatge.org/"
 repo: "https://codeberg.org/linuxbcn/taro-photo-app"
 image: "taro-logo.png"

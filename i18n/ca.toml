@@ -114,3 +114,9 @@ other = "Guies"
 
 [nav_services]
 other = "Serveis"
+
+[tags_title]
+other = "Etiquetes"
+
+[tags_all_projects]
+other = "Tots els projectes"

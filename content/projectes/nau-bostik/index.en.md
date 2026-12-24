@@ -13,6 +13,7 @@ description: "Emergency recovery and digital replanning for Nau Bostik, self-man
 lastmod: "2026-06-26"
 draft: false
 serveis: ["web-a-mida"]
+tags: ["WordPress"]
 web: "https://naubostik.com/"
 ---
 

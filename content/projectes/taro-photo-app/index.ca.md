@@ -12,6 +12,7 @@ description: "Taro Photo App: web estàtic, gestor de continguts i mòduls de vo
 lastmod: "2026-10-04"
 draft: false
 serveis: ["aplicacio-web"]
+etiquetes: ["HugoServer", "Sveltia CMS", "WebApp", "ProgramariLliure"]
 web: "https://9barrisimatge.org/"
 repo: "https://codeberg.org/linuxbcn/taro-photo-app"
 image: "taro-logo.png"
