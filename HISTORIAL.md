@@ -2513,7 +2513,7 @@ servei de tercers ni galetes.
 
 - `content/projectes/guies-barcelona/` (CA+EN), etiquetada `web-a-mida` i `migracio-wordpress`, amb captures del web nou, de l'administració i del web antic.
 - Passador de captures a la capçalera: paràmetre `slides` al frontmatter (`layouts/projectes/single.html`, `.hero-slider` a `main.css`, `static/js/slider.js`).
-- Pendent al projecte de les guies: treure la nota antiga de `/instal-la-al-mobil/`.
+- La nota antiga de `/instal-la-al-mobil/` (projecte de les guies) ja està treta.
 - Fitxa marcada amb els perfils `collectius`, `microempreses` i `associacions`: surt la primera a les pàgines de solucions (`weight: 1`).
 - Enllaços externs a la primera menció de cada projecte; entrada a `llms.txt` i `llms-full.txt`.
 - Desplegat a producció (IndexNow 200, 130 URLs). El desplegament s'ha fet amb les funcions de `sync-linuxbcn.sh` sense la sincronització del repositori privat.

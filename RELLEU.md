@@ -23,7 +23,7 @@
 ## 3. Pendents
 
 ### Només Joan
-- **Instagram:** publicar l'anunci de les Guies de Barcelona (text i captures a Telegram), quan la nota de la pàgina d'instal·lació estigui treta.
+- **Instagram:** publicar l'anunci de les Guies de Barcelona (text i captures a Telegram).
 - **Search Console:** exportar des de la propietat de prefix d'URL i revisar les consultes en posició 5–20 (els canvis són del 27/11).
 - **Google Business Profile:** crear la fitxa (el pas amb més impacte en SEO local).
 - **Enllaços entrants:** webs dels clients (Bratia, 112Books, Nau Bostik, Machiroku, FAVB, Carrer.cat), Softcatalà, Pam a Pam, GiLUG.
@@ -36,7 +36,6 @@
 - Revisar el to de les guies, sobretot `hugo-vs-wordpress`.
 
 ### Tècnics
-- Guies de Barcelona (repo de les guies): treure la nota antiga de `/instal-la-al-mobil/`.
 - `votacio-public`: captura per a `image:` (l'app és oberta des de l'1/12).
 - **Certificat de `blog.pocallum.cat`:** vàlid fins al **2027-02-21**; comprovar-ne la renovació abans.
 - `app-positivador` i `estenop`: sense `repo:` perquè els repositoris no són públics; afegir-lo si es publiquen.
