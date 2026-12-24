@@ -1,7 +1,7 @@
 # RELLEU — on som i què toca ara
 
 > Fitxer curt de traspàs entre sessions i agents. **Màxim 120 línies.**
-> Última actualització: **2026-12-23**.
+> Última actualització: **2026-12-24**.
 >
 > **En acabar una sessió:** actualitza aquí l'estat i els pendents (esborra els que estiguin fets) i escriu el relat al final de [`HISTORIAL.md`](HISTORIAL.md).
 
@@ -15,9 +15,9 @@
 
 | Què | Estat |
 |---|---|
-| Producció | Desplegada el 2026-12-22 (Rellotge de laboratori, aplicacions a `/serveis/`) |
+| Producció | Desplegada el 2026-12-24 (fitxa Guies de Barcelona) |
 | Staging | `gh-pages` del 2026-12-13: endarrerit respecte de producció |
-| Contingut | 37 fitxes de projecte, 128 URLs al sitemap (CA + EN) |
+| Contingut | 38 fitxes de projecte, 130 URLs al sitemap (CA + EN) |
 | Pla SEO | Fases 0–4 fetes. Fase 5: falta la revisió de Search Console |
 
 ## 3. Pendents
@@ -35,6 +35,7 @@
 - Revisar el to de les guies, sobretot `hugo-vs-wordpress`.
 
 ### Tècnics
+- Guies de Barcelona (repo de les guies): treure la nota antiga de `/instal-la-al-mobil/` i canviar els enllaços de Google Maps per OpenStreetMap.
 - `votacio-public`: captura per a `image:` (l'app és oberta des de l'1/12).
 - **Certificat de `blog.pocallum.cat`:** vàlid fins al **2027-02-21**; comprovar-ne la renovació abans.
 - `app-positivador` i `estenop`: sense `repo:` perquè els repositoris no són públics; afegir-lo si es publiquen.

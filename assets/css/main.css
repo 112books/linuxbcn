@@ -1000,6 +1000,46 @@ li:has(> a:only-child) a:hover {
   margin: 0 auto;
 }
 
+/* Passador de captures a la capçalera d'un projecte (frontmatter `slides`) */
+.hero-slider { margin: 2rem 0; }
+
+.hero-slider__track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border: 1px solid var(--border);
+}
+
+.hero-slider__track img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: auto;
+  scroll-snap-align: start;
+  cursor: zoom-in;
+}
+
+.hero-slider__nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--ink3);
+}
+
+.hero-slider__nav button {
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
 /* Com accedir-hi — enllaç destacat al web o al repositori */
 .project-access {
   margin: 0 0 2rem;

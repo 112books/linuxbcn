@@ -12,6 +12,7 @@ draft: false
 
 ## Featured projects
 
+→ [Barcelona Guides](/projectes/guies-barcelona/) — El Globus Vermell's architecture guides, from WordPress to Hugo Server
 → [Darkroom Timer](/projectes/rellotge-laboratori/) — red safelight timer for developing photographic paper
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — rhythm & blues big band, from WordPress to Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — double bassist: four languages and one agenda, from WordPress to Hugo

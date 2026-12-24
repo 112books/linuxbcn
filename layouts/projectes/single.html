@@ -38,7 +38,25 @@
     </section>
     {{ end }}
 
-    {{ if .Params.image }}
+    {{ if .Params.slides }}
+      {{ $ca := eq .Site.Language.Lang "ca" }}
+      <div class="hero-slider" role="group" aria-roledescription="carousel" aria-label="{{ cond $ca "Captures de la portada" "Home page screenshots" }}">
+        <div class="hero-slider__track" tabindex="0">
+          {{ range $i, $name := .Params.slides }}
+            {{ with $.Page.Resources.GetMatch $name }}
+              {{ $webp := .Process "webp" }}
+              <img src="{{ $webp.RelPermalink }}" alt="{{ $.Title }} ({{ add $i 1 }}/{{ len $.Params.slides }})" width="{{ $webp.Width }}" height="{{ $webp.Height }}" {{ if $i }}loading="lazy"{{ else }}fetchpriority="high"{{ end }} class="lightbox-trigger">
+            {{ end }}
+          {{ end }}
+        </div>
+        <div class="hero-slider__nav">
+          <button type="button" data-dir="-1" aria-label="{{ cond $ca "Anterior" "Previous" }}">&lsaquo;</button>
+          <span class="hero-slider__count" aria-live="polite">1 / {{ len .Params.slides }}</span>
+          <button type="button" data-dir="1" aria-label="{{ cond $ca "Següent" "Next" }}">&rsaquo;</button>
+        </div>
+      </div>
+      <script src="{{ "js/slider.js" | relURL }}" defer></script>
+    {{ else if .Params.image }}
       <div class="hero-image{{ with .Params.image_style }} hero-image--{{ . }}{{ end }}">
         {{ $img := .Page.Resources.GetMatch .Params.image }}
           {{ if $img }}

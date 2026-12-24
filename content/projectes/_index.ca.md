@@ -12,6 +12,7 @@ draft: false
 
 ## Projectes destacats
 
+→ [Guies de Barcelona](/projectes/guies-barcelona/) — guies d'arquitectura d'El Globus Vermell, de WordPress a Hugo Server
 → [Rellotge de laboratori](/projectes/rellotge-laboratori/) — rellotge de cambra fosca amb llum vermella per al revelat de paper
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — big band de rhythm & blues, de WordPress a Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — contrabaixista: quatre idiomes i agenda unificada, de WordPress a Hugo

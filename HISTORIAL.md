@@ -2504,3 +2504,14 @@ servei de tercers ni galetes.
 - Telèfon de Bizum retirat de la documentació (continua als commits antics).
 - Normes corregides: Decap CMS ja no és al repo, no hi ha branca `dev`, l'analítica és GoatCounter i l'adreça pública del web és `hola@linuxbcn.com`.
 - Pendents comprovats i tancats: certificat de `blog.pocallum.cat` (vàlid fins al 2027-02-21), token vell de GoatCounter (revocat, §30) i correu del web unificat.
+
+---
+
+## 62. Historial de tasques — 2026-12-24
+
+**Fitxa nova: Guies de Barcelona (El Globus Vermell)**
+
+- `content/projectes/guies-barcelona/` (CA+EN), etiquetada `web-a-mida` i `migracio-wordpress`, amb captures del web nou, de l'administració i del web antic.
+- Passador de captures a la capçalera: paràmetre `slides` al frontmatter (`layouts/projectes/single.html`, `.hero-slider` a `main.css`, `static/js/slider.js`).
+- Pendent al projecte de les guies: treure la nota antiga de `/instal-la-al-mobil/` i passar els enllaços de Google Maps de les fitxes a OpenStreetMap.
+
