@@ -2519,3 +2519,5 @@ servei de tercers ni galetes.
 - Desplegat a producció (IndexNow 200, 130 URLs). El desplegament s'ha fet amb les funcions de `sync-linuxbcn.sh` sense la sincronització del repositori privat.
 - Difusió: text d'Instagram amb les tres captures enviat per Telegram (pendent de publicar) i correu a l'equip d'El Globus Vermell enviat.
 
+
+**Tancament (24/12, tarda):** enllaç a l'article d'El Globus Vermell sobre la nova web app, a la fitxa de les Guies (CA + EN), desplegat a producció.
