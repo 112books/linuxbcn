@@ -7,7 +7,7 @@ year: 2026
 date: 2026-12-24
 client: "El Globus Vermell"
 sector: "cultura"
-perfils: ["associacions"]
+perfils: ["collectius", "microempreses", "associacions"]
 description: "Web de les guies d'arquitectura d'El Globus Vermell, migrat de WordPress a Hugo Server: 653 elements al mapa, filtres, fitxes d'arquitectes i 13 plànols-guia."
 lastmod: "2026-12-24"
 draft: false
@@ -30,14 +30,14 @@ a colze amb l'equip d'El Globus Vermell, i la seva exigència i el seu bon fer e
 
 ## El que hi hem aportat
 
-- **L'aposta per deixar enrere WordPress:** hem simplificat el projecte combinant Hugo Server, Sveltia CMS i mapes lliures
-- **Mapes lliures amb l'estètica del projecte:** OpenStreetMap, Leaflet i Stadia Maps, adaptats al disseny que demanaven les guies
+- **L'aposta per deixar enrere [WordPress](https://wordpress.org/):** hem simplificat el projecte combinant [Hugo Server](https://gohugo.io/), [Sveltia CMS](https://github.com/sveltia/sveltia-cms) i mapes lliures
+- **Mapes lliures amb l'estètica del projecte:** [OpenStreetMap](https://www.openstreetmap.org/), [Leaflet](https://leafletjs.com/) i [Stadia Maps](https://stadiamaps.com/), adaptats al disseny que demanaven les guies
 - **Geolocalització:** el mapa et pot situar, que és on agafa més sentit quan es consulta des del mòbil, al carrer
 - **Com una app al telèfon:** la webapp es pot [instal·lar a la pantalla d'inici del mòbil](https://guiesbarcelona.elglobusvermell.org/instal-la-al-mobil/), tant a iPhone com a Android
 - **Gestor de continguts a mida:** hem adaptat [Sveltia CMS](https://github.com/sveltia/sveltia-cms) a les necessitats del projecte i hem [aportat la traducció al català](https://github.com/sveltia/sveltia-cms/pull/867) a la comunitat
 - **Independència tecnològica:** funciona en ordinadors, tauletes i, que era l'objectiu, telèfons de qualsevol marca; només cal un navegador i dades
-- **Accessibilitat:** seguint com a referència les pautes WCAG 2.1, nivell AA, amb lectura en veu alta de les fitxes per a persones amb dificultats visuals
-- **Arquitectes i estudis:** cada mapa porta als seus protagonistes, amb enllaços a l'Arxiu del COAC i a la Viquipèdia
+- **Accessibilitat:** seguint com a referència les pautes [WCAG 2.1](https://www.w3.org/TR/WCAG21/), nivell AA, amb lectura en veu alta de les fitxes per a persones amb dificultats visuals
+- **Arquitectes i estudis:** cada mapa porta als seus protagonistes, amb enllaços a l'[Arxiu del COAC](https://www.arquitecturacatalana.cat/) i a la [Viquipèdia](https://ca.wikipedia.org/)
 
 El resultat són 653 elements al mapa, filtres per publicació, període, tipologia, barri, tema,
 dècada i arquitecte, fitxes de més de 300 arquitectes, estudis i artistes, i 13 plànols-guia amb

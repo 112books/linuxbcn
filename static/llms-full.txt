@@ -122,6 +122,8 @@ LinuxBCN publica cinc guies pensades perquè el lector pugui decidir, amb nosalt
 
 ## Projectes realitzats
 
+**Guies d'Arquitectura i Urbanisme de Barcelona** — Web de les guies d'El Globus Vermell, migrada de WordPress a Hugo. Mapes lliures amb geolocalització, 653 elements, fitxes d'arquitectes i estudis, 13 plànols-guia, lectura en veu alta, instal·lació al mòbil i edició amb Sveltia CMS.
+
 **Bratia** — Web per a la banda barcelonina de Balkan Gypsy Jazz. Migrada d'un WordPress pesat i difícil de mantenir cap a un sistema lleuger basat en Hugo. Web multilingüe, portfolio musical, discografia, agenda de concerts.
 
 **Cuida** — Aplicació de coordinació familiar per a malalts a casa. Backend distribuït, React al frontend, compliment WCAG AA. Eina pensada per a famílies que gestionen cures mèdiques en domicili.

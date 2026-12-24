@@ -47,6 +47,7 @@ Idiomes: Català (principal), Anglès
 
 Cada projecte té versió en anglès sota /en/projectes/ amb el mateix slug.
 
+- [Guies d'Arquitectura i Urbanisme de Barcelona](https://linuxbcn.com/ca/projectes/guies-barcelona/): Web de les guies d'El Globus Vermell, migrada de WordPress a Hugo: mapa amb 653 elements, fitxes d'arquitectes, 13 plànols-guia i editor Sveltia CMS.
 - [40 anys de blues a Barcelona](https://linuxbcn.com/ca/projectes/40anysblues/): Arxiu fotogràfic i biogràfic de l'escena del blues barcelonina —148 músics, 531 formacions i 296 fotografies— en tres idiomes, amb codi QR a cada exemplar del llibre.
 - [Barcelona Big Blues Band](https://linuxbcn.com/ca/projectes/barcelona-big-blues-band/): Web de la big band de rhythm & blues, migrada de WordPress a Hugo: trilingüe, agenda automàtica, discografia i dossier de contractació.
 - [Ivan Kovačević](https://linuxbcn.com/ca/projectes/ivan-kovacevic/): Web del contrabaixista, migrada de WordPress a Hugo: quatre idiomes, agenda unificada dels seus projectes i discografia completa.
