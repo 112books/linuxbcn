@@ -23,6 +23,7 @@
 ## 3. Pendents
 
 ### Només Joan
+- **Instagram:** publicar l'anunci de les Guies de Barcelona (text i captures a Telegram), quan la nota de la pàgina d'instal·lació estigui treta.
 - **Search Console:** exportar des de la propietat de prefix d'URL i revisar les consultes en posició 5–20 (els canvis són del 27/11).
 - **Google Business Profile:** crear la fitxa (el pas amb més impacte en SEO local).
 - **Enllaços entrants:** webs dels clients (Bratia, 112Books, Nau Bostik, Machiroku, FAVB, Carrer.cat), Softcatalà, Pam a Pam, GiLUG.
