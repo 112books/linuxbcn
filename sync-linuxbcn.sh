@@ -206,6 +206,7 @@ rsync_to_prod() {
     --exclude='.git' \
     --exclude='/formularis' \
     --exclude='/apps/taro' \
+    --exclude='/forcats' \
     --exclude='/admin/analytics-cache.json' \
     $BUILD_DIR/ $SSH_USER@$SSH_HOST:$SSH_PATH 2>"$log"
   rc=$?
