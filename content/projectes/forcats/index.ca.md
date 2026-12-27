@@ -43,6 +43,12 @@ Tria una fitxa i prem **Revelar**. L'app et guia per la cadena de 6 passos: reve
 
 Les fitxes es guarden en un **repo privat de GitHub teu**. Cada vegada que s'obre l'app comprova si hi ha novetats; si no n'hi ha, fa servir la còpia local, de manera que **també funciona sense internet** a la cambra fosca. El repo és també la teva còpia de seguretat: si perds el telèfon, no perds els revelats. Sense GitHub, funciona en un sol aparell amb exportar i importar.
 
+## Al mòbil, a la tauleta i a l'escriptori
+
+Mateixa app a qualsevol pantalla: el cronòmetre en marxa al mòbil, una fitxa amb els passos forçats i els comentaris a la tauleta, i la llista de revelats a l'escriptori. Les captures porten dades d'exemple.
+
+{{< gallery "forcats-mobil-revelat.png" "forcats-tauleta-fitxa.png" "forcats-escriptori-llista.png" >}}
+
 ## Programari lliure, sense servidor
 
 Són només fitxers estàtics (llicència MIT): no hi ha compte, ni publicitat, ni analítica, ni cap servidor que mantenir. L'app es lliura **buida**: cadascú hi posa les seves pròpies combinacions i les guarda al seu repo privat.

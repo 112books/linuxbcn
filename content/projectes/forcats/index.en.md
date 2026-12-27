@@ -43,6 +43,12 @@ Pick a record and press **Revelar** (develop). The app walks you through the 6-s
 
 Records are stored in **your own private GitHub repo**. Every time the app opens it checks for changes; if there are none, it uses the local copy, so it **also works offline** in the darkroom. The repo is also your backup: lose your phone and you lose nothing. Without GitHub it works on a single device with export and import.
 
+## On your phone, tablet and desktop
+
+The same app on any screen: the timer running on the phone, a record with its stops pushed and comments on the tablet, and the list of developments on the desktop. The screenshots use sample data.
+
+{{< gallery "forcats-mobil-revelat.png" "forcats-tauleta-fitxa.png" "forcats-escriptori-llista.png" >}}
+
 ## Free software, no server
 
 Just static files (MIT licence): no account, no ads, no analytics, no server to maintain. The app ships **empty**: everyone adds their own combinations and keeps them in their own private repo.
