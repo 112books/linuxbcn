@@ -11,7 +11,11 @@ description: "Quadern de revelats i forçats de negatiu per a la cambra fosca: d
 lastmod: "2026-12-27"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+etiquetes: ["WebApp", "ProgramariLliure"]
 web: "https://forcats.linuxbcn.com/"
+image: "forcats-icona.png"
+image_style: "icon"
+card_image_contain: true
 ---
 
 ## Per què Forçats

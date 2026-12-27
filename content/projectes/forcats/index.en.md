@@ -11,7 +11,11 @@ description: "A darkroom notebook for film development and pushes: keep your tes
 lastmod: "2026-12-27"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
+tags: ["WebApp", "FreeSoftware"]
 web: "https://forcats.linuxbcn.com/"
+image: "forcats-icona.png"
+image_style: "icon"
+card_image_contain: true
 ---
 
 ## Why Forçats
