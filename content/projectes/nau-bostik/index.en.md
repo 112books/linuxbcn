@@ -13,7 +13,7 @@ description: "Recovery, optimisation and in-house event tools for Nau Bostik, a 
 lastmod: "2026-12-27"
 draft: false
 serveis: ["web-a-mida"]
-tags: ["WordPress"]
+tags: ["WordPress", "Custom software", "WordPress modules", "FreeSoftware"]
 web: "https://naubostik.com/"
 ---
 

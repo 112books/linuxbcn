@@ -13,7 +13,7 @@ description: "Recuperació, optimització i eines pròpies de gestió d'esdeveni
 lastmod: "2026-12-27"
 draft: false
 serveis: ["web-a-mida"]
-etiquetes: ["WordPress"]
+etiquetes: ["WordPress", "Programari a mida", "Mòduls de WordPress", "ProgramariLliure"]
 web: "https://naubostik.com/"
 ---
 
