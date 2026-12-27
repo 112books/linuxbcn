@@ -22,6 +22,8 @@ Forçats no pretén substituir-la, sinó **complementar-la**. Parteixes de les d
 
 Per veure exemples de forçats, des dels més moderats fins als més extrems, us recomanem especialment [FilmDev](https://filmdev.org/recipe/search?search=lomography), una base de receptes que comparteixen els mateixos usuaris.
 
+I sempre és recomanable documentar-se també a la **pàgina oficial de cada fabricant** (de la pel·lícula i del revelador): hi trobaràs les dades de referència i les recomanacions que ells mateixos han provat.
+
 ## El quadern, amb els teus resultats
 
 Cada fitxa desa pel·lícula, revelador, dilució, ISO de disparar i ISO a revelar, temps, temperatura, agitació i notes, amb l'estat de la recepta (provada o pendent). Els reveladors i les dilucions que fas servir s'afegeixen sols als suggeriments: Rodinal, HC-110, 510pyro… o qualsevol altre.

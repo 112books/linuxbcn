@@ -22,6 +22,8 @@ Forçats does not try to replace it but to **complement it**. You start from the
 
 For examples of pushes, from the mildest to the most extreme, we especially recommend [FilmDev](https://filmdev.org/recipe/search?search=lomography), a recipe database shared by its own users.
 
+It is also always advisable to check the **official page of each manufacturer** (of the film and of the developer): that is where you will find their reference data and the recommendations they have tested themselves.
+
 ## The notebook, with your results
 
 Each record keeps film, developer, dilution, shooting ISO and development ISO, time, temperature, agitation and notes, plus the recipe's status (tested or pending). The developers and dilutions you use are added to the suggestions automatically: Rodinal, HC-110, 510pyro… or any other.
