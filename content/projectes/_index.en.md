@@ -14,6 +14,7 @@ draft: false
 
 → [Barcelona Guides](/projectes/guies-barcelona/) — El Globus Vermell's architecture guides, from WordPress to Hugo Server
 → [Darkroom Timer](/projectes/rellotge-laboratori/) — red safelight timer for developing photographic paper
+→ [Nau Bostik](/projectes/nau-bostik/) — self-managed cultural space: emergency recovery and digital replanning
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — rhythm & blues big band, from WordPress to Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — double bassist: four languages and one agenda, from WordPress to Hugo
 → [Blog de Pocallum](/projectes/blog-pocallum/) — 15 years of a photography blog, from WordPress to Hugo
@@ -21,7 +22,6 @@ draft: false
 → [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — this very website
 → [Bratia](/projectes/bratia/) — Balkan Gypsy Jazz band
 → [Machiroku](/projectes/machiroku/) — Japanese restaurant in central Barcelona
-→ [Nau Bostik](/projectes/nau-bostik/) — self-managed cultural space: emergency recovery and digital replanning
 → [FAVB](/projectes/favb/) — Federation of Barcelona Neighbourhood Associations
 → [Carrer.cat](/projectes/carrer/) — reference publication of the neighbourhood movement
 → [Carrer.cat ad banners](/projectes/banderoles-carrer/) — self-managed advertising: the editorial team publishes banners from the web, no code

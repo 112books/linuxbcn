@@ -14,6 +14,7 @@ draft: false
 
 → [Guies de Barcelona](/projectes/guies-barcelona/) — guies d'arquitectura d'El Globus Vermell, de WordPress a Hugo Server
 → [Rellotge de laboratori](/projectes/rellotge-laboratori/) — rellotge de cambra fosca amb llum vermella per al revelat de paper
+→ [Nau Bostik](/projectes/nau-bostik/) — espai cultural autogestionat: recuperació d'urgència i replantejament digital
 → [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) — big band de rhythm & blues, de WordPress a Hugo
 → [Ivan Kovačević](/projectes/ivan-kovacevic/) — contrabaixista: quatre idiomes i agenda unificada, de WordPress a Hugo
 → [Blog de Pocallum](/projectes/blog-pocallum/) — 15 anys de blog fotogràfic, de WordPress a Hugo
@@ -21,7 +22,6 @@ draft: false
 → [LinuxBCN.com]({{< relref "projectes/linuxbcn" >}}) — consultoria digital amb criteri
 → [Bratia](/projectes/bratia/) — banda de Balkan Gypsy Jazz
 → [Machiroku](/projectes/machiroku/) — restaurant japonès al centre de Barcelona
-→ [Nau Bostik](/projectes/nau-bostik/) — espai cultural autogestionat: recuperació d'urgència i replantejament digital
 → [FAVB](/projectes/favb/) — Federació d'Associacions de Veïns i Veïnes de Barcelona
 → [Carrer.cat](/projectes/carrer/) — publicació de referència del moviment veïnal
 → [Banderoles a Carrer.cat](/projectes/banderoles-carrer/) — publicitat autogestionada: la redacció publica anuncis des del web, sense codi

@@ -4,7 +4,7 @@ seo_title: "Nau Bostik: web optimitzat i gestió d'esdeveniments | LinuxBCN"
 slug: "nau-bostik"
 weight: 7
 year: 2025
-date: 2025-01-01
+date: 2026-12-22
 image: "naubostik-actual.png"
 client: "espai cultural autogestionat"
 sector: "cultura"
