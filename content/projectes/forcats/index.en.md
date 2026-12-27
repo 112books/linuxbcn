@@ -13,6 +13,7 @@ draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 tags: ["WebApp", "FreeSoftware"]
 web: "https://forcats.linuxbcn.com/"
+repo: "https://github.com/112books/forcats"
 image: "forcats-logo.png"
 image_style: "icon"
 card_image_contain: true
@@ -43,6 +44,20 @@ Pick a record and press **Revelar** (develop). The app walks you through the 6-s
 
 Records are stored in **your own private GitHub repo**. Every time the app opens it checks for changes; if there are none, it uses the local copy, so it **also works offline** in the darkroom. The repo is also your backup: lose your phone and you lose nothing. Without GitHub it works on a single device with export and import.
 
+### Creating the token, step by step
+
+1. **Create a repo for the recipes**: on GitHub, *New repository*, give it a name (for example `forcats-dades`), mark it **Private** and create it empty. No file is needed: the app will create `forcats.json` there the first time you save a record.
+2. **Create the token**: *Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token*.
+   - *Token name*: `forcats`
+   - *Expiration*: whatever you like (a year, for instance; you will repeat this step when it expires)
+   - *Repository access*: **Only select repositories** → the recipes repo
+   - *Repository permissions* → **Contents: Read and write** (the rest stays at its default)
+3. **Copy the token** (`github_pat_…`): it is shown only once.
+4. **Paste it into the app**: press **Connexió** (connection), fill in **Propietari de GitHub** (your GitHub username), **Repo privat** (the name of the data repo) and **Token**, then press **Desa i sincronitza** (save and sync).
+5. **Other devices**: in the same panel, **Mostra el QR per a un altre aparell** (show a QR code for another device) gives a QR code with the settings; scan it with the other device's camera and accept. The QR code contains the token: do not share it or take screenshots of it.
+
+If you see **«GitHub no accepta el token»** (GitHub rejects the token), it has expired or was mistyped; if you see **«No trobo el repo…»** (repo not found), check the repo name and the token permissions. The same manual, in more detail, is in the [repository README](https://github.com/112books/forcats).
+
 ## On your phone, tablet and desktop
 
 The same app on any screen: the timer running on the phone, a record with its stops pushed and comments on the tablet, and the list of developments on the desktop. The screenshots use sample data.
@@ -53,8 +68,10 @@ The same app on any screen: the timer running on the phone, a record with its st
 
 Just static files (MIT licence): no account, no ads, no analytics, no server to maintain. The app ships **empty**: everyone adds their own combinations and keeps them in their own private repo.
 
+The source code is open: [Forçats repository on GitHub](https://github.com/112books/forcats).
+
 ## How to get it
 
 - **Use it right now:** open https://forcats.linuxbcn.com/ in any browser. No account, no sign-up.
 - **On a phone or tablet:** to keep it on the home screen and have it work offline, open it in the browser and choose *Add to Home Screen* (iPhone: the Share button → *Add to Home Screen*; Android: menu → *Install app*).
-- **Install it on your own server:** it is free software (MIT licence) and just static files: take `index.html`, `estil.css`, `manifest.json`, `sw.js`, `js/` and `icones/` and put them anywhere (a web server, GitHub Pages, a subfolder of your site…). There is also `eines/publica.sh`, which pushes them over `rsync` to an SSH server.
+- **Install it on your own server:** it is free software (MIT licence) and just static files: clone the [repository](https://github.com/112books/forcats) (or take `index.html`, `estil.css`, `manifest.json`, `sw.js`, `js/` and `icones/`) and put them anywhere (a web server, GitHub Pages, a subfolder of your site…). There is also `eines/publica.sh`, which pushes them over `rsync` to an SSH server.

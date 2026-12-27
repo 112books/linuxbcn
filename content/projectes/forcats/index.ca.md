@@ -13,6 +13,7 @@ draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 etiquetes: ["WebApp", "ProgramariLliure"]
 web: "https://forcats.linuxbcn.com/"
+repo: "https://github.com/112books/forcats"
 image: "forcats-logo.png"
 image_style: "icon"
 card_image_contain: true
@@ -43,6 +44,20 @@ Tria una fitxa i prem **Revelar**. L'app et guia per la cadena de 6 passos: reve
 
 Les fitxes es guarden en un **repo privat de GitHub teu**. Cada vegada que s'obre l'app comprova si hi ha novetats; si no n'hi ha, fa servir la còpia local, de manera que **també funciona sense internet** a la cambra fosca. El repo és també la teva còpia de seguretat: si perds el telèfon, no perds els revelats. Sense GitHub, funciona en un sol aparell amb exportar i importar.
 
+### Crear el token, pas a pas
+
+1. **Crea un repo per a les receptes**: a GitHub, *New repository*, posa-li un nom (per exemple `forcats-dades`), marca **Private** i crea'l buit. No hi cal cap fitxer: l'app hi farà el `forcats.json` la primera vegada que desis una fitxa.
+2. **Crea el token**: *Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token*.
+   - *Token name*: `forcats`
+   - *Expiration*: la que vulguis (un any, per exemple; quan caduqui cal repetir el pas)
+   - *Repository access*: **Only select repositories** → el repo de les receptes
+   - *Repository permissions* → **Contents: Read and write** (la resta queda per defecte)
+3. **Copia el token** (`github_pat_…`): només es mostra una vegada.
+4. **Enganxa'l a l'app**: prem **Connexió**, omple **Propietari de GitHub** (el teu usuari), **Repo privat** (el nom del repo de dades) i **Token**, i prem **Desa i sincronitza**.
+5. **Altres aparells**: al mateix panell, **Mostra el QR per a un altre aparell** dona un QR amb la configuració; escaneja'l amb la càmera de l'altre aparell i accepta. El QR conté el token: no el comparteixis ni en facis captures.
+
+Si surt **«GitHub no accepta el token»**, el token ha caducat o està mal copiat; si surt **«No trobo el repo…»**, revisa el nom del repo i els permisos del token. El mateix manual, amb més detall, és al [README del repositori](https://github.com/112books/forcats).
+
 ## Al mòbil, a la tauleta i a l'escriptori
 
 Mateixa app a qualsevol pantalla: el cronòmetre en marxa al mòbil, una fitxa amb els passos forçats i els comentaris a la tauleta, i la llista de revelats a l'escriptori. Les captures porten dades d'exemple.
@@ -53,8 +68,10 @@ Mateixa app a qualsevol pantalla: el cronòmetre en marxa al mòbil, una fitxa a
 
 Són només fitxers estàtics (llicència MIT): no hi ha compte, ni publicitat, ni analítica, ni cap servidor que mantenir. L'app es lliura **buida**: cadascú hi posa les seves pròpies combinacions i les guarda al seu repo privat.
 
+El codi és obert: [repositori de Forçats a GitHub](https://github.com/112books/forcats).
+
 ## Com obtenir-la
 
 - **Fer-la servir ara mateix:** obre https://forcats.linuxbcn.com/ en qualsevol navegador. No cal compte ni registre.
 - **Al mòbil i a la tauleta:** per tenir-la a la pantalla d'inici i que funcioni sense internet, obre-la al navegador i tria *Afegeix a la pantalla d'inici* (a l'iPhone: el botó Comparteix → *Afegeix a la pantalla d'inici*; a l'Android: menú → *Instal·la l'aplicació*).
-- **Instal·lar-la al teu servidor:** és programari lliure (llicència MIT) i només són fitxers estàtics: agafa `index.html`, `estil.css`, `manifest.json`, `sw.js`, `js/` i `icones/` i posa'ls on vulguis (servei web, GitHub Pages, una subcarpeta del teu web…). També hi ha l'script `eines/publica.sh`, que els puja per `rsync` a un servidor SSH.
+- **Instal·lar-la al teu servidor:** és programari lliure (llicència MIT) i només són fitxers estàtics: clona el [repositori](https://github.com/112books/forcats) (o agafa `index.html`, `estil.css`, `manifest.json`, `sw.js`, `js/` i `icones/`) i posa'ls on vulguis (servei web, GitHub Pages, una subcarpeta del teu web…). També hi ha l'script `eines/publica.sh`, que els puja per `rsync` a un servidor SSH.
