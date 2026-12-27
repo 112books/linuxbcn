@@ -13,7 +13,7 @@ draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 tags: ["WebApp", "FreeSoftware"]
 web: "https://forcats.linuxbcn.com/"
-image: "forcats-icona.png"
+image: "forcats-logo.png"
 image_style: "icon"
 card_image_contain: true
 ---
