@@ -13,7 +13,6 @@ draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 tags: ["WebApp", "FreeSoftware"]
 web: "https://forcats.linuxbcn.com/"
-repo: "https://github.com/112books/forcats"
 image: "forcats-logo.png"
 image_style: "icon"
 card_image_contain: true
@@ -31,9 +30,9 @@ It is also always advisable to check the **official page of each manufacturer** 
 
 ## The notebook, with your results
 
-Each record keeps film, developer, dilution, shooting ISO and development ISO, time, temperature, agitation and notes, plus the recipe's status (tested or pending). The developers and dilutions you use are added to the suggestions automatically: Rodinal, HC-110, 510pyro… or any other.
+Each record keeps film, developer, dilution, nominal ISO and development ISO, time, temperature, agitation and notes, plus the recipe's status (tested or pending). The developers and dilutions you use are added to the suggestions automatically: Rodinal, HC-110, 510pyro… or any other.
 
-- **Stops pushed.** The app works out how many stops each combination was pushed (or pulled) from the shooting ISO and the development ISO, in thirds of a stop: 400 to 1600 is **+2**, 125 to 400 is **+1⅔**.
+- **Stops pushed.** The app works out how many stops each combination was pushed (or pulled) from the film's **nominal ISO** (box speed) to the development ISO, in thirds of a stop: a 400 film developed at 1600 is **+2**; a 125 film developed at 400 is **+1⅔**. By default the development ISO equals the nominal one, that is, no push.
 - **Result notes.** Inside each record you can keep adding dated comments describing what you got: density, contrast, grain, hard or soft light, what you would cut or extend. Each development keeps its own history.
 
 ## Develop with a timer and sounds
@@ -43,20 +42,6 @@ Pick a record and press **Revelar** (develop). The app walks you through the 6-s
 ## Your recipes on iPad, iPhone and computer
 
 Records are stored in **your own private GitHub repo**. Every time the app opens it checks for changes; if there are none, it uses the local copy, so it **also works offline** in the darkroom. The repo is also your backup: lose your phone and you lose nothing. Without GitHub it works on a single device with export and import.
-
-### Creating the token, step by step
-
-1. **Create a repo for the recipes**: on GitHub, *New repository*, give it a name (for example `forcats-dades`), mark it **Private** and create it empty. No file is needed: the app will create `forcats.json` there the first time you save a record.
-2. **Create the token**: *Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token*.
-   - *Token name*: `forcats`
-   - *Expiration*: whatever you like (a year, for instance; you will repeat this step when it expires)
-   - *Repository access*: **Only select repositories** → the recipes repo
-   - *Repository permissions* → **Contents: Read and write** (the rest stays at its default)
-3. **Copy the token** (`github_pat_…`): it is shown only once.
-4. **Paste it into the app**: press **Connexió** (connection), fill in **Propietari de GitHub** (your GitHub username), **Repo privat** (the name of the data repo) and **Token**, then press **Desa i sincronitza** (save and sync).
-5. **Other devices**: in the same panel, **Mostra el QR per a un altre aparell** (show a QR code for another device) gives a QR code with the settings; scan it with the other device's camera and accept. The QR code contains the token: do not share it or take screenshots of it.
-
-If you see **«GitHub no accepta el token»** (GitHub rejects the token), it has expired or was mistyped; if you see **«No trobo el repo…»** (repo not found), check the repo name and the token permissions. The same manual, in more detail, is in the [repository README](https://github.com/112books/forcats).
 
 ## On your phone, tablet and desktop
 
@@ -68,6 +53,8 @@ The same app on any screen: the timer running on the phone, a record with its st
 
 Just static files (MIT licence): no account, no ads, no analytics, no server to maintain. The app ships **empty**: everyone adds their own combinations and keeps them in their own private repo.
 
-The source code is open at the [Forçats repository on GitHub](https://github.com/112books/forcats): anyone can read it, copy it, modify it or self-host it, and bugs and improvements are welcome there.
+## How to get it
 
-Try it here: https://forcats.linuxbcn.com/
+- **Use it right now:** open https://forcats.linuxbcn.com/ in any browser. No account, no sign-up.
+- **On a phone or tablet:** to keep it on the home screen and have it work offline, open it in the browser and choose *Add to Home Screen* (iPhone: the Share button → *Add to Home Screen*; Android: menu → *Install app*).
+- **Install it on your own server:** it is free software (MIT licence) and just static files: take `index.html`, `estil.css`, `manifest.json`, `sw.js`, `js/` and `icones/` and put them anywhere (a web server, GitHub Pages, a subfolder of your site…). There is also `eines/publica.sh`, which pushes them over `rsync` to an SSH server.
