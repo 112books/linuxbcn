@@ -1,6 +1,6 @@
 ---
 title: "Nau Bostik"
-seo_title: "Nau Bostik: recovery and website for a cultural space | LinuxBCN"
+seo_title: "Nau Bostik: a faster website and event management | LinuxBCN"
 slug: "nau-bostik"
 weight: 7
 year: 2025
@@ -9,57 +9,98 @@ image: "naubostik-actual.png"
 client: "self-managed cultural space"
 sector: "culture"
 perfils: ["collectius"]
-description: "Emergency recovery and digital replanning for Nau Bostik, self-managed sociocultural space in La Sagrera, Barcelona. LinuxBCN."
-lastmod: "2026-06-26"
+description: "Recovery, optimisation and in-house event tools for Nau Bostik, a sociocultural space in La Sagrera, Barcelona."
+lastmod: "2026-12-27"
 draft: false
 serveis: ["web-a-mida"]
 tags: ["WordPress"]
 web: "https://naubostik.com/"
 ---
 
-## A project in two phases
+## A project in three phases
 
-Nau Bostik is a self-managed sociocultural space in the Sagrera neighbourhood, Barcelona. Intense activity, diverse community, constant agenda and completely horizontal management.
+Nau Bostik is a self-managed sociocultural space in the La Sagrera neighbourhood of Barcelona: lots of activity, many organisations and an agenda that never stops.
 
-Our relationship with the project has had two distinct stages.
-
----
-
-## Phase 1 — Emergency recovery
-
-When the old website stopped working, the situation needed an immediate response. We built a functional, stable and clean site in the shortest possible time: enough to maintain the space's digital presence while the real solution was being prepared.
-
-The current website is the result of that emergency work.
+Our work has covered the emergency recovery of the website, a thorough overhaul with new tools (December 2026) and, later on, a move to a static base.
 
 ---
 
-## Phase 2 — Structural replanning (in progress)
+## Phase 1: emergency recovery
 
-The real challenge isn't building a new website. It's building a digital tool that matches the ambition of the space: a system that reflects and reinforces how the organisation works from within.
-
-The proposal we're working on includes:
-
-- Collective agenda managed from within, without intermediaries
-- Shared space and resource management across collectives
-- Transparent communication with the neighbourhood and member organisations
-- Self-management tools for the groups that coexist there
-- 100% free software infrastructure, hosted with European providers
-
-The website is not the final product. It is the seed of a structural shift in how the space relates digitally to its environment.
+When the old website stopped working, it had to be solved right away. We built a functional, stable and clean site to keep the space online while the underlying solution was prepared.
 
 ---
 
-## Current status
+## Phase 2: overhaul and in-house tools (December 2026)
 
-**In the replanning phase.** The technical and conceptual proposal has been developed and received internal validation. Pending final approval and securing funding for the full development.
+The site will stay on WordPress for a while, so it had to work well first: lighter, safer and easier for the people who publish on it.
+
+### Performance, security, accessibility and SEO
+
+- The home page went from 6.35 MB to 2.35 MB.
+- The image library, from almost 7 GB to under 1 GB.
+- The database, from 122 MB to 83 MB, and the theme stylesheet, from 24 KB to 13 KB.
+- From 43 active plugins to 15: what was needed was rebuilt as small, documented code of our own.
+- Security, accessibility, SEO and data protection audits, with the fixes applied. Fonts served from the same server and legal texts rewritten.
+- No contrast errors on the eleven main pages reviewed.
+
+### Header and footer rebuilt
+
+A header that shrinks on scroll, a menu designed for phones and a compact footer arranged in blocks.
+
+![Nau Bostik footer, with the reduced header](naubostik-peu.png)
+
+![Nau Bostik home page on a phone](naubostik-mobil.png)
+
+### Easier publishing for member organisations
+
+Organisations and residents now get a screen with only what they need: their own events, the form, the space, the image with its recommended size and a check that lists what is missing before sending. The team reviews and approves.
+
+![Event form as an organisation sees it](naubostik-entitats.png)
+
+### Missing translations
+
+More than a third of the SEO plugin was still in English. We translated 862 strings into Catalan, editor and analysis included, in a file that updates do not erase and that can be contributed to the WordPress translation project.
+
+### Documentation
+
+Two guides inside the dashboard, also as PDF: one for the team and a short one for member organisations.
 
 ---
 
-## Screenshots
+## Our own modules
 
-![Nau Bostik — current website](naubostik-actual.png)
+### Events agenda
 
-![Nau Bostik — new project proposal](naubostik-nouprojecte.png)
+It replaces the events plugin we were using, far bigger than the real need and with its own set of add-ons. Agenda, calendar and event pages are now our own code, and past events were kept without any migration.
+
+### Event management, from proposal to review
+
+An internal tool that follows each event: proposal, decision, production, promotion, the day itself and the review, with tasks and a person in charge at each stage. Room occupancy, technical sheets, promotion material, a phone link for the crew and reports by period with charts.
+
+It is a first version presented to the team. Screenshots use sample data.
+
+![Dashboard with room occupancy and weather forecast](naubostik-gestio-tauler.jpg)
+
+![One event, stage by stage](naubostik-gestio-fitxa.jpg)
+
+![Yearly activity report with charts](naubostik-gestio-informes.jpg)
+
+![Phone view for the crew on the day](naubostik-gestio-webapp.jpg)
+
+### The weather on the home page
+
+When there is an empty slot in the home page agenda, it shows the forecast for today and the next five days. On hover, the background animates with the sky: sun, clouds, fog, rain, snow or storm. A discreet line in the home page footer sums up today and the next five days.
+
+![Home page with the weather card in an empty slot](naubostik-temps.png)
+
+---
+
+## Phase 3: structural replanning (pending)
+
+The long-term goal is a digital tool that matches the space: a collective agenda managed from within, resources shared between collectives and a static, free software base hosted with European providers. The proposal is developed and internally validated; final approval and funding are pending.
+
+![Proposal for the new Nau Bostik web project](naubostik-nouprojecte.png)
 
 ---
 

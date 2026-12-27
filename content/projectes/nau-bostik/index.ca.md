@@ -1,6 +1,6 @@
 ---
 title: "Nau Bostik"
-seo_title: "Nau Bostik: recuperació i web d'un espai cultural | LinuxBCN"
+seo_title: "Nau Bostik: web optimitzat i gestió d'esdeveniments | LinuxBCN"
 slug: "nau-bostik"
 weight: 7
 year: 2025
@@ -9,57 +9,98 @@ image: "naubostik-actual.png"
 client: "espai cultural autogestionat"
 sector: "cultura"
 perfils: ["collectius"]
-description: "Recuperació d'urgència i replantejament digital per a Nau Bostik, espai sociocultural autogestionat de La Sagrera, Barcelona. LinuxBCN."
-lastmod: "2026-06-26"
+description: "Recuperació, optimització i eines pròpies de gestió d'esdeveniments per a Nau Bostik, espai sociocultural de La Sagrera, Barcelona."
+lastmod: "2026-12-27"
 draft: false
 serveis: ["web-a-mida"]
 etiquetes: ["WordPress"]
 web: "https://naubostik.com/"
 ---
 
-## Un projecte en dues fases
+## Un projecte en tres fases
 
-Nau Bostik és un espai sociocultural autogestionat al barri de la Sagrera, Barcelona. Activitat intensa, comunitat diversa, agenda constant i gestió completament horitzontal.
+Nau Bostik és un espai sociocultural autogestionat al barri de La Sagrera, a Barcelona: molta activitat, moltes entitats i una agenda que no s'atura.
 
-La nostra relació amb el projecte ha tingut dues etapes molt concretes.
-
----
-
-## Fase 1 — Recuperació d'urgència
-
-Quan el web antic va deixar de funcionar, calia resoldre-ho de manera immediata. Vam construir un lloc funcional, estable i net en el mínim temps possible: suficient per mantenir la presència digital de l'espai mentre es preparava la solució de fons.
-
-El web actual és el resultat d'aquest treball d'urgència.
+La nostra feina hi ha passat per la recuperació d'urgència del web, per una posada a punt a fons amb eines noves (desembre de 2026) i, més endavant, per la migració a una base estàtica.
 
 ---
 
-## Fase 2 — Replantejament estructural (en curs)
+## Fase 1: recuperació d'urgència
 
-El repte real no és tenir un web nou. És construir una eina digital que estigui a l'alçada de l'ambició de l'espai: un sistema que reflecteixi i reforci com l'organització funciona per dins.
-
-La proposta que treballem contempla:
-
-- Agenda col·lectiva gestionada des de dins, sense intermediaris
-- Gestió d'espais i recursos compartits entre col·lectius
-- Comunicació transparent amb el barri i les entitats membres
-- Eines d'autogestió per als grups que hi conviuen
-- Infraestructura 100% programari lliure, allotjada a proveïdors europeus
-
-El web no és el producte final. És la llavor d'un canvi estructural en com l'espai es relaciona digitalment amb el seu entorn.
+Quan el web antic va deixar de funcionar, calia resoldre-ho de seguida. Vam construir un lloc funcional, estable i net per mantenir la presència digital de l'espai mentre es preparava la solució de fons.
 
 ---
 
-## Estat actual
+## Fase 2: posada a punt i eines pròpies (desembre de 2026)
 
-**En fase de replantejament.** La proposta tècnica i conceptual està elaborada i ha rebut validació interna. Pendent d'aprovació final i de trobar el finançament per al desenvolupament complet.
+El web seguirà en WordPress una temporada, així que el primer era que funcionés bé: més lleuger, més segur i més fàcil per a qui hi publica.
+
+### Rendiment, seguretat, accessibilitat i SEO
+
+- La portada ha passat de 6,35 MB a 2,35 MB.
+- La biblioteca d'imatges, de gairebé 7 GB a menys d'1 GB.
+- La base de dades, de 122 MB a 83 MB, i el full d'estils del tema, de 24 KB a 13 KB.
+- De 43 extensions actives a 15: el que calia s'ha refet amb codi propi, petit i documentat.
+- Auditories de seguretat, accessibilitat, SEO i protecció de dades, amb les correccions aplicades. Lletres servides des del mateix servidor i textos legals refets.
+- Sense errors de contrast a les onze pàgines principals revisades.
+
+### Capçalera i peu reestructurats
+
+Capçalera que s'encongeix en desplaçar-se, menú pensat per al mòbil i un peu compacte, ordenat en blocs.
+
+![Peu del web de Nau Bostik, amb la capçalera reduïda](naubostik-peu.png)
+
+![Portada de Nau Bostik al mòbil](naubostik-mobil.png)
+
+### Publicar activitats, més fàcil per a les entitats
+
+Les entitats i residents tenen ara una pantalla amb només el que necessiten: les seves activitats, el formulari, l'espai, la imatge amb la mida recomanada i un repàs que avisa del que falta abans d'enviar. L'equip revisa i aprova.
+
+![Formulari d'una activitat tal com el veu una entitat](naubostik-entitats.png)
+
+### Traduccions que faltaven
+
+L'extensió de SEO tenia més d'un terç de les frases en anglès. En vam traduir 862 al català, l'editor i l'anàlisi inclosos, amb un fitxer que les actualitzacions no esborren i que es pot aportar al projecte de traducció de WordPress.
+
+### Documentació
+
+Dues guies dins del mateix tauler, també en PDF: una per a l'equip i una altra, curta, per a les entitats.
 
 ---
 
-## Captures
+## Mòduls propis
 
-![Nau Bostik — web actual](naubostik-actual.png)
+### Agenda d'esdeveniments
 
-![Nau Bostik — proposta nou projecte](naubostik-nouprojecte.png)
+Substitueix l'extensió d'esdeveniments que fèiem servir, molt més gran que l'ús real i amb els seus propis afegitons. L'agenda, el calendari i les fitxes són ara codi propi, i les activitats antigues s'han conservat sense migrar res.
+
+### Gestió d'esdeveniments, de la proposta a la valoració
+
+Una eina interna per acompanyar cada acte: proposta, decisió, producció, difusió, dia de l'acte i valoració, amb tasques i persona responsable a cada fase. Ocupació de sales, fitxes tècniques, material de comunicació, un enllaç de mòbil per a l'equip i informes per període amb gràfics.
+
+És una primera versió presentada a l'equip. Les captures fan servir dades d'exemple.
+
+![Tauler amb l'ocupació de les sales i la previsió del temps](naubostik-gestio-tauler.jpg)
+
+![Fitxa d'un acte, fase a fase](naubostik-gestio-fitxa.jpg)
+
+![Informe anual d'activitats amb gràfics](naubostik-gestio-informes.jpg)
+
+![Vista de mòbil per a l'equip el dia de l'acte](naubostik-gestio-webapp.jpg)
+
+### El temps a la portada
+
+Quan falta un esdeveniment per omplir la portada, el forat ensenya la previsió d'avui i dels cinc dies següents. En passar-hi el ratolí, el fons s'anima segons el cel: sol, núvols, boira, pluja, neu o tempesta. Al peu de la portada, una ratlla discreta resumeix el dia i els cinc següents.
+
+![Portada amb la targeta del temps en un forat de l'agenda](naubostik-temps.png)
+
+---
+
+## Fase 3: replantejament estructural (pendent)
+
+L'objectiu de fons és una eina digital a l'alçada de l'espai: agenda col·lectiva gestionada des de dins, recursos compartits entre col·lectius i una base estàtica, de programari lliure i allotjada a proveïdors europeus. La proposta està elaborada i ha rebut validació interna; falta l'aprovació final i el finançament.
+
+![Proposta del nou projecte web de Nau Bostik](naubostik-nouprojecte.png)
 
 ---
 
