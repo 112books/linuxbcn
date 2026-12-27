@@ -16,9 +16,11 @@ web: "https://forcats.linuxbcn.com/"
 
 ## Per què Forçats
 
-Quan revelem negatius a la cambra fosca consultem sempre la mateixa font: el *Massive Dev Chart* de Digital Truth. És una referència excel·lent, però és **de pagament** i, sobretot, **no permet desar les nostres pròpies receptes**: no hi pots apuntar què has provat tu, amb quin resultat, ni què canviaries la propera vegada.
+Quan revelem negatius a la cambra fosca, el punt de partida sol ser el [Massive Dev Chart de Digital Truth](https://www.digitaltruth.com/devchart.php). És una font molt rica en informació: permet començar a revelar quasi qualsevol pel·lícula amb quasi qualsevol revelador. Hi ha la versió web, amb el seu inconfusible fons groguenc, i una aplicació de pagament que és molt bona. Però cap de les dues està pensada per **desar les nostres pròpies receptes**: què hem provat, amb quin resultat i què canviaríem la propera vegada.
 
-Forçats neix d'aquí. No pretén substituir el catàleg genèric —les combinacions genèriques ja són a Massive Dev—, sinó donar-nos **un arxiu propi de tots els nostres revelats i forçats**, el que hem provat i testejat de debò, a mà quan som al laboratori.
+Forçats no pretén substituir-la, sinó **complementar-la**. Parteixes de les dades del Massive Dev Chart i aquí hi anotes ben ordenades les teves pròpies fórmules i experimentacions, perquè no es perdin.
+
+Per veure exemples de forçats, des dels més moderats fins als més extrems, us recomanem especialment [FilmDev](https://filmdev.org/recipe/search?search=lomography), una base de receptes que comparteixen els mateixos usuaris.
 
 ## El quadern, amb els teus resultats
 

@@ -16,9 +16,11 @@ web: "https://forcats.linuxbcn.com/"
 
 ## Why Forçats
 
-When we develop film in the darkroom we always reach for the same source: Digital Truth's *Massive Dev Chart*. It is an excellent reference, but it is **paid** and, above all, it **does not let you save your own recipes**: you cannot note what you tried, with what result, or what you would change next time.
+When we develop film in the darkroom, the starting point is usually Digital Truth's [Massive Dev Chart](https://www.digitaltruth.com/devchart.php). It is a very rich source of information: it lets you start developing almost any film with almost any developer. There is the web version, with its unmistakable yellowish background, and a very good paid app. But neither is designed to **keep our own recipes**: what we tried, with what result, and what we would change next time.
 
-Forçats starts there. It does not try to replace the generic catalogue —generic combinations are already on Massive Dev— but to give us **our own archive of every development and push we have done**, what we have really tried and tested, at hand while we are in the lab.
+Forçats does not try to replace it but to **complement it**. You start from the Massive Dev Chart data and here you note down, neatly, your own formulas and experiments so they are not lost.
+
+For examples of pushes, from the mildest to the most extreme, we especially recommend [FilmDev](https://filmdev.org/recipe/search?search=lomography), a recipe database shared by its own users.
 
 ## The notebook, with your results
 
