@@ -72,7 +72,7 @@ Dues guies dins del mateix tauler, també en PDF: una per a l'equip i una altra,
 
 ### Agenda d'esdeveniments
 
-Substitueix l'extensió d'esdeveniments que fèiem servir, molt més gran que l'ús real i amb els seus propis afegitons. L'agenda, el calendari i les fitxes són ara codi propi, i les activitats antigues s'han conservat sense migrar res.
+Substitueix The Events Calendar, l'extensió que fèiem servir: molt més gran que l'ús real, amb els seus propis afegitons i amb poques alternatives avui. L'agenda, el calendari i les fitxes són ara codi propi, i les activitats antigues s'han conservat sense migrar res.
 
 ### Gestió d'esdeveniments, de la proposta a la valoració
 

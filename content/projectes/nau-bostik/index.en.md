@@ -72,7 +72,7 @@ Two guides inside the dashboard, also as PDF: one for the team and a short one f
 
 ### Events agenda
 
-It replaces the events plugin we were using, far bigger than the real need and with its own set of add-ons. Agenda, calendar and event pages are now our own code, and past events were kept without any migration.
+It replaces The Events Calendar, the plugin we were using: far bigger than the real need, with its own set of add-ons and few alternatives today. Agenda, calendar and event pages are now our own code, and past events were kept without any migration.
 
 ### Event management, from proposal to review
 
