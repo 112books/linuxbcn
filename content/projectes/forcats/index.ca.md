@@ -40,7 +40,7 @@ Cada fitxa desa pel·lícula, revelador, dilució, ISO nominal i ISO a revelar, 
 
 Tria una fitxa i prem **Revelar**. L'app et guia per la cadena de 6 passos: revelat, stop, fixat, rentat, humectant i assecat. Durant el revelat, un tic cada segon el primer minut; després només els 10 primers segons de cada minut, amb un avís suau 5 segons abans. Un senyal a cada canvi de pas. La interfície és **només negre i vermell**, com la llum de seguretat, amb la pantalla sempre encesa.
 
-## Les teves receptes a l'iPad, l'iPhone i l'ordinador
+## Les teves receptes a la tauleta, el telèfon intel·ligent i l'ordinador
 
 Les fitxes es guarden en un **repo privat de GitHub teu**. Cada vegada que s'obre l'app comprova si hi ha novetats; si no n'hi ha, fa servir la còpia local, de manera que **també funciona sense internet** a la cambra fosca. El repo és també la teva còpia de seguretat: si perds el telèfon, no perds els revelats. Sense GitHub, funciona en un sol aparell amb exportar i importar.
 
@@ -73,5 +73,5 @@ El codi és obert: [repositori de Forçats a GitHub](https://github.com/112books
 ## Com obtenir-la
 
 - **Fer-la servir ara mateix:** obre https://forcats.linuxbcn.com/ en qualsevol navegador. No cal compte ni registre.
-- **Al mòbil i a la tauleta:** per tenir-la a la pantalla d'inici i que funcioni sense internet, obre-la al navegador i tria *Afegeix a la pantalla d'inici* (a l'iPhone: el botó Comparteix → *Afegeix a la pantalla d'inici*; a l'Android: menú → *Instal·la l'aplicació*).
+- **Al mòbil i a la tauleta:** per tenir-la a la pantalla d'inici i que funcioni sense internet, obre-la al navegador i tria *Afegeix a la pantalla d'inici* (a iOS: el botó Comparteix → *Afegeix a la pantalla d'inici*; a l'Android: menú → *Instal·la l'aplicació*).
 - **Instal·lar-la al teu servidor:** és programari lliure (llicència MIT) i només són fitxers estàtics: clona el [repositori](https://github.com/112books/forcats) (o agafa `index.html`, `estil.css`, `manifest.json`, `sw.js`, `js/` i `icones/`) i posa'ls on vulguis (servei web, GitHub Pages, una subcarpeta del teu web…). També hi ha l'script `eines/publica.sh`, que els puja per `rsync` a un servidor SSH.

@@ -40,7 +40,7 @@ Each record keeps film, developer, dilution, nominal ISO and development ISO, ti
 
 Pick a record and press **Revelar** (develop). The app walks you through the 6-step chain: develop, stop, fix, wash, wetting agent and dry. During development there is a tick every second in the first minute; after that, only in the first 10 seconds of each minute, with a soft warning 5 seconds earlier. A signal at every change of step. The interface is **black and red only**, like a safelight, and the screen stays on.
 
-## Your recipes on iPad, iPhone and computer
+## Your recipes on tablet, smartphone and computer
 
 Records are stored in **your own private GitHub repo**. Every time the app opens it checks for changes; if there are none, it uses the local copy, so it **also works offline** in the darkroom. The repo is also your backup: lose your phone and you lose nothing. Without GitHub it works on a single device with export and import.
 
@@ -73,5 +73,5 @@ The source code is open: [Forçats repository on GitHub](https://github.com/112b
 ## How to get it
 
 - **Use it right now:** open https://forcats.linuxbcn.com/ in any browser. No account, no sign-up.
-- **On a phone or tablet:** to keep it on the home screen and have it work offline, open it in the browser and choose *Add to Home Screen* (iPhone: the Share button → *Add to Home Screen*; Android: menu → *Install app*).
+- **On a phone or tablet:** to keep it on the home screen and have it work offline, open it in the browser and choose *Add to Home Screen* (iOS: the Share button → *Add to Home Screen*; Android: menu → *Install app*).
 - **Install it on your own server:** it is free software (MIT licence) and just static files: clone the [repository](https://github.com/112books/forcats) (or take `index.html`, `estil.css`, `manifest.json`, `sw.js`, `js/` and `icones/`) and put them anywhere (a web server, GitHub Pages, a subfolder of your site…). There is also `eines/publica.sh`, which pushes them over `rsync` to an SSH server.
