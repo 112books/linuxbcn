@@ -1,0 +1,97 @@
+{{ define "main" }}
+{{ $ca := eq .Site.Language.Lang "ca" }}
+{{ $privacitat := printf "%s%s/privacitat/" $.Site.BaseURL .Site.Language.Lang }}
+<article>
+  <header class="page-header">
+    <p class="page-label">Envelat</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
+  </header>
+
+  <div class="contacte-wrap">
+    <div class="contacte-form-bloc">
+      <div class="contacte-intro">
+        {{ if $ca }}
+        <p>Ompliu la comanda. Us enviarem la factura per correu i, quan hàgim rebut la transferència, la clau de llicència i l'extensió.</p>
+        {{ else }}
+        <p>Fill in the order. We will email you the invoice and, once the bank transfer arrives, the licence key and the plugin.</p>
+        {{ end }}
+      </div>
+
+      <form id="comanda-form" class="contacte-form" action="{{ "formulari/enviar.php" | relURL }}" method="POST" novalidate>
+        <input type="hidden" name="lang" value="{{ .Site.Language.Lang }}">
+        <input type="hidden" name="comanda" value="envelat">
+        <div class="form-trampa" aria-hidden="true">
+          <label for="lbcn_extra">Deixa aquest camp buit</label>
+          <input type="text" id="lbcn_extra" name="lbcn_extra" tabindex="-1" autocomplete="off">
+        </div>
+        <input type="hidden" name="form_ts" id="form_ts" value="">
+        <input type="hidden" name="form_sig" id="form_sig" value="">
+
+        <div id="comanda-camps">
+          <fieldset class="form-group">
+            <legend class="form-label">{{ cond $ca "Llicència, per any" "Licence, per year" }}</legend>
+            <label class="check-label"><input type="radio" name="pla" value="petita" required> <span>{{ cond $ca "Entitat petita sense ànim de lucre: 90 € l'any" "Small non-profit organisation: €90 per year" }}</span></label>
+            <label class="check-label"><input type="radio" name="pla" value="general" required> <span>{{ cond $ca "Resta d'entitats i organitzacions: 180 € l'any" "Other organisations: €180 per year" }}</span></label>
+          </fieldset>
+          <div class="form-check"><label class="check-label"><input type="checkbox" name="posada" value="1"> <span>{{ cond $ca "Posada en marxa feta per LinuxBCN: 250 €, un sol cop" "Setup done by LinuxBCN: €250, once" }}</span></label></div>
+
+          {{ $camps := slice
+            (dict "id" "entitat" "type" "text" "ac" "organization" "req" true "ca" "Nom de l'entitat" "en" "Organisation name")
+            (dict "id" "nif" "type" "text" "ac" "off" "req" true "ca" "NIF (per a la factura)" "en" "Tax ID (for the invoice)")
+            (dict "id" "adreca" "type" "text" "ac" "street-address" "req" true "ca" "Adreça fiscal completa" "en" "Full billing address")
+            (dict "id" "nom" "type" "text" "ac" "name" "req" true "ca" "Persona de contacte" "en" "Contact person")
+            (dict "id" "email" "type" "email" "ac" "email" "req" true "ca" "Correu electrònic" "en" "Email address")
+            (dict "id" "domini" "type" "text" "ac" "off" "req" true "ca" "Domini del web (p. ex. entitat.cat)" "en" "Website domain (e.g. organisation.org)")
+            (dict "id" "domini_dev" "type" "text" "ac" "off" "req" false "ca" "Segon domini de proves (opcional)" "en" "Second domain for testing (optional)")
+          }}
+          {{ range $camps }}
+          <div class="form-group">
+            <label for="{{ .id }}" class="form-label">{{ cond $ca .ca .en }}</label>
+            <input type="{{ .type }}" id="{{ .id }}" name="{{ .id }}" class="form-input" maxlength="200" autocomplete="{{ .ac }}"{{ if .req }} required{{ end }}>
+          </div>
+          {{ end }}
+
+          <div class="form-group">
+            <label for="missatge" class="form-label">{{ cond $ca "Observacions (opcional)" "Notes (optional)" }}</label>
+            <textarea id="missatge" name="missatge" class="form-textarea" rows="3" maxlength="2000"></textarea>
+          </div>
+
+          <div class="form-check">
+            <label class="check-label"><input type="checkbox" name="rgpd" value="1" required>
+              <span>{{ if $ca }}He llegit i accepto la <a href="{{ $privacitat }}">política de privacitat</a>. Les dades s'usaran per gestionar la comanda i la factura.{{ else }}I have read and accept the <a href="{{ $privacitat }}">privacy policy</a>. The data will be used to handle the order and the invoice.{{ end }}</span></label>
+          </div>
+
+          <p class="form-status" id="form-status" role="alert"></p>
+          <div class="form-actions"><button type="submit" class="btn-enviar">{{ cond $ca "Envia la comanda" "Send order" }}</button></div>
+        </div>
+
+        <div id="comanda-feta" hidden tabindex="-1">
+          <h2>{{ cond $ca "Comanda rebuda." "Order received." }}</h2>
+          <p>{{ cond $ca "Us enviarem la factura per correu. No cal fer res més fins que la rebeu." "We will email you the invoice. Nothing else to do until you receive it." }}</p>
+        </div>
+      </form>
+    </div>
+
+    <aside class="contacte-direct">
+      <p class="contacte-direct-label">{{ cond $ca "Què inclou" "What is included" }}</p>
+      <p class="contacte-note">
+        {{ if $ca }}
+        L'extensió Envelat Memòries, amb un any d'actualitzacions i suport per correu.<br><br>
+        La clau val per al vostre domini i per a un segon domini de proves. Els ordinadors de desenvolupament (localhost, .test, .local) sempre funcionen.<br><br>
+        No bloqueja res: si l'any s'acaba, les memòries continuen funcionant.<br><br>
+        És programari lliure (GPL). L'agenda Envelat, que cal tenir, és gratuïta.<br><br>
+        Els impostos, si s'escauen, surten detallats a la factura.
+        {{ else }}
+        The Envelat Reports plugin, with one year of updates and email support.<br><br>
+        The key works for your domain and a second testing domain. Development machines (localhost, .test, .local) always work.<br><br>
+        Nothing gets locked: if the year ends, your reports keep working.<br><br>
+        It is free software (GPL). The Envelat agenda, which it requires, is free of charge.<br><br>
+        Any applicable taxes are itemised on the invoice.
+        {{ end }}
+      </p>
+    </aside>
+  </div>
+</article>
+<script src="{{ "js/comanda.js" | relURL }}?v={{ (os.Stat "static/js/comanda.js").ModTime.Unix }}" defer></script>
+{{ end }}
