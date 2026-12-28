@@ -88,6 +88,20 @@ It is a first version presented to the team. Screenshots use sample data.
 
 ![Phone view for the crew on the day](naubostik-gestio-webapp.jpg)
 
+### From Nau Bostik to the community: Envelat - events agenda and management
+
+The agenda and the event management tools were built for a need at Nau Bostik. They have since become an
+independent project, Envelat, that other organisations can reuse: cultural organisations, civic centres,
+neighbourhood centres or senior centres.
+
+- **Agenda** (free software): calendar, repeating events, venues and spaces, artists and tickets.
+- **Event management** (free software): the people involved and what they accepted.
+- **Reports** (professional add-on with a small fee, in preparation): activity reports and grant justification
+  from the same data.
+
+Status: the agenda has been submitted to the WordPress.org directory and is awaiting review. Nau Bostik keeps
+running its own modules.
+
 ### The weather on the home page
 
 When there is an empty slot in the home page agenda, it shows the forecast for today and the next five days. On hover, the background animates with the sky: sun, clouds, fog, rain, snow or storm. A discreet line in the home page footer sums up today and the next five days.

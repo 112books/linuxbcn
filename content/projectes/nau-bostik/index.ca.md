@@ -88,6 +88,20 @@ Una eina interna per acompanyar cada acte: proposta, decisió, producció, difus
 
 ![Vista de mòbil per a l'equip el dia de l'acte](naubostik-gestio-webapp.jpg)
 
+### De Nau Bostik a la comunitat: Envelat - Agenda i gestió d'esdeveniments
+
+L'agenda i la gestió van néixer per cobrir una necessitat de Nau Bostik. Després se n'han independitzat i avui
+són un projecte autònom, Envelat, que altres entitats poden reaprofitar: gestions culturals, centres cívics,
+casals de barri o casals de gent gran.
+
+- **Agenda** (programari lliure): calendari, repeticions, seus i espais, artistes i entrades.
+- **Gestió d'esdeveniments** (programari lliure): les persones que hi participen i el que han acceptat.
+- **Memòries** (complement professional, amb un petit cost, en preparació): informes d'activitat i justificació
+  de subvencions a partir de les mateixes dades.
+
+Estat: l'agenda està enviada al directori de WordPress.org i pendent de revisió. Nau Bostik continua amb els seus
+mòduls propis.
+
 ### El temps a la portada
 
 Quan falta un esdeveniment per omplir la portada, el forat ensenya la previsió d'avui i dels cinc dies següents. En passar-hi el ratolí, el fons s'anima segons el cel: sol, núvols, boira, pluja, neu o tempesta. Al peu de la portada, una ratlla discreta resumeix el dia i els cinc següents.
