@@ -112,7 +112,9 @@ $nom   = str_replace(array("\r", "\n"), ' ', $nom);
 $tipus_valids = array('artista-music', 'entitat-collectiu', 'negoci', 'altres');
 if (!in_array($tipus, $tipus_valids, true)) $tipus = '';
 
-if ($nom === '' || $missatge === '' || !$rgpd || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+if ($nom === '' || $missatge === '' || !$rgpd || !filter_var($email, FILTER_VALIDATE_EMAIL)
+    // Només caràcters corrents a l'adreça.
+    || !preg_match('/\A[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\z/', $email)) {
     out(422, array('error' => 'Falten dades o no son valides'));
 }
 if (strlen($nom) > 200 || strlen($email) > 200 || strlen($missatge) > 5000) {
