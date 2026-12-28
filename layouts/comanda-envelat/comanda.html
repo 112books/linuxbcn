@@ -31,15 +31,15 @@
         <div id="comanda-camps">
           <fieldset class="form-group">
             <legend class="form-label">{{ cond $ca "Llicència, per any" "Licence, per year" }}</legend>
-            <label class="check-label"><input type="radio" name="pla" value="petita" required> <span>{{ cond $ca "Entitat petita sense ànim de lucre: 90 € l'any" "Small non-profit organisation: €90 per year" }}</span></label>
-            <label class="check-label"><input type="radio" name="pla" value="general" required> <span>{{ cond $ca "Resta d'entitats i organitzacions: 180 € l'any" "Other organisations: €180 per year" }}</span></label>
+            <label class="check-label"><input type="radio" name="pla" value="petita" required> <span>{{ cond $ca "Entitat petita sense ànim de lucre: 90 € + IVA l'any" "Small non-profit organisation: €90 + VAT per year" }}</span></label>
+            <label class="check-label"><input type="radio" name="pla" value="general" required> <span>{{ cond $ca "Resta d'entitats i organitzacions: 180 € + IVA l'any" "Other organisations: €180 + VAT per year" }}</span></label>
           </fieldset>
-          <div class="form-check"><label class="check-label"><input type="checkbox" name="posada" value="1"> <span>{{ cond $ca "Posada en marxa feta per LinuxBCN: 250 €, un sol cop" "Setup done by LinuxBCN: €250, once" }}</span></label></div>
+          <div class="form-check"><label class="check-label"><input type="checkbox" name="posada" value="1"> <span>{{ cond $ca "Posada en marxa feta per LinuxBCN: 250 € + IVA, un sol cop" "Setup done by LinuxBCN: €250 + VAT, once" }}</span></label></div>
 
           {{ $camps := slice
             (dict "id" "entitat" "type" "text" "ac" "organization" "req" true "ca" "Nom de l'entitat" "en" "Organisation name")
-            (dict "id" "nif" "type" "text" "ac" "off" "req" true "ca" "NIF (per a la factura)" "en" "Tax ID (for the invoice)")
-            (dict "id" "adreca" "type" "text" "ac" "street-address" "req" true "ca" "Adreça fiscal completa" "en" "Full billing address")
+            (dict "id" "nif" "type" "text" "ac" "off" "req" true "ca" "NIF o NIF-IVA (per a la factura)" "en" "Tax ID or EU VAT number (for the invoice)")
+            (dict "id" "adreca" "type" "text" "ac" "street-address" "req" true "ca" "Adreça fiscal completa, amb el país" "en" "Full billing address, with country")
             (dict "id" "nom" "type" "text" "ac" "name" "req" true "ca" "Persona de contacte" "en" "Contact person")
             (dict "id" "email" "type" "email" "ac" "email" "req" true "ca" "Correu electrònic" "en" "Email address")
             (dict "id" "domini" "type" "text" "ac" "off" "req" true "ca" "Domini del web (p. ex. entitat.cat)" "en" "Website domain (e.g. organisation.org)")
@@ -81,13 +81,13 @@
         La clau val per al vostre domini i per a un segon domini de proves. Els ordinadors de desenvolupament (localhost, .test, .local) sempre funcionen.<br><br>
         No bloqueja res: si l'any s'acaba, les memòries continuen funcionant.<br><br>
         És programari lliure (GPL). L'agenda Envelat, que cal tenir, és gratuïta.<br><br>
-        Els impostos, si s'escauen, surten detallats a la factura.
+        Preus sense IVA. A Espanya s'hi afegeix el 21 %. Les empreses i entitats d'altres països de la Unió Europea amb NIF-IVA registrat al VIES no el paguen aquí: el declaren al seu país. En la resta de casos, la factura detalla l'impost que correspongui.
         {{ else }}
         The Envelat Reports plugin, with one year of updates and email support.<br><br>
         The key works for your domain and a second testing domain. Development machines (localhost, .test, .local) always work.<br><br>
         Nothing gets locked: if the year ends, your reports keep working.<br><br>
         It is free software (GPL). The Envelat agenda, which it requires, is free of charge.<br><br>
-        Any applicable taxes are itemised on the invoice.
+        Prices exclude VAT. In Spain, 21% is added. Businesses and organisations in other EU countries with a VAT number registered in VIES pay no VAT here: they account for it in their own country. In all other cases the invoice itemises any applicable tax.
         {{ end }}
       </p>
     </aside>

@@ -132,9 +132,9 @@ if ((isset($_POST['comanda']) ? $_POST['comanda'] : '') === 'envelat') {
         'Entitat' => $camp('entitat'),
         'NIF' => $camp('nif'),
         'Adreça' => $camp('adreca'),
-        'Llicència' => $plans[$pla][0] . ': ' . $plans[$pla][1] . ' €/any',
-        'Posada en marxa' => $posada ? '250 €' : 'No',
-        'Total del primer any' => ($plans[$pla][1] + ($posada ? 250 : 0)) . ' €',
+        'Llicència' => $plans[$pla][0] . ': ' . $plans[$pla][1] . ' € + IVA l\'any',
+        'Posada en marxa' => $posada ? '250 € + IVA' : 'No',
+        'Total del primer any' => ($plans[$pla][1] + ($posada ? 250 : 0)) . ' € + IVA',
         'Domini' => $domini,
         'Domini de proves' => $dev !== '' ? $dev : '-',
     );
