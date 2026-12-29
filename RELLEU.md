@@ -1,7 +1,7 @@
 # RELLEU — on som i què toca ara
 
 > Fitxer curt de traspàs entre sessions i agents. **Màxim 120 línies.**
-> Última actualització: **2026-12-24**.
+> Última actualització: **2026-12-29**.
 >
 > **En acabar una sessió:** actualitza aquí l'estat i els pendents (esborra els que estiguin fets) i escriu el relat al final de [`HISTORIAL.md`](HISTORIAL.md).
 
@@ -15,9 +15,9 @@
 
 | Què | Estat |
 |---|---|
-| Producció | Desplegada el 2026-12-24 (fitxa Guies de Barcelona) |
+| Producció | Desplegada el 2026-12-29 (destacats a /projectes/ i fitxa d'Envelat) |
 | Staging | `gh-pages` del 2026-12-13: endarrerit respecte de producció |
-| Contingut | 38 fitxes de projecte, 130 URLs al sitemap (CA + EN) |
+| Contingut | 40 fitxes de projecte, 134 URLs al sitemap (CA + EN) |
 | Pla SEO | Fases 0–4 fetes. Fase 5: falta la revisió de Search Console |
 
 ## 3. Pendents
@@ -44,7 +44,7 @@
 - linuxbcn.org: treure `org_wordpress.sql` del docroot.
 
 ### Opcionals
-- Treure `featured: true` del frontmatter (17 fitxers, no fa res).
+- ~~Treure `featured: true` del frontmatter~~ — **ja no aplica** (29/12): `featured: true` fixa el projecte al capdamunt de `/projectes/`, ordenat per `weight`; la resta va per `date` desc.
 - 458 MB de duplicats a `www/sbb` (`HISTORIAL.md` §42).
 - Treure els dominis de GoatCounter de la CSP; monitoratge extern (UptimeRobot).
 - La purga de caché de l'script torna 405: la caché expira sola en ~15 min.

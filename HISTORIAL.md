@@ -2531,3 +2531,16 @@ servei de tercers ni galetes.
 - La presentació es genera a `envelat/docs/presentacio/` (repositori privat de documentació d'Envelat).
 - Pendent: campanya de llançament a principis de gener de 2027.
 
+
+---
+
+## 63. Historial de tasques — 2026-12-29
+
+**Projectes destacats i filet a les captures**
+
+- `featured: true` torna a fer coses: `layouts/projectes/list.html` posa primer els projectes destacats (ordenats per `weight`) i la resta per `date` desc. S'han netejat les 19 línies `featured:` mortes de la resta de fitxes.
+- Etiqueta **«Destacat»** (CA) / «Featured» (EN) al cos de la targeta, damunt del sector: mono, majúscules, accent, amb vora fina; a l'hover passa a `--accent`. Clau i18n `project_featured`.
+- **Filet fi** `1px solid var(--border)` a totes les captures de la graella: les captures de webs amb fons blanc es perdien amb el fons de la pàgina.
+- Regla nova: **les captures de `/projectes/` porten filet** i els destacats es governen amb `featured` + `weight`.
+- Desplegat a producció (486c082). Ordre en viu: Envelat, Guies de Barcelona, Nau Bostik, Forcats, Rellotge-laboratori…
+- A la mateixa sessió, i fora d'aquest repo: construcció del **tema públic de WordPress «Edicions»** i del plugin **edicions-core** a partir del tema de 112books.eu. Document de treball i estat a `Obsidian/112books.eu/docs/2026-12-29-publicar-el-tema-a-wordpress-org.md`.
