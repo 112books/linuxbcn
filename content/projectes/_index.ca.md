@@ -12,6 +12,7 @@ draft: false
 
 ## Projectes destacats
 
+→ [Envelat](/projectes/envelat/) — programació i gestió d'esdeveniments a mida, sobre WordPress
 → [Guies de Barcelona](/projectes/guies-barcelona/) — guies d'arquitectura d'El Globus Vermell, de WordPress a Hugo Server
 → [Rellotge de laboratori](/projectes/rellotge-laboratori/) — rellotge de cambra fosca amb llum vermella per al revelat de paper
 → [Nau Bostik](/projectes/nau-bostik/) — espai cultural autogestionat: recuperació d'urgència i replantejament digital

@@ -12,6 +12,7 @@ draft: false
 
 ## Featured projects
 
+→ [Envelat](/projectes/envelat/) — made-to-measure event programming and management, on WordPress
 → [Barcelona Guides](/projectes/guies-barcelona/) — El Globus Vermell's architecture guides, from WordPress to Hugo Server
 → [Darkroom Timer](/projectes/rellotge-laboratori/) — red safelight timer for developing photographic paper
 → [Nau Bostik](/projectes/nau-bostik/) — self-managed cultural space: emergency recovery and digital replanning

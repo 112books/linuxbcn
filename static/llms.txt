@@ -59,6 +59,7 @@ Cada projecte té versió en anglès sota /en/projectes/ amb el mateix slug.
 - [Gestor d'hores](https://linuxbcn.com/ca/projectes/gestor-hores/): Seguiment de temps per a projectes de client, integrat a Claude Code, amb registre per sessió i informes visuals.
 - [Terra i Foc](https://linuxbcn.com/ca/projectes/terra-i-foc/): Web estàtica bilingüe per a un obrador de ceràmica artesanal del Penedès. Hugo, GitHub Pages i GoatCounter sense cookies.
 - [El nou theme de 112books.eu](https://linuxbcn.com/ca/projectes/112books-theme/): Nova arquitectura d'informació i tema bloc WordPress FSE construït des de zero per a una editorial de fotografia.
+- [Envelat](https://linuxbcn.com/ca/projectes/envelat/): Programació i gestió d'esdeveniments d'un o diversos espais sobre WordPress: agenda pública, propostes, sales, tasques, difusió i informes.
 - [LinuxBCN Analytics for GoatCounter](https://linuxbcn.com/ca/projectes/linuxbcn-analytics-for-goatcounter/): Plugin de WordPress de codi obert per integrar GoatCounter: analítica sense cookies amb panell al tauler d'administració.
 - [Ressona](https://linuxbcn.com/ca/projectes/ressona/): Plataforma d'identitat digital per a artistes: web, press kit i comunicació. Hugo, multilingüe, galeria integrada.
 - [Cuida](https://linuxbcn.com/ca/projectes/cuida/): App de coordinació familiar per a malalts a casa. React, backend distribuït, WCAG AA.

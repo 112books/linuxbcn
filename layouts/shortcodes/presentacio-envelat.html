@@ -1,0 +1,18 @@
+{{- $ca := eq .Page.Site.Language.Lang "ca" -}}
+{{- $url := "https://envelat.linuxbcn.com/presentacio/" -}}
+<div class="presentacio" data-presentacio>
+  <p><a class="presentacio__obre" href="{{ $url }}" data-presentacio-obre>{{ cond $ca "Presentació animada" "Animated presentation (in Catalan)" }}</a></p>
+  <aside class="presentacio__targeta" aria-labelledby="presentacio-targeta-titol" hidden>
+    <button type="button" class="presentacio__tanca" aria-label="{{ cond $ca "Tanca" "Close" }}">×</button>
+    <p class="presentacio__titol" id="presentacio-targeta-titol">{{ cond $ca "Presentació animada" "Animated presentation" }}</p>
+    <p>{{ cond $ca "Envelat en dos minuts: tota la programació del vostre espai, sota un mateix envelat." "Envelat in two minutes, in Catalan: your venue's whole programme under one marquee." }}</p>
+    <p><a href="{{ $url }}" data-presentacio-obre>{{ cond $ca "Mireu-la" "Watch it" }}</a></p>
+    <span class="presentacio__temps" aria-hidden="true"></span>
+  </aside>
+  <button type="button" class="presentacio__pestanya" hidden>{{ cond $ca "Presentació animada" "Presentation" }}</button>
+  <dialog class="presentacio__finestra" aria-label="{{ cond $ca "Presentació animada d'Envelat" "Animated presentation of Envelat" }}">
+    <p class="presentacio__barra"><a href="{{ $url }}" target="_blank" rel="noopener">{{ cond $ca "Obre-la en una pestanya nova" "Open in a new tab" }}</a><button type="button" data-presentacio-tanca>{{ cond $ca "Tanca" "Close" }} ×</button></p>
+    <iframe title="{{ cond $ca "Presentació d'Envelat" "Envelat presentation" }}" data-src="{{ $url }}"></iframe>
+  </dialog>
+</div>
+<script src="{{ "js/presentacio.js" | relURL }}?v={{ readFile "static/js/presentacio.js" | md5 }}" defer></script>
