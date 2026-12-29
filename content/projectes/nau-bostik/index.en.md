@@ -11,7 +11,7 @@ client: "self-managed cultural space"
 sector: "culture"
 perfils: ["collectius"]
 description: "Recovery, optimisation and in-house event tools for Nau Bostik, a sociocultural space in La Sagrera, Barcelona."
-lastmod: "2026-12-27"
+lastmod: "2026-12-29"
 draft: false
 serveis: ["web-a-mida"]
 tags: ["WordPress", "Custom software", "WordPress modules", "FreeSoftware"]
@@ -89,19 +89,19 @@ It is a first version presented to the team. Screenshots use sample data.
 
 ![Phone view for the crew on the day](naubostik-gestio-webapp.jpg)
 
-### From Nau Bostik to the community: Envelat - events agenda and management
+### From Nau Bostik to the community: Envelat
 
-The agenda and the event management tools were built for a need at Nau Bostik. They have since become an
-independent project, Envelat, that other organisations can reuse: cultural organisations, civic centres,
-neighbourhood centres or senior centres.
+The agenda and the management tools were built for a need at Nau Bostik. They have since become an independent
+project, [Envelat](/projectes/envelat/), that other organisations can reuse: cultural organisations, civic
+centres, neighbourhood centres or senior centres.
 
-- **Agenda** (free software): calendar, repeating events, venues and spaces, artists and tickets.
-- **Event management** (free software): the people involved and what they accepted.
-- **Reports** (professional add-on with a small fee, in preparation): activity reports and grant justification
-  from the same data.
+- **Agenda** (free software): the public calendar, with repeating events, venues and rooms, artists and tickets.
+- **Management** (free software): proposals, room occupancy, team tasks and the event day on the phone.
+- **Reports** (paid professional add-on): activity reports and grant justification.
 
-Status: the agenda has been submitted to the WordPress.org directory and is awaiting review. Nau Bostik keeps
-running its own modules.
+Status: Envelat is in development. Nau Bostik has the management installed as an internal tool, on trial, and its
+public website keeps its own calendar. The agenda has been submitted to the WordPress.org directory and is
+awaiting review.
 
 ### The weather on the home page
 

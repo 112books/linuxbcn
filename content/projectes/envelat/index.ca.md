@@ -3,6 +3,8 @@ title: "Envelat - Programació d'esdeveniments a mida"
 seo_title: "Envelat: programació d'esdeveniments per a WordPress | LinuxBCN"
 slug: "envelat"
 weight: 1
+featured: true
+en_desenvolupament: true
 year: 2026
 date: 2026-12-29
 lastmod: "2026-12-29"

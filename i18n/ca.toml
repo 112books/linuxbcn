@@ -121,5 +121,8 @@ other = "Etiquetes"
 [tags_all_projects]
 other = "Tots els projectes"
 
+[project_dev]
+other = "En desenvolupament"
+
 [project_featured]
 other = "Destacat"

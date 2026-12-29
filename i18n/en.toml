@@ -121,5 +121,8 @@ other = "Tags"
 [tags_all_projects]
 other = "All projects"
 
+[project_dev]
+other = "In development"
+
 [project_featured]
 other = "Featured"

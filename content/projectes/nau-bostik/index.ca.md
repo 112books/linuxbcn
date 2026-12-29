@@ -11,7 +11,7 @@ client: "espai cultural autogestionat"
 sector: "cultura"
 perfils: ["collectius"]
 description: "Recuperació, optimització i eines pròpies de gestió d'esdeveniments per a Nau Bostik, espai sociocultural de La Sagrera, Barcelona."
-lastmod: "2026-12-27"
+lastmod: "2026-12-29"
 draft: false
 serveis: ["web-a-mida"]
 etiquetes: ["WordPress", "Programari a mida", "Mòduls de WordPress", "ProgramariLliure"]
@@ -89,19 +89,18 @@ Una eina interna per acompanyar cada acte: proposta, decisió, producció, difus
 
 ![Vista de mòbil per a l'equip el dia de l'acte](naubostik-gestio-webapp.jpg)
 
-### De Nau Bostik a la comunitat: Envelat - Agenda i gestió d'esdeveniments
+### De Nau Bostik a la comunitat: Envelat
 
 L'agenda i la gestió van néixer per cobrir una necessitat de Nau Bostik. Després se n'han independitzat i avui
-són un projecte autònom, Envelat, que altres entitats poden reaprofitar: gestions culturals, centres cívics,
-casals de barri o casals de gent gran.
+són un projecte autònom, [Envelat](/projectes/envelat/), que altres entitats poden reaprofitar: gestions
+culturals, centres cívics, casals de barri o casals de gent gran.
 
-- **Agenda** (programari lliure): calendari, repeticions, seus i espais, artistes i entrades.
-- **Gestió d'esdeveniments** (programari lliure): les persones que hi participen i el que han acceptat.
-- **Memòries** (complement professional, amb un petit cost, en preparació): informes d'activitat i justificació
-  de subvencions a partir de les mateixes dades.
+- **Agenda** (programari lliure): el calendari públic, amb repeticions, seus i espais, artistes i entrades.
+- **Gestió** (programari lliure): propostes, ocupació de sales, tasques de l'equip i el dia de l'acte al telèfon.
+- **Memòries** (complement professional, de pagament): informes d'activitat i justificació de subvencions.
 
-Estat: l'agenda està enviada al directori de WordPress.org i pendent de revisió. Nau Bostik continua amb els seus
-mòduls propis.
+Estat: Envelat està en desenvolupament. Nau Bostik té instal·lada la gestió com a eina interna, en prova, i el web
+públic continua amb el seu calendari. L'agenda està enviada al directori de WordPress.org i pendent de revisió.
 
 ### El temps a la portada
 
