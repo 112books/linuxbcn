@@ -50,6 +50,11 @@ La feina de l'equip, que el públic no veu:
 Informes per mes, trimestre, any o curs, comparant amb el període anterior, en PDF i CSV, i ajuda per justificar
 subvencions. És de pagament: [condicions i comanda](/comanda-envelat/).
 
+## Fàcil, o a mida
+
+S'instal·la fàcilment i es fa servir amb la interfície de WordPress que ja coneixeu. I si la vostra manera de
+treballar demana una altra cosa, us ho adaptem, o ho fem des de zero.
+
 ## Què cal
 
 Un web amb WordPress 6.5 o posterior i PHP 8.1 o posterior. En català i anglès. L'agenda i la gestió són

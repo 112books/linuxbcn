@@ -50,6 +50,11 @@ The team's work, which the public never sees:
 Reports by month, quarter, year or school year, compared with the previous period, as PDF and CSV, and help with
 grant justification. It is paid: [terms and order](/comanda-envelat/).
 
+## Easy, or made to measure
+
+It installs easily and you use it in the WordPress interface you already know. And if the way you work calls for
+something else, we adapt it, or build it from scratch.
+
 ## Requirements
 
 A website running WordPress 6.5 or later and PHP 8.1 or later. In Catalan and English. Agenda and management are
