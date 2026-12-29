@@ -1,6 +1,6 @@
 ---
 title: "Envelat - Programació d'esdeveniments a mida"
-seo_title: "Envelat: programació d'esdeveniments per a WordPress | LinuxBCN"
+seo_title: "Envelat: plugin d'agenda d'esdeveniments per a WordPress"
 slug: "envelat"
 weight: 1
 featured: true
@@ -10,8 +10,9 @@ date: 2026-12-29
 lastmod: "2026-12-29"
 client: "LinuxBCN"
 sector: "cultura"
+schema_type: "software"
 perfils: ["collectius", "associacions"]
-description: "Envelat programa i gestiona els esdeveniments d'un o diversos espais des del vostre WordPress: propostes, sales, tasques, difusió i informes."
+description: "Plugin de WordPress de programari lliure per publicar l'agenda i gestionar la programació d'ateneus, centres cívics i teatres."
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 etiquetes: ["WordPress", "ProgramariLliure"]
@@ -20,13 +21,38 @@ repo: "https://github.com/112books/envelat"
 image: "envelat-presentacio.png"
 ---
 
-**Tota la programació sota un mateix envelat.** Per a centres cívics, ateneus, teatres, ajuntaments, fundacions i
-qualsevol entitat, pública o privada, que programi activitats en un o diversos espais.
-
-- **Agenda** (gratuïta): el calendari públic, amb seus, espais i temàtiques.
-- **Gestió** (gratuïta): propostes, ocupació de sales, tasques de l'equip i el dia de l'acte al telèfon.
-- **Memòries** (professional): informes, memòria anual i justificació de subvencions.
+**Envelat és un conjunt de plugins de WordPress per publicar l'agenda d'esdeveniments i gestionar la programació
+d'un o diversos espais**, des del web de la mateixa entitat. Per a centres cívics, ateneus, teatres, ajuntaments,
+fundacions i qualsevol entitat, pública o privada, que programi activitats.
 
 {{< presentacio-envelat >}}
 
-→ [Proveu la demo a envelat.linuxbcn.com](https://envelat.linuxbcn.com/)
+→ [Proveu la demo a envelat.linuxbcn.com](https://envelat.linuxbcn.com/) · [Llegiu la documentació](https://envelat.linuxbcn.com/documentacio/)
+
+## Agenda, gratuïta
+
+El calendari públic de l'entitat: esdeveniments que es repeteixen, seus i sales, tipus d'activitat, artistes,
+enllaços d'entrades, filtres per espai, temàtica i qui ho organitza, subscripció des del calendari del mòbil i
+previsió del temps. No posa galetes al visitant.
+
+## Gestió, gratuïta
+
+La feina de l'equip, que el públic no veu:
+
+- **Propostes**, amb qui les fa, el pas per l'assemblea si cal i el motiu quan es diu que no.
+- **Ocupació de sales**, comptant muntatge i desmuntatge, amb avís de coincidències i festius.
+- **Tasques** per departament, amb persona, dia i hora.
+- **El dia de l'acte** al telèfon: arribades, horaris, contactes, comptadors, incidències i tancament.
+- **Enllaç privat per a qui organitza**, amb documents i horaris.
+
+## Memòries, professional
+
+Informes per mes, trimestre, any o curs, comparant amb el període anterior, en PDF i CSV, i ajuda per justificar
+subvencions. És de pagament: [condicions i comanda](/comanda-envelat/).
+
+## Què cal
+
+Un web amb WordPress 6.5 o posterior i PHP 8.1 o posterior. En català i anglès. L'agenda i la gestió són
+programari lliure (GPL); les dades queden al web de l'entitat.
+
+**Estat:** en desenvolupament. L'agenda està pendent de revisió al directori de WordPress.org.

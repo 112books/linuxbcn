@@ -168,6 +168,8 @@ LinuxBCN publica cinc guies pensades perquè el lector pugui decidir, amb nosalt
 
 **LinuxBCN Analytics for GoatCounter** — Plugin de WordPress de codi obert que integra GoatCounter: analítica sense cookies amb panell d'estadístiques dins del tauler d'administració.
 
+**Envelat** — Plugins de WordPress per publicar l'agenda d'esdeveniments i gestionar la programació d'un o diversos espais: propostes, ocupació de sales, tasques per departament, el dia de l'acte al telèfon i informes per justificar subvencions. Agenda i gestió lliures i gratuïtes; informes de pagament. En desenvolupament. https://linuxbcn.com/ca/projectes/envelat/ · https://envelat.linuxbcn.com/
+
 **LinuxBCN.com** — El web que estàs llegint: de WordPress acumulatiu a Hugo fet a mida, bilingüe, sense dependències i amb la mateixa disciplina que apliquem als projectes de clients.
 
 **9 Barris Acull** — Aplicació web amb Drupal per a la gestió de tràmits d'usuaris, compliment RGPD i estadístiques sobre immigració per a una entitat del districte de Nou Barris.

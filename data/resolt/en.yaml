@@ -232,3 +232,12 @@ votacio-public:
     a: "Yes: HMAC signature and a verifiable count (on paper too)."
   - q: "What does this app bring to a contest?"
     a: "Fast, reliable in-person voting without collecting personal data: one vote per person, only inside the venue, with a verifiable count."
+envelat:
+  - q: "What is Envelat?"
+    a: "A set of WordPress plugins to publish an events calendar and manage the programme of one or several venues: proposals, rooms, tasks, the event day and reports."
+  - q: "Is it free?"
+    a: "The agenda and the management plugins are free software and cost nothing. The reports module is paid."
+  - q: "Does it work for an organisation with several venues?"
+    a: "Yes. You can set up venues with their rooms, see activity together or separately and filter it by theme and by who organises it."
+  - q: "What do I need to use it?"
+    a: "A website running WordPress 6.5 or later and PHP 8.1 or later. For the optional Telegram follow-up, a bot and a group with topics."

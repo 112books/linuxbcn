@@ -232,3 +232,12 @@ votacio-public:
     a: "Sí: signatura HMAC i recompte verificable (també en paper)."
   - q: "Què aporta aquesta app a un concurs?"
     a: "Votació presencial àgil i fiable sense recollir dades personals: un vot per persona, només dins de la sala, amb recompte verificable."
+envelat:
+  - q: "Què és Envelat?"
+    a: "Un conjunt de plugins de WordPress per publicar l'agenda d'esdeveniments i gestionar la programació d'un o diversos espais: propostes, sales, tasques, el dia de l'acte i informes."
+  - q: "És gratuït?"
+    a: "L'agenda i la gestió són programari lliure i gratuïtes. El mòdul d'informes, Memòries, és de pagament."
+  - q: "Serveix per a un espai amb diverses seus?"
+    a: "Sí. Es poden definir seus amb les seves sales, veure l'activitat junta o per separat i filtrar-la per temàtica i per qui l'organitza."
+  - q: "Què cal per fer-lo servir?"
+    a: "Un web amb WordPress 6.5 o posterior i PHP 8.1 o posterior. Per al seguiment opcional per Telegram, un bot i un grup amb temes."
