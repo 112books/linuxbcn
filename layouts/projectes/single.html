@@ -120,6 +120,20 @@
 
 <script src="{{ "js/lightbox.js" | relURL }}" defer></script>
 
+<!-- Pre-footer: un sol bloc compacte -->
+<div class="pre-footer">
+
+<div class="pre-footer__fila">
+<!-- Etiquetes: navegació per tecnologia -->
+{{ with .GetTerms (cond (eq .Site.Language.Lang "ca") "etiquetes" "tags") }}
+<nav class="project-tags" aria-labelledby="project-tags-title">
+  <h2 id="project-tags-title">{{ i18n "tags_title" }}</h2>
+  <ul>
+    {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+  </ul>
+</nav>
+{{ end }}
+
 <!-- Serveis del projecte: enllaç al pilar de servei corresponent -->
 {{ $serveisLinks := slice }}
 {{ range (.Params.serveis | default (slice)) }}
@@ -139,6 +153,8 @@
   </ul>
 </nav>
 {{ end }}
+
+</div>
 
 <!-- Projectes relacionats: mateix sector; si n'hi ha menys de 3, es completa amb els
      següents en l'ordre del portfolio (circular), perquè cada pàgina enllaci projectes diferents -->
@@ -169,19 +185,11 @@
 </nav>
 {{ end }}
 
-<!-- Etiquetes: navegació per tecnologia -->
-{{ with .GetTerms (cond (eq .Site.Language.Lang "ca") "etiquetes" "tags") }}
-<nav class="project-tags" aria-labelledby="project-tags-title">
-  <h2 id="project-tags-title">{{ i18n "tags_title" }}</h2>
-  <ul>
-    {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
-  </ul>
-</nav>
-{{ end }}
-
 <!-- CTA -->
 <div class="project-cta">
-  <a href="{{ "contacte/" | relLangURL }}">→ {{ i18n "project_cta" | default "Parlem del teu projecte" }}</a>
+  <a href="{{ "contacte/" | relLangURL }}"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><path d="M4 6h24v17H14l-7 6v-6H4z"/><path class="prompt" d="M10 11l4 3.5-4 3.5M17 18h6"/></svg><span>{{ i18n "project_cta" | default "Parlem del teu projecte" }}</span></a>
+</div>
+
 </div>
 
 <!-- Schema: CreativeWork -->

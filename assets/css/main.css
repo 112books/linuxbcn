@@ -3038,3 +3038,38 @@ a.lbcn-servei-title:focus-visible {
 .project-content .moduls-envelat strong { font-family: inherit; font-size: 1.05rem; }
 .project-content .moduls-envelat span { font-family: inherit; opacity: .7; text-wrap: balance; }
 @media (max-width: 34rem) { .project-content .moduls-envelat img { width: 72px; height: 72px; } .project-content .moduls-envelat span { font-size: .75rem; } }
+
+/* Guies a la portada */
+.home-guies__totes { margin: 1rem 0 0; text-align: right; }
+.project-related.home-guies p.home-guies__totes { display: block; margin: 1rem 0 0; padding: 0; border: 0; background: none; box-shadow: none; }
+.project-related.home-guies li a { height: 100%; box-sizing: border-box; padding-bottom: 1.25rem; }
+.project-related.home-guies .home-guies__totes a { display: inline; padding: 0; border: 0; background: none; box-shadow: none; }
+
+/* ─── Pre-footer de les fitxes: un sol bloc, sense sagnats ni requadres ───── */
+.pre-footer { max-width: 46rem; margin: 2.5rem auto 0; padding: 1.25rem 0 0; border-top: 4px solid var(--accent); }
+.pre-footer nav.project-tags, .pre-footer nav.project-related { max-width: none; margin: 0; padding: 0; border: 0; }
+.pre-footer h2 { margin: 0 0 .4rem; }
+.pre-footer__fila { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 1rem 2.5rem; }
+.pre-footer__fila ul { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; padding: 0; list-style: none; }
+.pre-footer__fila li { margin: 0; }
+.pre-footer .pre-footer__fila a { display: inline; height: auto; padding: 0; border: 0; background: none; font-size: .85rem; text-decoration: none; }
+.pre-footer .pre-footer__fila a:hover, .pre-footer .pre-footer__fila a:focus-visible { text-decoration: underline; background: none; }
+.pre-footer__fila + nav.project-related { margin-top: 1.5rem; }
+.pre-footer .project-related ul { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem 1.5rem; }
+.pre-footer .project-related a { gap: .15rem; padding: 0; border: 0; background: none; }
+.pre-footer .project-related a:hover .project-related__title, .pre-footer .project-related a:focus-visible .project-related__title { color: var(--accent-text); text-decoration: underline; }
+.pre-footer .project-cta { max-width: none; margin: 1.75rem 0 0; padding: 0; border: 0; text-align: left; }
+.project-related.home-guies { max-width: 46rem; padding-left: 0; padding-right: 0; }
+.pre-footer nav h2 { border: 0; padding: 0; }
+.testimoni[hidden] { display: none; }
+/* Projectes relacionats com a targetes compactes */
+.pre-footer > .project-related a { padding: .7rem .85rem .8rem; border: 1px solid var(--border); border-top: 3px solid var(--ink); border-radius: 8px; background: var(--accent-faint); transition: transform .2s, border-color .2s; }
+.pre-footer > .project-related a:hover, .pre-footer > .project-related a:focus-visible { background: var(--accent-faint); border-color: var(--accent); transform: translateY(-3px); }
+/* Botó de contacte amb icona */
+.pre-footer .project-cta { text-align: center; }
+.pre-footer .project-cta a { display: inline-flex; align-items: center; gap: .7rem; padding: .8rem 1.6rem; border: 0; border-radius: 40px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+.pre-footer .project-cta svg { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.pre-footer .project-cta .prompt { stroke: var(--accent); }
+.pre-footer .project-cta a:hover, .pre-footer .project-cta a:focus-visible { background: var(--accent); color: #111110; }
+.pre-footer .project-cta a:hover .prompt, .pre-footer .project-cta a:focus-visible .prompt { stroke: #111110; }
+@media (prefers-reduced-motion: reduce) { .pre-footer .project-related a:hover { transform: none; } }

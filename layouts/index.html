@@ -27,6 +27,23 @@
   {{ partial "content.html" . }}
 </section>
 
+{{ with where .Site.RegularPages "Section" "guies" }}
+<nav class="project-related home-guies" aria-labelledby="home-guies-title">
+  <h2 id="home-guies-title">{{ if eq $.Lang "ca" }}Guies i opinió{{ else }}Guides and opinion{{ end }}</h2>
+  <ul>
+    {{ range first 3 .ByDate.Reverse }}
+    <li>
+      <a href="{{ .RelPermalink }}">
+        <span class="project-related__title">{{ .Title }}</span>
+        {{ with .Params.subtitle }}<span class="project-related__meta">{{ . }}</span>{{ end }}
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+  <p class="home-guies__totes"><a href="{{ "guies/" | relLangURL }}">{{ if eq $.Lang "ca" }}Totes les guies{{ else }}All guides{{ end }}</a></p>
+</nav>
+{{ end }}
+
 {{/* ?v= amb el hash del fitxer: el .htaccess els dona un any de caché */}}
 {{ $heroV := readFile "static/js/hero.js" | sha256 | truncate 8 "" }}
 {{ $counterV := readFile "static/js/home-counter.js" | sha256 | truncate 8 "" }}

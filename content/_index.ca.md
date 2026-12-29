@@ -94,11 +94,13 @@ El millor que podem mostrar és el que hem fet:
 
 ---
 
+{{< testimonis >}}
 {{< testimoni "M'encanta que el web de Bratia vagi pràcticament sol." "Ivan Kovačević, Bratia" >}}
 
 {{< testimoni "Teníem una eina feta a Access per un voluntari. Trigàvem hores a processar les dades per als informes anuals de subvencions. Joan ens va desenvolupar una solució a mida amb Drupal i vam passar a fer-ho en minuts, exactament com necessitàvem." "Andrea, directora de 9 Barris Acull" >}}
 
 {{< testimoni "El web és millor que el restaurant." "Sachie, Machiroku" >}}
+{{< /testimonis >}}
 
 ---
 

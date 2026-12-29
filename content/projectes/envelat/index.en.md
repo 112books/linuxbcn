@@ -55,6 +55,10 @@ grant justification. It is paid: [terms and order](/comanda-envelat/).
 It installs easily and you use it in the WordPress interface you already know. And if the way you work calls for
 something else, we adapt it, or build it from scratch.
 
+## Why I built it
+
+I tell it in the first person in [The annual report almost writes itself when the programme is in order](/en/guies/memoria-anual-sola/).
+
 ## Requirements
 
 A website running WordPress 6.5 or later and PHP 8.1 or later. In Catalan and English. Agenda and management are

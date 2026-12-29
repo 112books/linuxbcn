@@ -55,6 +55,10 @@ subvencions. És de pagament: [condicions i comanda](/comanda-envelat/).
 S'instal·la fàcilment i es fa servir amb la interfície de WordPress que ja coneixeu. I si la vostra manera de
 treballar demana una altra cosa, us ho adaptem, o ho fem des de zero.
 
+## Per què l'he fet
+
+Ho explico en primera persona a [La memòria anual es fa quasi sola quan la programació està en ordre](/ca/guies/memoria-anual-sola/).
+
 ## Què cal
 
 Un web amb WordPress 6.5 o posterior i PHP 8.1 o posterior. En català i anglès. L'agenda i la gestió són
