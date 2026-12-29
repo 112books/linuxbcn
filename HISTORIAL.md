@@ -2523,3 +2523,11 @@ servei de tercers ni galetes.
 **Tancament (24/12, tarda):** enllaç a l'article d'El Globus Vermell sobre la nova web app, a la fitxa de les Guies (CA + EN), desplegat a producció.
 
 **Etiquetes de projectes (24/12):** taxonomia `etiquetes`/`tags` (frontmatter de cada fitxa), bloc a la fitxa després dels relacionats i pàgina per etiqueta (`layouts/term.html`), noindex i fora del sitemap. `ProgramariLliure` només per a codi publicat amb llicència lliure.
+
+## Fitxa d'Envelat amb la presentació (29/12/2026)
+- `/projectes/envelat/` (CA i EN), destacada als llistats i a `llms.txt`. Shortcode `presentacio-envelat` i
+  `static/js/presentacio.js`: targeta temporal i finestra amb la presentació d'`envelat.linuxbcn.com/presentacio/`.
+- La CSP té `frame-src https://envelat.linuxbcn.com`: és l'únic domini que es pot incrustar.
+- La presentació es genera a `envelat/docs/presentacio/` (repositori privat de documentació d'Envelat).
+- Pendent: campanya de llançament a principis de gener de 2027.
+
