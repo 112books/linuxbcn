@@ -17,7 +17,7 @@ serveis: ["aplicacio-web", "cas-propi"]
 tags: ["WordPress", "FreeSoftware"]
 web: "https://envelat.linuxbcn.com/"
 repo: "https://github.com/112books/envelat"
-image: "envelat-presentacio.png"
+image: "envelat-presentation.png"
 ---
 
 **Your whole programme under one marquee** (an *envelat* is the festival tent of Catalan towns). For civic centres,
