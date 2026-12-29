@@ -1,11 +1,11 @@
 {{- $ca := eq .Page.Site.Language.Lang "ca" -}}
-{{- $url := "https://envelat.linuxbcn.com/presentacio/" -}}
+{{- $url := cond $ca "https://envelat.linuxbcn.com/presentacio/" "https://envelat.linuxbcn.com/presentacio/en/" -}}
 <div class="presentacio" data-presentacio>
-  <p><a class="presentacio__obre" href="{{ $url }}" data-presentacio-obre>{{ cond $ca "Presentació animada" "Animated presentation (in Catalan)" }}</a></p>
+  <p><a class="presentacio__obre" href="{{ $url }}" data-presentacio-obre>{{ cond $ca "Presentació animada" "Animated presentation" }}</a></p>
   <aside class="presentacio__targeta" aria-labelledby="presentacio-targeta-titol" hidden>
     <button type="button" class="presentacio__tanca" aria-label="{{ cond $ca "Tanca" "Close" }}">×</button>
     <p class="presentacio__titol" id="presentacio-targeta-titol">{{ cond $ca "Presentació animada" "Animated presentation" }}</p>
-    <p>{{ cond $ca "Envelat en dos minuts: tota la programació del vostre espai, sota un mateix envelat." "Envelat in two minutes, in Catalan: your venue's whole programme under one marquee." }}</p>
+    <p>{{ cond $ca "Envelat en dos minuts: tota la programació del vostre espai, sota un mateix envelat." "Envelat in two minutes: your venue's whole programme under one marquee." }}</p>
     <p><a href="{{ $url }}" data-presentacio-obre>{{ cond $ca "Mireu-la" "Watch it" }}</a></p>
     <span class="presentacio__temps" aria-hidden="true"></span>
   </aside>
