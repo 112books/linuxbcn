@@ -120,3 +120,6 @@ other = "Tags"
 
 [tags_all_projects]
 other = "All projects"
+
+[project_featured]
+other = "Featured"

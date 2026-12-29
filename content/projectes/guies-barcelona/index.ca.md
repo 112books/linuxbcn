@@ -3,6 +3,7 @@ title: "Guies d'Arquitectura i Urbanisme de Barcelona"
 seo_title: "Guies de Barcelona: de WordPress a Hugo Server | LinuxBCN"
 slug: "guies-barcelona"
 weight: 1
+featured: true
 year: 2026
 date: 2026-12-24
 client: "El Globus Vermell"

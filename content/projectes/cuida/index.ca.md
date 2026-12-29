@@ -9,7 +9,6 @@ year: 2026
 date: 2026-05-10
 client: "LinuxBCN"
 sector: "eines"
-featured: true
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 etiquetes: ["WebApp", "ProgramariLliure"]

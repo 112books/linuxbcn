@@ -7,7 +7,6 @@ year: 2026
 date: 2026-04-13
 client: "Llumatics"
 sector: "photography"
-featured: true
 description: "Positivador WebApp — browser tool to invert photographic negatives in real time using the device camera. For analogue photography. LinuxBCN."
 lastmod: "2026-06-24"
 draft: false

@@ -8,7 +8,6 @@ date: 2026-12-01
 client: "revista veïnal"
 sector: "comunicació"
 perfils: ["collectius"]
-featured: false
 description: "Mòdul de banderoles per a Carrer.cat: la redacció publica i atura publicitat des del web, sense codi, amb etiqueta «Publicitat» i comptador sense galetes."
 lastmod: "2026-12-02"
 draft: false

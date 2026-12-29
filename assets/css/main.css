@@ -835,10 +835,6 @@ li:has(> a:only-child) a:hover {
   transition: background 0.2s;
 }
 
-.project-card--featured {
-  grid-column: unset;
-}
-
 .project-card:hover {
   background: var(--ink);
 }
@@ -862,6 +858,7 @@ li:has(> a:only-child) a:hover {
 
 .card-thumb {
   overflow: hidden;
+  border: 1px solid var(--border);
 }
 
 .card-thumb img {
@@ -898,6 +895,23 @@ li:has(> a:only-child) a:hover {
   font-size: 0.65rem;
   color: var(--ink3);
   letter-spacing: 0.06em;
+}
+
+.card-featured {
+  align-self: flex-start;
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--accent-text);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  padding: 0.1rem 0.45rem;
+  margin-bottom: 0.35rem;
+  transition: color 0.2s;
+}
+
+.project-card:hover .card-featured {
+  color: var(--accent);
 }
 
 .card-body {
@@ -942,10 +956,6 @@ li:has(> a:only-child) a:hover {
   transform: translateX(-4px);
   transition: opacity 0.2s, transform 0.2s;
   margin-top: 0.3rem;
-}
-
-.project-card--featured .card-thumb {
-  aspect-ratio: unset;
 }
 
 @media (max-width: 540px) {

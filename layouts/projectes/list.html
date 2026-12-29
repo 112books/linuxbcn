@@ -22,8 +22,12 @@
 </nav>
 
 <div class="projects-grid" id="projects-grid">
-  {{/* Ordre de producció: date desc (frontmatter `date`); empats per weight. sort és estable */}}
-  {{ range sort .Pages.ByWeight "Date" "desc" }}
+  {{/* Destacats primer, per weight; la resta per date desc (empats per weight). sort és estable */}}
+  {{ $all := sort .Pages.ByWeight "Date" "desc" }}
+  {{ range sort (where $all "Params.featured" true) "Weight" "asc" }}
+  {{ partial "project-card.html" . }}
+  {{ end }}
+  {{ range where $all "Params.featured" "!=" true }}
   {{ partial "project-card.html" . }}
   {{ end }}
 </div>

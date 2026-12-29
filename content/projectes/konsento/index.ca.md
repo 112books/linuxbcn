@@ -10,7 +10,6 @@ date: 2026-08-16
 client: "LinuxBCN"
 sector: "associatiu"
 perfils: ["collectius","associacions"]
-featured: true
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 etiquetes: ["WebApp"]

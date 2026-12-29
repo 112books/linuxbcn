@@ -8,7 +8,6 @@ date: 2025-01-01
 client: "restaurant"
 sector: "local-business"
 perfils: ["microempreses"]
-featured: true
 description: "Website redesign for Machiroku, Japanese restaurant in central Barcelona. Fast, mobile-friendly and easy to manage, no external dependencies. LinuxBCN."
 lastmod: "2026-06-24"
 draft: false

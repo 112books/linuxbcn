@@ -2,7 +2,8 @@
 title: "Nau Bostik"
 seo_title: "Nau Bostik: web optimitzat i gestió d'esdeveniments | LinuxBCN"
 slug: "nau-bostik"
-weight: 7
+weight: 2
+featured: true
 year: 2025
 date: 2026-12-22
 image: "naubostik-actual.png"

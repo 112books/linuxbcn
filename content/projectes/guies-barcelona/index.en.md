@@ -3,6 +3,7 @@ title: "Barcelona Architecture and Urbanism Guides"
 seo_title: "Barcelona architecture guides: WordPress to Hugo Server | LinuxBCN"
 slug: "guies-barcelona"
 weight: 1
+featured: true
 year: 2026
 date: 2026-12-24
 client: "El Globus Vermell"

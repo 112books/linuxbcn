@@ -23,6 +23,9 @@
       {{ end }}
     </div>
     <div class="card-body">
+      {{ if .Params.featured }}
+        <div class="card-featured">{{ i18n "project_featured" | default "Destacat" }}</div>
+      {{ end }}
       {{ with .Params.sector }}
         <div class="card-sector">{{ . }}</div>
       {{ end }}

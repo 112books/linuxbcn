@@ -8,7 +8,6 @@ date: 2025-01-01
 client: "projecte propi"
 sector: "serveis"
 perfils: ["microempreses"]
-featured: true
 description: "MalditasMaquinas — plataforma de consultoria tecnològica. SPA vanilla JS, backend distribuït, Stripe, Telegram, multidioma, WCAG AA. LinuxBCN."
 lastmod: "2026-06-24"
 draft: false
