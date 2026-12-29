@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{ $ca := eq .Site.Language.Lang "ca" }}
 {{ $privacitat := printf "%s%s/privacitat/" $.Site.BaseURL .Site.Language.Lang }}
+{{ $condicions := printf "%s%s/condicions-envelat/" $.Site.BaseURL .Site.Language.Lang }}
 <article>
   <header class="page-header">
     <p class="page-label">Envelat</p>
@@ -59,7 +60,7 @@
 
           <div class="form-check">
             <label class="check-label"><input type="checkbox" name="rgpd" value="1" required>
-              <span>{{ if $ca }}He llegit i accepto la <a href="{{ $privacitat }}">política de privacitat</a>. Les dades s'usaran per gestionar la comanda i la factura.{{ else }}I have read and accept the <a href="{{ $privacitat }}">privacy policy</a>. The data will be used to handle the order and the invoice.{{ end }}</span></label>
+              <span>{{ if $ca }}He llegit i accepto les <a href="{{ $condicions }}" target="_blank" rel="noopener">condicions de venda</a> (amb l'encàrrec del tractament) i la <a href="{{ $privacitat }}" target="_blank" rel="noopener">política de privacitat</a>. Les dades s'usaran per gestionar la comanda i la factura.{{ else }}I have read and accept the <a href="{{ $condicions }}" target="_blank" rel="noopener">terms of sale</a> (including the data processing agreement) and the <a href="{{ $privacitat }}" target="_blank" rel="noopener">privacy policy</a>. The data will be used to handle the order and the invoice.{{ end }}</span></label>
           </div>
 
           <p class="form-status" id="form-status" role="alert"></p>

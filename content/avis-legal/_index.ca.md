@@ -78,7 +78,7 @@ Els preus dels productes i serveis que es mostrin en aquest web inclouen l'IVA a
 
 ## Contractació
 
-Aquest web no permet contractar serveis en línia. Les condicions de cada encàrrec es concreten per escrit entre les parts abans d'iniciar els treballs. La informació publicada al web és orientativa i no vinculant.
+Els serveis de consultoria no es contracten en línia: les condicions de cada encàrrec es concreten per escrit entre les parts abans d'iniciar els treballs, i la informació del web és orientativa. L'extensió Envelat Memòries es pot demanar des del web amb les seves [condicions de venda](https://linuxbcn.com/ca/condicions-envelat/).
 
 ---
 

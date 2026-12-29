@@ -78,7 +78,7 @@ Prices for the products and services shown on this website include the applicabl
 
 ## Contracting
 
-This website does not allow services to be contracted online. The terms of each engagement are agreed in writing between the parties before work begins. The information published on the website is informative and not binding.
+Consultancy services are not contracted online: the terms of each assignment are agreed in writing before work starts, and the information on this site is indicative. The Envelat Memòries plugin can be ordered from the site under its [terms of sale](https://linuxbcn.com/en/condicions-envelat/).
 
 ---
 

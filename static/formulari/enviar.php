@@ -137,6 +137,8 @@ if ((isset($_POST['comanda']) ? $_POST['comanda'] : '') === 'envelat') {
         'Total del primer any' => ($plans[$pla][1] + ($posada ? 250 : 0)) . ' € + IVA',
         'Domini' => $domini,
         'Domini de proves' => $dev !== '' ? $dev : '-',
+        // Queda als dos correus quina versió s'ha acceptat.
+        'Condicions acceptades' => 'versió 29/12/2026, https://linuxbcn.com/' . ($lang === 'en' ? 'en' : 'ca') . '/condicions-envelat/',
     );
     $tipus = '';
     $interes = array();
