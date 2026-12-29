@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="gestio esdeveniments animat">
+
+  <style>
+    .env-gestio-line{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+    .env-gestio-soft{fill:currentColor;fill-opacity:.07;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .env-gestio-accent{fill:none;stroke:#ff7a00;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+
+  <style>
+    .env-gestio-check{stroke-dasharray:40;stroke-dashoffset:40;animation:env-gestio-check 2.6s ease-in-out infinite}
+    @keyframes env-gestio-check{0%,15%{stroke-dashoffset:40}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:40}}
+    .env-gestio-event{animation:env-gestio-float 2.6s ease-in-out infinite}
+    @keyframes env-gestio-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+</style>
+  <g>
+  <rect class="env-gestio-line" x="22" y="28" width="84" height="84" rx="10"/>
+  <path class="env-gestio-line" d="M22 50h84M43 18v20M85 18v20"/>
+  <rect class="env-gestio-soft env-gestio-event" x="36" y="64" width="22" height="18" rx="4"/>
+  <rect class="env-gestio-soft env-gestio-event" x="70" y="64" width="22" height="18" rx="4"/>
+  <path class="env-gestio-accent env-gestio-check" d="M50 95l8 8 18-18"/>
+  <path class="env-gestio-line" d="M36 96h8M82 96h10"/>
+</g>
+  <style>
+    svg:root{color:#111110}
+    @media (prefers-color-scheme:dark){svg:root{color:#fff}}
+    @media (prefers-reduced-motion:reduce){.env-gestio-star,.env-gestio-spark,.env-gestio-check,.env-gestio-event,.env-gestio-trend,.env-gestio-bar1,.env-gestio-bar2,.env-gestio-bar3,.env-gestio-bar4{animation:none;stroke-dashoffset:0;opacity:1}}
+  </style>
+</svg>

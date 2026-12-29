@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="calendari animat">
+
+  <style>
+    .env-agenda-line{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+    .env-agenda-soft{fill:currentColor;fill-opacity:.07;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .env-agenda-accent{fill:none;stroke:#ff7a00;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+
+  <style>
+    .env-agenda-star{transform-origin:64px 82px;animation:env-agenda-pulse 2.2s ease-in-out infinite}
+    @keyframes env-agenda-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+    .env-agenda-spark{animation:env-agenda-blink 2.2s ease-in-out infinite}
+    @keyframes env-agenda-blink{0%,35%,100%{opacity:.25}55%,75%{opacity:1}}
+</style>
+  <g>
+  <rect class="env-agenda-line" x="22" y="30" width="84" height="82" rx="10"/>
+  <path class="env-agenda-line" d="M22 51h84M43 20v20M85 20v20"/>
+  <path class="env-agenda-accent env-agenda-star" d="M64 65l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2z"/>
+  <path class="env-agenda-line env-agenda-spark" d="M33 66h6M33 82h6M33 98h6M89 66h6M89 82h6M89 98h6"/>
+</g>
+  <style>
+    svg:root{color:#111110}
+    @media (prefers-color-scheme:dark){svg:root{color:#fff}}
+    @media (prefers-reduced-motion:reduce){.env-agenda-star,.env-agenda-spark,.env-agenda-check,.env-agenda-event,.env-agenda-trend,.env-agenda-bar1,.env-agenda-bar2,.env-agenda-bar3,.env-agenda-bar4{animation:none;stroke-dashoffset:0;opacity:1}}
+  </style>
+</svg>

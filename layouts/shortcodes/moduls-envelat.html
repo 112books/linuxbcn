@@ -1,0 +1,8 @@
+{{- $ca := eq .Page.Lang "ca" -}}
+{{- $web := cond $ca "https://envelat.linuxbcn.com/" "https://envelat.linuxbcn.com/en/" -}}
+<ul class="moduls-envelat">
+  {{- range slice (dict "k" "agenda" "n" "Agenda" "ca" "El calendari públic" "en" "The public calendar") (dict "k" "gestio" "n" (cond $ca "Gestió" "Management") "ca" "La feina de l’equip" "en" "The team’s work") (dict "k" "memories" "n" (cond $ca "Memòries" "Reports") "ca" "Informes i justificacions" "en" "Reports and grant justification") }}
+  <li><a href="{{ $web }}" target="_blank" rel="noopener"><img src="{{ printf "img/envelat/envelat-%s-animat.svg" .k | relURL }}" alt="" width="96" height="96" loading="lazy"><strong>{{ .n }}</strong><span>{{ if $ca }}{{ .ca }}{{ else }}{{ .en }}{{ end }}</span></a></li>
+  {{- end }}
+</ul>
+<p class="moduls-envelat__ressona">{{ if $ca }}I per donar a conèixer els artistes:{{ else }}And to get the artists known:{{ end }} <a href="https://ressona.eu/" target="_blank" rel="noopener">Ressona.eu</a></p>

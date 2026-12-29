@@ -2,6 +2,13 @@
 
 <article class="project">
 
+  <nav class="fil-ariadna" aria-label="{{ if eq .Lang "ca" }}Fil d'Ariadna{{ else }}Breadcrumb{{ end }}">
+    <ol>
+      <li><a href="{{ .Site.Home.RelPermalink }}">{{ if eq .Lang "ca" }}Inici{{ else }}Home{{ end }}</a></li>
+      {{ with .Parent }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+    </ol>
+  </nav>
+
   <header class="project-hero">
     <h1>{{ .Title }}</h1>
     {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
@@ -17,6 +24,8 @@
   <section class="project-content">
     {{ partial "content.html" . }}
   </section>
+
+  {{ if .Params.firma_autor }}{{ partial "firma-autor.html" . }}{{ end }}
 
 </article>
 

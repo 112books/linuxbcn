@@ -1,0 +1,10 @@
+<aside class="firma-autor" aria-label="{{ if eq .Lang "ca" }}Qui ho signa{{ else }}Who signs this{{ end }}">
+  <canvas class="firma-autor__pluja" aria-hidden="true"></canvas>
+  <img class="firma-autor__foto" src="{{ "img/joan-linux-404.jpg" | relURL }}" alt="Joan Linux" width="770" height="1250" loading="lazy">
+  <div class="firma-autor__text">
+    <p class="firma-autor__prompt">root@linuxbcn:~$ whoami</p>
+    <p class="firma-autor__nom">Joan Linux</p>
+    <p>{{ if eq .Lang "ca" }}Friqui tecnològic des de fa trenta anys. LinuxBCN soc jo.{{ else }}A tech freak for thirty years. LinuxBCN is me.{{ end }}</p>
+  </div>
+</aside>
+<script src="{{ "js/firma-autor.js" | relURL }}" defer></script>
