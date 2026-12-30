@@ -29,13 +29,14 @@
 
 </article>
 
+<div class="pre-footer">
 {{/* Altres guies del clúster */}}
 {{ $altres := where .CurrentSection.RegularPages "Permalink" "ne" .Permalink }}
 {{ with $altres }}
 <nav class="project-related" aria-labelledby="guies-relacionades-title">
   <h2 id="guies-relacionades-title">{{ i18n "guies_altres_title" | default "Altres guies" }}</h2>
   <ul>
-    {{ range . }}
+    {{ range first 3 . }}
     <li>
       <a href="{{ .RelPermalink }}">
         <span class="project-related__title">{{ .Title }}</span>
@@ -48,8 +49,7 @@
 {{ end }}
 
 {{/* CTA configurable per guia: cta_url / cta_text al frontmatter. Per defecte, el pilar de migració. */}}
-<div class="project-cta">
-  <a href="{{ (.Params.cta_url | default "/serveis/migracio-wordpress/") | relLangURL }}">→ {{ .Params.cta_text | default (i18n "guia_cta" | default "Com migrem un WordPress a una web estàtica") }}</a>
+{{ partial "cta-contacte.html" (dict "url" (.Params.cta_url | default "/serveis/migracio-wordpress/") "text" (.Params.cta_text | default (i18n "guia_cta" | default "Com migrem un WordPress a una web estàtica"))) }}
 </div>
 
 {{ end }}

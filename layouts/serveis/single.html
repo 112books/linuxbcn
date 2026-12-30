@@ -34,7 +34,8 @@
   {{ end }}
   {{ $casos = sort $casos "Date" "desc" }}
 {{ end }}
-{{ with first 4 $casos }}
+<div class="pre-footer">
+{{ with first 3 $casos }}
 <nav class="project-related" aria-labelledby="servei-casos-title">
   <h2 id="servei-casos-title">{{ i18n "servei_casos_title" | default "Casos reals" }}</h2>
   <ul>
@@ -51,8 +52,7 @@
 </nav>
 {{ end }}
 
-<div class="project-cta">
-  <a href="{{ "contacte/" | relLangURL }}">→ {{ i18n "servei_cta" | default "Parlem del teu cas" }}</a>
+{{ partial "cta-contacte.html" (dict "url" "contacte/" "text" (i18n "servei_cta" | default "Parlem del teu cas")) }}
 </div>
 
 {{ end }}

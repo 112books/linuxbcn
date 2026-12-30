@@ -193,9 +193,7 @@
 {{ end }}
 
 <!-- CTA -->
-<div class="project-cta">
-  <a href="{{ "contacte/" | relLangURL }}"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false"><path d="M4 6h24v17H14l-7 6v-6H4z"/><path class="prompt" d="M10 11l4 3.5-4 3.5M17 18h6"/></svg><span>{{ i18n "project_cta" | default "Parlem del teu projecte" }}</span></a>
-</div>
+{{ partial "cta-contacte.html" (dict "url" "contacte/" "text" (i18n "project_cta" | default "Parlem del teu projecte")) }}
 
 </div>
 

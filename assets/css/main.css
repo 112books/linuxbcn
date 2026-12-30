@@ -3087,3 +3087,14 @@ a.lbcn-servei-title:focus-visible {
 .pre-footer .pre-footer__fila .llicencia a { margin-left: .6rem; font-size: .85rem; }
 .pre-footer .llicencia h2 { margin: 0 0 .4rem; padding: 0; border: 0; font-family: var(--mono); font-size: .75rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-head); }
 .pre-footer .llicencia a { text-decoration: underline; }
+
+/* Menú sense noms tallats: els enllaços no s'aprimen; l'espai s'ajusta perquè hi càpiguen */
+.nav-link { flex: none; padding-left: .85rem; padding-right: .85rem; }
+.nav-brand-compact { flex: none; padding-right: 0; }
+.site-header.is-scrolled .nav-link { padding-left: .55rem; padding-right: .55rem; letter-spacing: .01em; }
+.site-header.is-scrolled .nav-brand-compact { padding-right: .6rem; }
+@media (max-width: 52rem) {
+  .header-nav-inner { padding-right: .5rem; }
+  .nav-link, .site-header.is-scrolled .nav-link { padding-left: .4rem; padding-right: .4rem; font-size: .74rem; letter-spacing: 0; }
+  .site-header.is-scrolled .header-nav-inner { padding-left: .75rem; }
+}
