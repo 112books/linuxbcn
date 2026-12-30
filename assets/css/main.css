@@ -3078,3 +3078,6 @@ a.lbcn-servei-title:focus-visible {
 .project-content .modul { display: flex; align-items: center; gap: 1rem; margin: .9rem 0; }
 .project-content .modul img { flex: none; width: 64px; height: 64px; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
 .project-content .modul p { margin: 0; }
+
+/* Carrusel dins del contingut: tots els fotogrames a la mateixa mida */
+.project-content .carrusel .hero-slider__track img { aspect-ratio: 16 / 10; object-fit: contain; height: auto; margin: 0; border: 0; border-radius: 0; box-shadow: none; }

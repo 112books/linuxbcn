@@ -1,0 +1,14 @@
+{{- /* Captures que es passen a mà (no avança sol). Cada argument: "fitxer|text alternatiu". */ -}}
+{{- $ca := eq .Page.Lang "ca" -}}
+<div class="hero-slider carrusel" role="group" aria-roledescription="carousel" aria-label="{{ cond $ca "Captures" "Screenshots" }}">
+  <div class="hero-slider__track" tabindex="0">
+    {{- range .Params }}{{ $parts := split . "|" }}{{ with $.Page.Resources.GetMatch (index $parts 0) }}{{ $webp := .Process "webp" }}
+    <img src="{{ $webp.RelPermalink }}" alt="{{ index $parts 1 }}" width="{{ $webp.Width }}" height="{{ $webp.Height }}" loading="lazy">{{ end }}{{ end }}
+  </div>
+  <div class="hero-slider__nav">
+    <button type="button" data-dir="-1" aria-label="{{ cond $ca "Anterior" "Previous" }}">&lsaquo;</button>
+    <span class="hero-slider__count" aria-live="polite">1 / {{ len .Params }}</span>
+    <button type="button" data-dir="1" aria-label="{{ cond $ca "Següent" "Next" }}">&rsaquo;</button>
+  </div>
+</div>
+<script src="{{ "js/slider.js" | relURL }}" defer></script>

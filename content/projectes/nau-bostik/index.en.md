@@ -98,13 +98,7 @@ An internal tool that follows each event: proposal, decision, production, promot
 
 It is a first version presented to the team. Screenshots use sample data.
 
-![Dashboard with room occupancy and weather forecast](naubostik-gestio-tauler.jpg)
-
-![One event, stage by stage](naubostik-gestio-fitxa.jpg)
-
-![Yearly activity report with charts](naubostik-gestio-informes.jpg)
-
-![Phone view for the crew on the day](naubostik-gestio-webapp.jpg)
+{{< carrusel "naubostik-gestio-tauler.jpg|Dashboard with room occupancy and weather forecast" "naubostik-gestio-fitxa.jpg|One event, stage by stage" "naubostik-gestio-informes.jpg|Yearly activity report with charts" "naubostik-gestio-webapp.jpg|Phone view for the crew on the day" >}}
 
 ### From Nau Bostik to the community: Envelat
 

@@ -98,13 +98,7 @@ Una eina interna per acompanyar cada acte: proposta, decisió, producció, difus
 
 És una primera versió presentada a l'equip. Les captures fan servir dades d'exemple.
 
-![Tauler amb l'ocupació de les sales i la previsió del temps](naubostik-gestio-tauler.jpg)
-
-![Fitxa d'un acte, fase a fase](naubostik-gestio-fitxa.jpg)
-
-![Informe anual d'activitats amb gràfics](naubostik-gestio-informes.jpg)
-
-![Vista de mòbil per a l'equip el dia de l'acte](naubostik-gestio-webapp.jpg)
+{{< carrusel "naubostik-gestio-tauler.jpg|Tauler amb l'ocupació de les sales i la previsió del temps" "naubostik-gestio-fitxa.jpg|Fitxa d'un acte, fase a fase" "naubostik-gestio-informes.jpg|Informe anual d'activitats amb gràfics" "naubostik-gestio-webapp.jpg|Vista de mòbil per a l'equip el dia de l'acte" >}}
 
 ### De Nau Bostik a la comunitat: Envelat
 
