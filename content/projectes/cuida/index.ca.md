@@ -121,3 +121,10 @@ Una PWA de HTML/CSS/JS vanilla, desplegada a Cloudflare Pages, que guarda les da
 ---
 
 *Llicència AGPL-3.0 · 2026*
+
+---
+
+## En memòria de l’avi Joan
+
+Ens va deixar l’11 de novembre de 2026. Cuida va néixer a l’Hospital Comarcal de Vilafranca del Penedès, mentre
+cuidava el meu pare. A ell va dedicada, amb l’esperança que ajudi altres malalts i qui en té cura.

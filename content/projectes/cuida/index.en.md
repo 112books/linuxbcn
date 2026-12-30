@@ -121,3 +121,10 @@ A vanilla HTML/CSS/JS PWA deployed on Cloudflare Pages, storing data in your own
 ---
 
 *AGPL-3.0 Licence · 2026*
+
+---
+
+## In memory of grandad Joan
+
+He left us on 11 November 2026. Cuida was born at the Vilafranca del Penedès County Hospital, while I was looking
+after my father. It is dedicated to him, in the hope that it helps other patients and those who care for them.
