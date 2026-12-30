@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "Rellotge de laboratori"
 seo_title: "Rellotge de laboratori: rellotge de cambra fosca amb llum vermella | LinuxBCN"
 slug: "rellotge-laboratori"

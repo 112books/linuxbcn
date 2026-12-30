@@ -1,4 +1,5 @@
 ---
+llicencia: "AGPL-3.0"
 title: "Votació del públic — vot anònim i presencial per a exposicions"
 seo_title: "Votació del públic: app de vot presencial | LinuxBCN"
 slug: "votacio-public"

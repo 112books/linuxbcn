@@ -154,6 +154,13 @@
 </nav>
 {{ end }}
 
+{{ with .Params.llicencia }}
+<div class="llicencia">
+  <h2>{{ if eq $.Lang "ca" }}Llicència{{ else }}Licence{{ end }}</h2>
+  <p>{{ if eq . "pro" }}{{ if eq $.Lang "ca" }}Gratuïta, amb versió Pro{{ else }}Free, with a Pro version{{ end }}{{ else }}<strong>{{ . }}</strong>{{ end }}
+  <a href="{{ "llicencies/" | relLangURL }}">{{ if eq $.Lang "ca" }}Què vol dir?{{ else }}What does it mean?{{ end }}</a></p>
+</div>
+{{ end }}
 </div>
 
 <!-- Projectes relacionats: mateix sector; si n'hi ha menys de 3, es completa amb els

@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "hugo-theme-pocallum — the Pocallum blog theme, out in the open"
 seo_title: "hugo-theme-pocallum: Hugo theme for a photography blog (MIT) | LinuxBCN"
 slug: "hugo-theme-pocallum"

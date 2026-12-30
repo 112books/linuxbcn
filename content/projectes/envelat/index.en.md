@@ -1,4 +1,5 @@
 ---
+llicencia: "GPL-2.0"
 title: "Envelat - Event programming made to measure"
 seo_title: "Envelat: free WordPress events and venue management plugin"
 slug: "envelat"

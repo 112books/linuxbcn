@@ -1,4 +1,5 @@
 ---
+llicencia: "AGPL-3.0"
 title: "Konsento — Assembly Governance for Community Spaces"
 seo_title: "Konsento: assembly governance for collectives | LinuxBCN"
 description: "Konsento is a free software web app that helps collectives, cooperatives and self-managed spaces make transparent decisions."

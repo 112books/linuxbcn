@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "Set Me Free — Allibera'm!"
 seo_title: "Set Me Free: allibera la memòria RAM del Mac des de la barra de menús | LinuxBCN"
 slug: "setmefree"

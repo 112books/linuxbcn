@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "Set Me Free"
 seo_title: "Set Me Free: free up your Mac's RAM from the menu bar | LinuxBCN"
 slug: "setmefree"

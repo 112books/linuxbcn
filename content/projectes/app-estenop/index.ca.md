@@ -1,4 +1,5 @@
 ---
+llicencia: "pro"
 title: "Estenop — Calculadora pinhole"
 seo_title: "Estenop: calculadora d'exposició pinhole | LinuxBCN"
 slug: "app-estenop"

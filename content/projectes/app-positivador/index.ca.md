@@ -1,4 +1,5 @@
 ---
+llicencia: "pro"
 title: "Positivador WebApp"
 seo_title: "Positivador: invertir negatius en temps real | LinuxBCN"
 slug: "app-positivador"

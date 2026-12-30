@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "Time Tracker"
 seo_title: "Time Tracker: per-project time tracking | LinuxBCN"
 slug: "gestor-hores"

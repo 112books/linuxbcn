@@ -1,4 +1,5 @@
 ---
+llicencia: "AGPL-3.0"
 title: "Cuida — App de coordinació familiar"
 seo_title: "Cuida: app de coordinació de cures a casa | LinuxBCN"
 description: "Aplicació web gratuïta i de codi obert per a famílies que cuiden d'un familiar malalt a casa: contactes mèdics, medicació i protocols d'urgència."

@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "GoatCounter Dashboard"
 seo_title: "GoatCounter Dashboard: analítica sense cookies | LinuxBCN"
 slug: "goatcounter-dashboard"

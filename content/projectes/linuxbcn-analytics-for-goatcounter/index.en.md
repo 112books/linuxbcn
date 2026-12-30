@@ -1,4 +1,5 @@
 ---
+llicencia: "GPL-2.0"
 title: "LinuxBCN Analytics for GoatCounter"
 seo_title: "Analytics for GoatCounter: WordPress plugin | LinuxBCN"
 slug: "LinuxBCN-Analytics-for-GoatCounter"

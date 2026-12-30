@@ -1,4 +1,5 @@
 ---
+llicencia: "GPL-2.0"
 title: "Envelat - Programació d'esdeveniments a mida"
 seo_title: "Envelat: plugin d'agenda d'esdeveniments per a WordPress"
 slug: "envelat"

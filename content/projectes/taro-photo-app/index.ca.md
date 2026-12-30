@@ -1,4 +1,5 @@
 ---
+llicencia: "AGPL-3.0"
 title: "Taro Photo App — web, gestor i votació per a col·lectius fotogràfics"
 seo_title: "Taro Photo App: web i votació per a col·lectius | LinuxBCN"
 slug: "taro-photo-app"

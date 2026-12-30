@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "Forçats"
 seo_title: "Forçats: a darkroom notebook for film development with timer and sounds | LinuxBCN"
 slug: "forcats"

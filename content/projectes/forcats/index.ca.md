@@ -1,4 +1,5 @@
 ---
+llicencia: "MIT"
 title: "Forçats"
 seo_title: "Forçats: quadern de revelats de negatiu amb cronòmetre i sons | LinuxBCN"
 slug: "forcats"

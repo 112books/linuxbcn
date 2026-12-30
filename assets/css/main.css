@@ -3081,3 +3081,9 @@ a.lbcn-servei-title:focus-visible {
 
 /* Carrusel dins del contingut: tots els fotogrames a la mateixa mida */
 .project-content .carrusel .hero-slider__track img { aspect-ratio: 16 / 10; object-fit: contain; height: auto; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+
+/* Llicència al pre-footer de les fitxes */
+.pre-footer .llicencia p { margin: 0; font-size: .85rem; }
+.pre-footer .pre-footer__fila .llicencia a { margin-left: .6rem; font-size: .85rem; }
+.pre-footer .llicencia h2 { margin: 0 0 .4rem; padding: 0; border: 0; font-family: var(--mono); font-size: .75rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-head); }
+.pre-footer .llicencia a { text-decoration: underline; }
