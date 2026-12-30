@@ -4,14 +4,14 @@ seo_title: "Nau Bostik: web optimitzat i gestió d'esdeveniments | LinuxBCN"
 slug: "nau-bostik"
 weight: 2
 featured: true
-year: 2025
+year: "2020-2027"
 date: 2026-12-22
 image: "naubostik-actual.png"
 client: "espai cultural autogestionat"
 sector: "cultura"
 perfils: ["collectius"]
 description: "Recuperació, optimització i eines pròpies de gestió d'esdeveniments per a Nau Bostik, espai sociocultural de La Sagrera, Barcelona."
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 draft: false
 serveis: ["web-a-mida"]
 etiquetes: ["WordPress", "Programari a mida", "Mòduls de WordPress", "ProgramariLliure"]
@@ -69,6 +69,23 @@ Dues guies dins del mateix tauler, també en PDF: una per a l'equip i una altra,
 
 ---
 
+### Contacte, cerca i moviment
+
+El contacte és ara un sol formulari per a la informació general, la cessió d'espais, voler participar o avisar
+d'una incidència, i cada missatge rep una confirmació per correu. El telèfon i el correu de l'espai es poden fer
+servir amb un toc, però queden amagats als robots.
+
+![Formulari de contacte amb les quatre opcions](naubostik-contacte.png)
+
+La cerca ensenya els resultats mentre s'escriu.
+
+![Cerca de Nau Bostik amb els resultats apareixent](naubostik-cerca.png)
+
+A la portada, les notícies i els espais, les targetes apareixen amb un moviment suau, que es desactiva per a qui
+ha demanat menys animacions.
+
+---
+
 ## Mòduls propis
 
 ### Agenda d'esdeveniments
@@ -77,7 +94,7 @@ Substitueix The Events Calendar, l'extensió que fèiem servir: molt més gran q
 
 ### Gestió d'esdeveniments, de la proposta a la valoració
 
-Una eina interna per acompanyar cada acte: proposta, decisió, producció, difusió, dia de l'acte i valoració, amb tasques i persona responsable a cada fase. Ocupació de sales, fitxes tècniques, material de comunicació, un enllaç de mòbil per a l'equip i informes per període amb gràfics.
+Una eina interna per acompanyar cada acte: proposta, decisió, producció, difusió, dia de l'acte i valoració, amb tasques i persona responsable a cada fase. Tasques per departament amb el seu cap, avisos opcionals per Telegram, ocupació de sales, fitxes tècniques, material de comunicació, un enllaç de mòbil per a l'equip i informes per període amb gràfics.
 
 És una primera versió presentada a l'equip. Les captures fan servir dades d'exemple.
 
@@ -95,16 +112,16 @@ L'agenda i la gestió van néixer per cobrir una necessitat de Nau Bostik. Despr
 són un projecte autònom, [Envelat](/projectes/envelat/), que altres entitats poden reaprofitar: gestions
 culturals, centres cívics, casals de barri o casals de gent gran.
 
-- **Agenda** (programari lliure): el calendari públic, amb repeticions, seus i espais, artistes i entrades.
-- **Gestió** (programari lliure): propostes, ocupació de sales, tasques de l'equip i el dia de l'acte al telèfon.
-- **Memòries** (complement professional, de pagament): informes d'activitat i justificació de subvencions.
+{{< modul "agenda" >}}**Agenda** (programari lliure): el calendari públic, amb repeticions, seus i espais, artistes i entrades.{{< /modul >}}
+{{< modul "gestio" >}}**Gestió** (programari lliure): propostes, ocupació de sales, tasques de l'equip i el dia de l'acte al telèfon.{{< /modul >}}
+{{< modul "memories" >}}**Memòries** (complement professional, de pagament): informes d'activitat i justificació de subvencions.{{< /modul >}}
 
 Estat: Envelat està en desenvolupament. Nau Bostik té instal·lada la gestió com a eina interna, en prova, i el web
 públic continua amb el seu calendari. L'agenda està enviada al directori de WordPress.org i pendent de revisió.
 
 ### El temps a la portada
 
-Quan falta un esdeveniment per omplir la portada, el forat ensenya la previsió d'avui i dels cinc dies següents. En passar-hi el ratolí, el fons s'anima segons el cel: sol, núvols, boira, pluja, neu o tempesta. Al peu de la portada, una ratlla discreta resumeix el dia i els cinc següents.
+Quan falta un esdeveniment per omplir la portada, el forat ensenya la previsió d'avui i dels cinc dies següents. En passar-hi el ratolí, el fons s'anima segons el cel: sol, núvols, boira, pluja, neu o tempesta. I com a detall, al peu de la portada hi ha sempre, hi hagi forat o no, una ratlla discreta amb el dia i els cinc següents.
 
 ![Portada amb la targeta del temps en un forat de l'agenda](naubostik-temps.png)
 

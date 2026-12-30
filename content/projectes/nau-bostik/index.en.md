@@ -4,14 +4,14 @@ seo_title: "Nau Bostik: a faster website and event management | LinuxBCN"
 slug: "nau-bostik"
 weight: 2
 featured: true
-year: 2025
+year: "2020-2027"
 date: 2026-12-22
 image: "naubostik-actual.png"
 client: "self-managed cultural space"
 sector: "culture"
 perfils: ["collectius"]
 description: "Recovery, optimisation and in-house event tools for Nau Bostik, a sociocultural space in La Sagrera, Barcelona."
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 draft: false
 serveis: ["web-a-mida"]
 tags: ["WordPress", "Custom software", "WordPress modules", "FreeSoftware"]
@@ -69,6 +69,23 @@ Two guides inside the dashboard, also as PDF: one for the team and a short one f
 
 ---
 
+### Contact, search and motion
+
+Contact is now a single form for general enquiries, space hire, getting involved or reporting an incident, and
+every message gets a confirmation by email. The venue's phone and email work with a tap, but stay hidden from
+robots.
+
+![Contact form with its four options](naubostik-contacte.png)
+
+Search shows results as you type.
+
+![Nau Bostik search with results appearing](naubostik-cerca.png)
+
+On the home page, the news and the spaces, cards appear with a gentle movement, switched off for anyone who has
+asked for fewer animations.
+
+---
+
 ## Our own modules
 
 ### Events agenda
@@ -77,7 +94,7 @@ It replaces The Events Calendar, the plugin we were using: far bigger than the r
 
 ### Event management, from proposal to review
 
-An internal tool that follows each event: proposal, decision, production, promotion, the day itself and the review, with tasks and a person in charge at each stage. Room occupancy, technical sheets, promotion material, a phone link for the crew and reports by period with charts.
+An internal tool that follows each event: proposal, decision, production, promotion, the day itself and the review, with tasks and a person in charge at each stage. Tasks by department with a head for each, optional Telegram updates, room occupancy, technical sheets, promotion material, a phone link for the crew and reports by period with charts.
 
 It is a first version presented to the team. Screenshots use sample data.
 
@@ -95,9 +112,9 @@ The agenda and the management tools were built for a need at Nau Bostik. They ha
 project, [Envelat](/projectes/envelat/), that other organisations can reuse: cultural organisations, civic
 centres, neighbourhood centres or senior centres.
 
-- **Agenda** (free software): the public calendar, with repeating events, venues and rooms, artists and tickets.
-- **Management** (free software): proposals, room occupancy, team tasks and the event day on the phone.
-- **Reports** (paid professional add-on): activity reports and grant justification.
+{{< modul "agenda" >}}**Agenda** (free software): the public calendar, with repeating events, venues and rooms, artists and tickets.{{< /modul >}}
+{{< modul "gestio" >}}**Management** (free software): proposals, room occupancy, team tasks and the event day on the phone.{{< /modul >}}
+{{< modul "memories" >}}**Reports** (paid professional add-on): activity reports and grant justification.{{< /modul >}}
 
 Status: Envelat is in development. Nau Bostik has the management installed as an internal tool, on trial, and its
 public website keeps its own calendar. The agenda has been submitted to the WordPress.org directory and is
@@ -105,7 +122,7 @@ awaiting review.
 
 ### The weather on the home page
 
-When there is an empty slot in the home page agenda, it shows the forecast for today and the next five days. On hover, the background animates with the sky: sun, clouds, fog, rain, snow or storm. A discreet line in the home page footer sums up today and the next five days.
+When there is an empty slot in the home page agenda, it shows the forecast for today and the next five days. On hover, the background animates with the sky: sun, clouds, fog, rain, snow or storm. And as a detail, the foot of the home page always carries, gap or no gap, a discreet line with today and the next five days.
 
 ![Home page with the weather card in an empty slot](naubostik-temps.png)
 

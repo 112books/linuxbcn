@@ -3073,3 +3073,8 @@ a.lbcn-servei-title:focus-visible {
 .pre-footer .project-cta a:hover, .pre-footer .project-cta a:focus-visible { background: var(--accent); color: #111110; }
 .pre-footer .project-cta a:hover .prompt, .pre-footer .project-cta a:focus-visible .prompt { stroke: #111110; }
 @media (prefers-reduced-motion: reduce) { .pre-footer .project-related a:hover { transform: none; } }
+
+/* Peces d'Envelat en llista, amb la icona al costat */
+.project-content .modul { display: flex; align-items: center; gap: 1rem; margin: .9rem 0; }
+.project-content .modul img { flex: none; width: 64px; height: 64px; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+.project-content .modul p { margin: 0; }

@@ -203,7 +203,7 @@
   "url": "{{ .Permalink }}",{{ if or $web $repo }}
   "sameAs": [{{ with $web }}"{{ . }}"{{ end }}{{ if and $web $repo }}, {{ end }}{{ with $repo }}"{{ . }}"{{ end }}],{{ end }}
   "creator": { "@id": "https://linuxbcn.com/#organization" },
-  "dateCreated": "{{ .Params.year }}"{{ if eq .Params.schema_type "software" }},
+  "dateCreated": "{{ substr (string .Params.year) 0 4 }}"{{ if eq .Params.schema_type "software" }},
   "applicationCategory": "WebApplication",
   "operatingSystem": "Web",
   "offers": {
