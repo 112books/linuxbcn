@@ -56,7 +56,7 @@ A designated family member can edit everything from the app, with a password. Ev
 
 ## Open source, free to adapt
 
-Cuida is **open source** (MIT licence). You can download the blank template, adapt it to your situation and deploy it in minutes. No subscriptions, no advertising, no tracking.
+Cuida is **open source** (AGPL-3.0 licence). You can download the blank template, adapt it to your situation and deploy it in minutes. No subscriptions, no advertising, no tracking.
 
 → **Public repository:** [github.com/112books/cuida](https://github.com/112books/cuida)
 
@@ -119,4 +119,4 @@ A vanilla HTML/CSS/JS PWA deployed on Cloudflare Pages, storing data in your own
 
 ---
 
-*MIT Licence · 2026*
+*AGPL-3.0 Licence · 2026*

@@ -56,7 +56,7 @@ Un familiar de referència pot editar-ho tot des de l'app, amb contrasenya. La r
 
 ## Codi obert, lliure d'adaptar
 
-Cuida és de **codi obert** (llicència MIT). Pots descarregar-te la plantilla buida, adaptar-la per a la teva situació i desplegar-la en minuts. Sense subscripcions, sense publicitat, sense tracking.
+Cuida és de **codi obert** (llicència AGPL-3.0). Pots descarregar-te la plantilla buida, adaptar-la per a la teva situació i desplegar-la en minuts. Sense subscripcions, sense publicitat, sense tracking.
 
 → **Repositori públic:** [github.com/112books/cuida](https://github.com/112books/cuida)
 
@@ -119,4 +119,4 @@ Una PWA de HTML/CSS/JS vanilla, desplegada a Cloudflare Pages, que guarda les da
 
 ---
 
-*Llicència MIT · 2026*
+*Llicència AGPL-3.0 · 2026*
