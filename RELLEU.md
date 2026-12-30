@@ -1,7 +1,7 @@
 # RELLEU — on som i què toca ara
 
 > Fitxer curt de traspàs entre sessions i agents. **Màxim 120 línies.**
-> Última actualització: **2026-12-29**.
+> Última actualització: **2026-12-30**.
 >
 > **En acabar una sessió:** actualitza aquí l'estat i els pendents (esborra els que estiguin fets) i escriu el relat al final de [`HISTORIAL.md`](HISTORIAL.md).
 
@@ -15,9 +15,9 @@
 
 | Què | Estat |
 |---|---|
-| Producció | Desplegada el 2026-12-29 (destacats a /projectes/ i fitxa d'Envelat) |
+| Producció | Desplegada el 2026-12-30 (guia d’opinió, llicències, pre-footer, menú, Nau Bostik, Qui som) |
 | Staging | `gh-pages` del 2026-12-13: endarrerit respecte de producció |
-| Contingut | 40 fitxes de projecte, 134 URLs al sitemap (CA + EN) |
+| Contingut | 40 fitxes de projecte amb llicència on en tenen, pàgina `/llicencies/` i 6 guies (CA + EN) |
 | Pla SEO | Fases 0–4 fetes. Fase 5: falta la revisió de Search Console |
 
 ## 3. Pendents
@@ -35,7 +35,10 @@
 - **Legal:** signar i arxivar la LIA i el registre de tractaments; arxivar la CGC de Dinahosting.
 - Revisar el to de les guies, sobretot `hugo-vs-wordpress`.
 
-- **Etiquetes de projectes, a revisar:** Konsento (llicència: el README diu «candidat» i la fitxa diu AGPL), Cuida (MIT a README i fitxa, GPL v3 a `LICENSE`), `terraifoc.cat` (repositori públic i enllaçat, hauria de ser privat?), `goatcounter-dashboard` sense `LICENSE`, Gestor d'hores sense etiqueta, Nau Bostik passarà de WordPress a HugoServer.
+- **Etiquetes de projectes, a revisar:** `terraifoc.cat` (repositori públic i enllaçat, hauria de ser privat?), `goatcounter-dashboard` sense `LICENSE`, Gestor d'hores sense etiqueta, Nau Bostik passarà de WordPress a HugoServer.
+- **Cuida:** la plantilla de codi és privada fins que es refaci amb dades d’exemple; fins llavors l’enllaç al repositori de la fitxa no funciona.
+- **Presentar els projectes** (gener a abril): pla i textos a `privat/docs/pla-presentacio-2027.md`.
+- **Guies a la portada:** en surten les tres més recents; comprovar-ho en publicar-ne de noves.
 
 ### Tècnics
 - `votacio-public`: captura per a `image:` (l'app és oberta des de l'1/12).

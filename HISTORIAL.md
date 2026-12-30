@@ -2544,3 +2544,16 @@ servei de tercers ni galetes.
 - Regla nova: **les captures de `/projectes/` porten filet** i els destacats es governen amb `featured` + `weight`.
 - Desplegat a producció (486c082). Ordre en viu: Envelat, Guies de Barcelona, Nau Bostik, Forcats, Rellotge-laboratori…
 - A la mateixa sessió, i fora d'aquest repo: construcció del **tema públic de WordPress «Edicions»** i del plugin **edicions-core** a partir del tema de 112books.eu. Document de treball i estat a `Obsidian/112books.eu/docs/2026-12-29-publicar-el-tema-a-wordpress-org.md`.
+
+## 64. Historial de tasques — 2026-12-30
+
+- **Envelat:** fitxa ampliada (preguntes freqüents, «fàcil o a mida», «per què l'he fet»), presentació en CA i EN.
+- **Guia d'opinió** «La memòria anual es fa quasi sola…», signada, amb pluja de Matrix (`partials/firma-autor.html`), icones dels mòduls (`shortcodes/moduls-envelat.html`) i fil d'Ariadna a totes les guies.
+- **Portada:** bloc «Guies i opinió» i un testimoni a l'atzar (`js/testimonis.js`).
+- **Pre-footer** comú a fitxes, serveis i guies: un sol bloc, targetes i botó amb icona (`partials/cta-contacte.html`).
+- **Nau Bostik:** contacte, cerca, icones, període 2020-2027, captura de la v3 i passador (`shortcodes/carrusel.html`).
+- **Qui som:** trajectòria reordenada en productes, webs a mida i migracions.
+- **Llicències:** camp `llicencia` a les fitxes, pàgina `/llicencies/` i fitxers `LICENSE` als repositoris que no en tenien.
+- **Cuida:** AGPL-3.0 i nota en memòria a la fitxa.
+- **Estadístiques:** observacions amb el període explícit i error que no culpa el servidor.
+- **Menú:** ja no talla noms amb la capçalera petita.
