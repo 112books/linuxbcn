@@ -160,8 +160,8 @@ document.getElementById('btn-refresh').addEventListener('click', async () => {
     await loadCache();
   } catch (e) {
     setBanner('error',
-      'Error actualitzant les dades: ' + esc(e.message) +
-      '. Comprova que el servidor té PHP i permisos d\'escriptura a /admin/.'
+      'No s\'han pogut llegir dades noves: ' + esc(e.message) +
+      '. Si parla de connexió, sol ser GoatCounter; torneu-ho a provar més tard.'
     );
   } finally {
     btnLabel.textContent = 'actualitzar';
@@ -823,11 +823,11 @@ function renderTemporalInsight(data) {
   const today = isoToday();
 
   // Tendència: últimes 2 setmanes vs les 2 anteriors
-  const s14 = sumDays(hbd, daysAgo(14), today);
+  const s14 = sumDays(hbd, daysAgo(14), daysAgo(1)); // 14 dies sencers, sense avui
   const s28  = sumDays(hbd, daysAgo(28), daysAgo(15));
   if (s28 > 0) {
     const delta = Math.round((s14 - s28) / s28 * 100);
-    if (delta > 10)       lines.push(`Les visites han <em>crescut un ${delta}%</em> en les últimes 2 setmanes respecte a les anteriors.`);
+    if (delta > 10)       lines.push(`Les visites han <em>crescut un ${delta}%</em> en les últimes 2 setmanes respecte a les 2 anteriors.`);
     else if (delta < -10) lines.push(`Les visites han <em>baixat un ${Math.abs(delta)}%</em> en les últimes 2 setmanes respecte a les anteriors.`);
     else                  lines.push(`El trànsit s'ha mantingut estable (±${Math.abs(delta)}%) en les últimes 4 setmanes.`);
   }
@@ -835,7 +835,7 @@ function renderTemporalInsight(data) {
   // Pic de visites
   const max = hbd.reduce((a, b) => a.count > b.count ? a : b, { count: 0 });
   if (max.count > 0) {
-    lines.push(`El pic va ser <em>${fmtDateShort(max.date)}</em> amb <em>${fmt(max.count)} visites</em>.`);
+    lines.push(`El dia amb més visites de tot el període va ser el <em>${fmtDateShort(max.date)}</em>: <em>${fmt(max.count)}</em>.`);
   }
 
   // Dia de la setmana més actiu
@@ -846,8 +846,9 @@ function renderTemporalInsight(data) {
   if (byDow[maxDow] > 0) lines.push(`El <em>${dowNames[maxDow]}</em> és el dia amb més trànsit habitualment.`);
 
   // Dies sense visites
-  const daysNoVisit = hbd.filter(d => d.count === 0).length;
-  if (daysNoVisit > 0) lines.push(`${daysNoVisit} dies sense cap visita registrada — normal en un lloc en creixement.`);
+  const closed = hbd.filter(d => d.date < today);
+  const daysNoVisit = closed.filter(d => d.count === 0).length;
+  if (daysNoVisit > 0) lines.push(`De tot el període (${closed.length} dies), ${daysNoVisit} no tenen cap visita registrada.`);
 
   ins.style.display = lines.length ? 'block' : 'none';
   body.innerHTML = lines.map(l => `<div>— ${l}</div>`).join('');
