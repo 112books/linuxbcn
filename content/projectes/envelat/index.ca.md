@@ -45,22 +45,22 @@ La feina de l'equip, que el públic no veu:
 - **Tasques** per departament, amb persona, dia i hora.
 - **El dia de l'acte** al telèfon: arribades, horaris, contactes, comptadors, incidències i tancament.
 - **Enllaç privat per a qui organitza**, amb documents i horaris.
+- **Difusió acte per acte:** el material es demana marcant caselles, amb mides i formats, i es veu què ha arribat i
+  què s'ha publicat.
+- **Serveis, material i préstecs:** serveis propis o de proveïdors, inventari, packs, préstecs a l'equip i un
+  pressupost que avisa si dos actes demanen més del que hi ha.
+- **Organitzacions, proveïdors i equip**, amb els contactes a mà per no tornar-los a escriure.
+- **Formulari de propostes** per al web, complet o en versió curta, amb preguntes pròpies.
 
 ## Memòries, professional
 
 Informes per mes, trimestre, any o curs, comparant amb el període anterior, en PDF i CSV, i ajuda per justificar
 subvencions. És de pagament: [condicions i comanda](/comanda-envelat/).
 
-## Properament
+Un tauler que s'explica sol recull l'assistència, l'ocupació de les sales, els horaris, l'equilibri de l'oferta
+artística, el que s'inverteix en cultura i qui ho paga, les valoracions i la memòria pas a pas.
 
-La versió nova ja funciona en proves i encara no es pot descarregar:
-
-- **Un tauler que s'explica sol:** assistència, ocupació de sales, horaris, equilibri de l'oferta artística, què
-  s'inverteix en cultura i qui ho paga, i la memòria pas a pas.
-- **El material de difusió marcant caselles**, amb mides, orientació i formats, i la petició enviada per correu.
-- **Totes les pantalles amb el mateix aire**, amb els ajustos dividits en apartats.
-
-![El tauler nou d'Envelat, amb dades inventades](envelat-tauler.jpg)
+![El tauler d'Envelat Memòries, amb dades inventades](envelat-tauler.jpg)
 
 [Vegeu-ne les captures a la documentació](https://envelat.linuxbcn.com/documentacio/#memories).
 

@@ -45,22 +45,22 @@ The team's work, which the public never sees:
 - **Tasks** by department, with a person, a day and a time.
 - **The event day** on the phone: arrivals, timetable, contacts, counters, incidents and closing.
 - **A private link for the organiser**, with documents and timetable.
+- **Promotion event by event:** ask for material by ticking boxes, with sizes and formats, and see what has arrived
+  and what has been published.
+- **Services, equipment and loans:** your own or suppliers' services, inventory, packs, loans to the team and a
+  budget that warns when two events ask for more than there is.
+- **Organisations, suppliers and team**, with contacts at hand so nobody types them twice.
+- **A proposal form** for the website, full or short, with your own questions.
 
 ## Reports, professional
 
 Reports by month, quarter, year or school year, compared with the previous period, as PDF and CSV, and help with
 grant justification. It is paid: [terms and order](/comanda-envelat/).
 
-## Coming soon
+A dashboard that explains itself brings together attendance, use of the rooms, times, balance of the artistic offer,
+what is invested in culture and who pays it, ratings and the report step by step.
 
-The new version already works in testing and cannot be downloaded yet:
-
-- **A dashboard that explains itself:** attendance, use of the rooms, times, balance of the artistic offer, what is
-  invested in culture and who pays it, and the report step by step.
-- **Promotion material by ticking boxes**, with sizes, orientation and formats, and the request sent by email.
-- **One look for every screen**, with settings split into sections.
-
-![The new Envelat dashboard, with made-up data](envelat-dashboard.jpg)
+![The Envelat Reports dashboard, with made-up data](envelat-dashboard.jpg)
 
 [See the screenshots in the documentation](https://envelat.linuxbcn.com/en/documentation/#memories).
 
