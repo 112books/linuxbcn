@@ -8,7 +8,7 @@ featured: true
 en_desenvolupament: true
 year: 2026
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-31"
 client: "LinuxBCN"
 sector: "cultura"
 schema_type: "software"
@@ -50,6 +50,19 @@ The team's work, which the public never sees:
 
 Reports by month, quarter, year or school year, compared with the previous period, as PDF and CSV, and help with
 grant justification. It is paid: [terms and order](/comanda-envelat/).
+
+## Coming soon
+
+The new version already works in testing and cannot be downloaded yet:
+
+- **A dashboard that explains itself:** attendance, use of the rooms, times, balance of the artistic offer, what is
+  invested in culture and who pays it, and the report step by step.
+- **Promotion material by ticking boxes**, with sizes, orientation and formats, and the request sent by email.
+- **One look for every screen**, with settings split into sections.
+
+![The new Envelat dashboard, with made-up data](envelat-dashboard.jpg)
+
+[See the screenshots in the documentation](https://envelat.linuxbcn.com/en/documentation/#memories).
 
 ## Easy, or made to measure
 

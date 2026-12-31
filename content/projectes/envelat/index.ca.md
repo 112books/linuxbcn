@@ -8,7 +8,7 @@ featured: true
 en_desenvolupament: true
 year: 2026
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-31"
 client: "LinuxBCN"
 sector: "cultura"
 schema_type: "software"
@@ -50,6 +50,19 @@ La feina de l'equip, que el públic no veu:
 
 Informes per mes, trimestre, any o curs, comparant amb el període anterior, en PDF i CSV, i ajuda per justificar
 subvencions. És de pagament: [condicions i comanda](/comanda-envelat/).
+
+## Properament
+
+La versió nova ja funciona en proves i encara no es pot descarregar:
+
+- **Un tauler que s'explica sol:** assistència, ocupació de sales, horaris, equilibri de l'oferta artística, què
+  s'inverteix en cultura i qui ho paga, i la memòria pas a pas.
+- **El material de difusió marcant caselles**, amb mides, orientació i formats, i la petició enviada per correu.
+- **Totes les pantalles amb el mateix aire**, amb els ajustos dividits en apartats.
+
+![El tauler nou d'Envelat, amb dades inventades](envelat-tauler.jpg)
+
+[Vegeu-ne les captures a la documentació](https://envelat.linuxbcn.com/documentacio/#memories).
 
 ## Fàcil, o a mida
 
