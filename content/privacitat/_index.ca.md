@@ -41,6 +41,12 @@ No disposem de delegat de protecció de dades (DPO) perquè no hi estem obligats
 ### 4. Allotjament i correu
 - El servei d'allotjament i de correu electrònic el presta **LinuxBCN**. La infraestructura física s'ubica en centres de dades dins de l'Espai Econòmic Europeu. El proveïdor tecnològic subjacent és **Dinahosting S.L.** (CIF B-15805419, Santiago de Compostel·la, Espanya), que actua com a encarregat del tractament.
 
+### 5. Actualitzacions dels connectors de pagament
+- **Dades:** quan un web amb una llicència d'Envelat Memòries comprova si hi ha una versió nova, envia la clau de llicència (que conté el nom de l'entitat i els seus dominis) i el domini del web. No s'envia cap dada de les persones que hi treballen o el visiten.
+- **Finalitat i base legal:** lliurar les actualitzacions contractades (execució del contracte, article 6.1.b del RGPD).
+- **Conservació:** el servei d'actualitzacions no desa res: comprova la clau i respon. El servidor manté els registres tècnics habituals d'accés.
+- **Destinataris:** cap.
+
 **No hi ha transferències internacionals de dades fora de l'Espai Econòmic Europeu.**
 
 ---
@@ -78,4 +84,4 @@ Aquest web no s'adreça a menors de 14 anys i no recollim conscientment dades se
 
 Si modifiquem aquesta política, ho indicarem en aquesta mateixa pàgina amb la data d'actualització. La versió vigent és la publicada en aquesta URL.
 
-Darrera actualització: setembre de 2026
+Darrera actualització: desembre de 2026

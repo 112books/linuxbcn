@@ -41,6 +41,12 @@ We do not have a Data Protection Officer (DPO) because we are not required to ap
 ### 4. Hosting and email
 - The hosting and email service is provided by **LinuxBCN**. The physical infrastructure is located in data centres within the European Economic Area. The underlying technology provider is **Dinahosting S.L.** (Tax ID B-15805419, Santiago de Compostela, Spain), acting as data processor.
 
+### 5. Updates of paid plugins
+- **Data:** when a website with an Envelat Reports licence checks for a new version, it sends the licence key (which holds the organisation name and its domains) and the website domain. No data about the people who work there or visit it is sent.
+- **Purpose and legal basis:** delivering the updates you bought (performance of a contract, Article 6(1)(b) GDPR).
+- **Retention:** the update service stores nothing: it checks the key and answers. The server keeps the usual technical access logs.
+- **Recipients:** none.
+
 **There are no international data transfers outside the European Economic Area.**
 
 ---
@@ -78,4 +84,4 @@ This website is not aimed at minors under 14 and we do not knowingly collect the
 
 If we change this policy, we will note it on this page together with the update date. The version in force is the one published at this URL.
 
-Last updated: September 2026
+Last updated: December 2026
