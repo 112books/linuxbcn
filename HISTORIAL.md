@@ -2579,3 +2579,10 @@ servei de tercers ni galetes.
 ## 68. Límit d'anàlisis: dues sortides — 2027-01-01
 
 - Quan el test respon 429 (límit per hora, mensual o diari), surt «Vols continuar?» amb el formulari d'auditoria (web ja escrit) i la fitxa de `far`.
+
+## 69. Privacitat, galetes i xifra de la portada — 2027-01-01
+
+- Privacitat (CA i EN): apartat del test gratuït (IP només com a resum, 30 dies) i adreça del web al formulari. Galetes: `localStorage` de l'avís i `sessionStorage` del web analitzat.
+- Portada: «100% programari lliure» substituït per «0 galetes de seguiment» (far és comercial).
+- Al servidor, `far servei` actualitzat: esborra anàlisis i comptadors passats 30 dies.
+- Textos sense revisió legal.

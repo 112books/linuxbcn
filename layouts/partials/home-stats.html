@@ -9,7 +9,7 @@
 {{- $total := len $projects -}}
 {{- $years := sub now.Year 1999 -}}
 {{- $clientsFloor := 150 -}}
-{{- $free := 100 -}}
+{{- $trackers := 0 -}}
 {{- $web := 0 -}}
 {{- $apps := 0 -}}
 {{- range $projects -}}
@@ -46,7 +46,7 @@
   </li>
   <li class="home-stat">
     <svg class="home-stat__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4"/><path d="m15 8 4 4-4 4"/></svg>
-    <span class="home-stat__value"><span class="home-stat__num" data-count-to="{{ $free }}">{{ $free }}</span><span class="home-stat__suffix" aria-hidden="true">%</span></span>
-    <span class="home-stat__label">{{ i18n "home_stat_free" | default "programari lliure" }}</span>
+    <span class="home-stat__num" data-count-to="{{ $trackers }}">{{ $trackers }}</span>
+    <span class="home-stat__label">{{ i18n "home_stat_trackers" | default "galetes de seguiment" }}</span>
   </li>
 </ul>

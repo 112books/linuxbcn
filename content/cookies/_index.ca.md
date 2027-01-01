@@ -20,6 +20,17 @@ Utilitzem un comptador propi i **GoatCounter**, que **no instal·la cookies** i 
 
 ---
 
+## Què desa el navegador (no són cookies)
+
+Dues dades queden només al teu navegador i no s'envien soles enlloc:
+
+- **Avís tancat:** si tanques l'avís del test gratuït, hi desem la data per no tornar-te'l a ensenyar en 30 dies (`localStorage`).
+- **Web analitzat:** després del test, l'adreça i la nota es guarden mentre la pestanya és oberta, per omplir el formulari si demanes l'auditoria (`sessionStorage`).
+
+Les pots esborrar des del navegador quan vulguis.
+
+---
+
 ## Cookies que NO utilitzem
 
 - Google Analytics
@@ -46,4 +57,4 @@ Pots configurar el navegador per bloquejar o eliminar cookies en qualsevol momen
 
 Per a qualsevol dubte sobre aquesta política, escriu-nos a {{< email >}} o consulta la [Política de privacitat](https://linuxbcn.com/ca/privacitat/).
 
-Darrera actualització: setembre de 2026
+Darrera actualització: gener de 2027

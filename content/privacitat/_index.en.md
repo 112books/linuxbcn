@@ -20,7 +20,7 @@ We do not have a Data Protection Officer (DPO) because we are not required to ap
 ## What data we process and why
 
 ### 1. Contact form
-- **Data:** name, email address, project type, interests and the content of your message.
+- **Data:** name, email address, project type, interests, the content of your message and, if you request an audit, the website address.
 - **Purpose:** to reply to your enquiry and, where relevant, to consider a possible collaboration.
 - **Legal basis:** your consent (Article 6(1)(a) GDPR), which you may withdraw at any time.
 - **Retention:** as long as needed to handle the enquiry and, if there is no further relationship, a maximum of **12 months**. It is then deleted.
@@ -48,6 +48,13 @@ We do not have a Data Protection Officer (DPO) because we are not required to ap
 - **Recipients:** none.
 
 **There are no international data transfers outside the European Economic Area.**
+
+### 6. Free website check
+- **Data:** your IP address, the address of the website you ask us to analyse and the result of the analysis.
+- **Purpose:** running the analysis, limiting the number of checks per visitor and protecting the service from abuse.
+- **Legal basis:** legitimate interest (Article 6(1)(f) GDPR) in offering the check without it being abused.
+- **Retention:** the IP is not stored in full, only a keyed hash, for **30 days**. The domain and the result are kept for **30 days** at most.
+- **Recipients:** none. The analysis runs on our server and only reads public pages.
 
 ---
 
@@ -84,4 +91,4 @@ This website is not aimed at minors under 14 and we do not knowingly collect the
 
 If we change this policy, we will note it on this page together with the update date. The version in force is the one published at this URL.
 
-Last updated: December 2026
+Last updated: January 2027

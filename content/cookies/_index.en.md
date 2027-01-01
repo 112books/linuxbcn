@@ -20,6 +20,17 @@ We use a first-party counter and **GoatCounter**, which **sets no cookies** and 
 
 ---
 
+## What your browser stores (these are not cookies)
+
+Two pieces of data stay in your browser only and are not sent anywhere by themselves:
+
+- **Dismissed notice:** if you close the free check notice, we store the date so it is not shown again for 30 days (`localStorage`).
+- **Checked website:** after the check, the address and score are kept while the tab is open, to fill in the form if you request an audit (`sessionStorage`).
+
+You can delete them from your browser at any time.
+
+---
+
 ## Cookies we do NOT use
 
 - Google Analytics
@@ -46,4 +57,4 @@ You can configure your browser to block or delete cookies at any time. Since we 
 
 If you have any questions about this policy, write to {{< email >}} or see our [Privacy policy](https://linuxbcn.com/en/privacitat/).
 
-Last updated: September 2026
+Last updated: January 2027

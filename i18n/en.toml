@@ -91,8 +91,8 @@ other = "documented cases"
 [home_stat_clients]
 other = "clients and jobs"
 
-[home_stat_free]
-other = "free software"
+[home_stat_trackers]
+other = "tracking cookies"
 
 [home_stat_web]
 other = "web projects"

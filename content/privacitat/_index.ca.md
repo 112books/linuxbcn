@@ -20,7 +20,7 @@ No disposem de delegat de protecció de dades (DPO) perquè no hi estem obligats
 ## Quines dades tractem i per a què
 
 ### 1. Formulari de contacte
-- **Dades:** nom, adreça de correu electrònic, tipus de projecte, interessos i contingut del missatge.
+- **Dades:** nom, adreça de correu electrònic, tipus de projecte, interessos, contingut del missatge i, si demanes una auditoria, l'adreça del web.
 - **Finalitat:** respondre la teva consulta i, si escau, valorar una possible col·laboració.
 - **Base legal:** el teu consentiment (article 6.1.a del RGPD), que pots retirar en qualsevol moment.
 - **Conservació:** el temps necessari per atendre la consulta i, si no hi ha cap relació posterior, un màxim de **12 mesos**. Després s'elimina.
@@ -46,6 +46,13 @@ No disposem de delegat de protecció de dades (DPO) perquè no hi estem obligats
 - **Finalitat i base legal:** lliurar les actualitzacions contractades (execució del contracte, article 6.1.b del RGPD).
 - **Conservació:** el servei d'actualitzacions no desa res: comprova la clau i respon. El servidor manté els registres tècnics habituals d'accés.
 - **Destinataris:** cap.
+
+### 6. Test gratuït del web
+- **Dades:** l'adreça IP, l'adreça del web que demanes analitzar i el resultat de l'anàlisi.
+- **Finalitat:** fer l'anàlisi, limitar el nombre de proves per visitant i protegir el servei d'abusos.
+- **Base legal:** interès legítim (article 6.1.f del RGPD) a oferir el test sense que se n'abusi.
+- **Conservació:** la IP no es desa sencera, només un resum calculat amb una clau del servidor, durant **30 dies**. El domini i el resultat es conserven com a màxim **30 dies**.
+- **Destinataris:** cap. L'anàlisi es fa al nostre servidor i només mira pàgines públiques.
 
 **No hi ha transferències internacionals de dades fora de l'Espai Econòmic Europeu.**
 
@@ -84,4 +91,4 @@ Aquest web no s'adreça a menors de 14 anys i no recollim conscientment dades se
 
 Si modifiquem aquesta política, ho indicarem en aquesta mateixa pàgina amb la data d'actualització. La versió vigent és la publicada en aquesta URL.
 
-Darrera actualització: desembre de 2026
+Darrera actualització: gener de 2027
