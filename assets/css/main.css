@@ -3098,3 +3098,23 @@ a.lbcn-servei-title:focus-visible {
   .nav-link, .site-header.is-scrolled .nav-link { padding-left: .4rem; padding-right: .4rem; font-size: .74rem; letter-spacing: 0; }
   .site-header.is-scrolled .header-nav-inner { padding-left: .75rem; }
 }
+
+/* =====================
+   ANALITZA — tast gratuït del web
+   ===================== */
+.lbcn-analitza__form { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0 0.8rem; }
+.lbcn-analitza__form input[type="text"] { flex: 1; min-width: 14rem; font: inherit; padding: 0.6rem 0.8rem; border: 1px solid var(--field-border); }
+.lbcn-analitza__form button { font: 500 0.95rem var(--sans); background: #ff7a00; color: var(--ink); border: 2px solid #ff7a00; padding: 0.6rem 1.3rem; cursor: pointer; }
+.lbcn-analitza__form button:disabled { opacity: 0.5; cursor: wait; }
+.lbcn-analitza__trampa { position: absolute; left: -9999px; }
+.lbcn-analitza__nota { font-size: 0.78rem; color: var(--ink3); }
+.lbcn-analitza__estat { font-family: var(--mono); font-size: 0.85rem; margin-top: 1rem; }
+.lbcn-analitza__total { font-family: var(--mono); font-size: 5rem; line-height: 1; color: var(--ink-head); margin: 1rem 0 0.4rem; }
+.lbcn-analitza__total sup { font-size: 1.1rem; }
+.lbcn-analitza__arees { list-style: none; padding: 0; }
+.lbcn-analitza__arees > li { padding: 1rem 0; border-bottom: 1px solid var(--border); margin: 0; }
+.lbcn-analitza__cap { display: flex; justify-content: space-between; gap: 1rem; font: 700 1.1rem var(--display); color: var(--ink-head); }
+.lbcn-analitza__cap b { font: 400 1.2rem var(--mono); }
+.lbcn-analitza__barra { display: block; width: 100%; height: 4px; margin: 0.4rem 0; fill: #fbe3d2; }
+.lbcn-analitza__barra rect:last-child { fill: #ff7a00; }
+.lbcn-analitza__arees ul { font-size: 0.9rem; margin: 0.4rem 0 0; }

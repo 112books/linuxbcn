@@ -1,0 +1,41 @@
+{{ define "main" }}
+{{ $en := eq .Site.Language.Lang "en" }}
+<article class="lbcn-analitza">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
+  </header>
+
+  <div class="content">{{ partial "content.html" . }}</div>
+
+  <form class="lbcn-analitza__form" id="analitza-form" novalidate>
+    <label class="visually-hidden" for="analitza-url">{{ cond $en "Website address" "Adreça del web" }}</label>
+    <input type="text" id="analitza-url" inputmode="url" autocomplete="url" maxlength="200" required
+           placeholder="{{ cond $en "Enter the URL of the website to check" "Introdueix la URL del web a analitzar" }}">
+    <p class="lbcn-analitza__trampa" aria-hidden="true"><label>Web<input type="text" name="web" tabindex="-1" autocomplete="off"></label></p>
+    <button type="submit">{{ cond $en "Check my website" "Analitza el meu web" }}</button>
+  </form>
+  <noscript><p>{{ cond $en "This tool needs JavaScript." "Aquesta eina necessita JavaScript." }}</p></noscript>
+  <p class="lbcn-analitza__nota">{{ if $en }}Free, up to 3 checks per visitor. We only look at public pages. We use your IP address, stored only as a hash for 30 days, to count those checks. <a href="{{ "/privacitat/" | relLangURL }}">Privacy</a>.{{ else }}Gratuït, fins a 3 anàlisis per visitant. Només mirem pàgines públiques. Fem servir la teva adreça IP, desada només com a resum durant 30 dies, per comptar aquestes anàlisis. <a href="{{ "/privacitat/" | relLangURL }}">Privacitat</a>.{{ end }}</p>
+
+  <p class="lbcn-analitza__estat" id="analitza-estat" role="status"></p>
+
+  <section class="lbcn-analitza__resultat" id="analitza-resultat" hidden>
+    <h2 id="analitza-titol"></h2>
+    <p class="lbcn-analitza__total"><span id="analitza-total"></span><sup>/100</sup></p>
+    <p class="lbcn-analitza__nota" id="analitza-pagines"></p>
+    <ul class="lbcn-analitza__arees" id="analitza-arees"></ul>
+
+    <div class="lbcn-cta">
+      <h2>{{ cond $en "This is only a taster" "Això és només un tast" }}</h2>
+      <p>{{ if $en }}We have not checked accessibility, real speed, or what loads before the cookie banner is accepted. These are often the most important problems. The data protection score says what was detected; it does not certify legal compliance.{{ else }}No hem mirat l'accessibilitat, la velocitat real ni què es carrega abans d'acceptar el bàner de galetes. Són sovint els problemes més importants. La part de protecció de dades diu què s'ha detectat; no certifica el compliment legal.{{ end }}</p>
+    </div>
+    <div class="lbcn-cta">
+      <h2>{{ cond $en "Want the full audit?" "Vols l'anàlisi completa?" }}</h2>
+      <p>{{ if $en }}We do the whole audit and, if you wish, we fix it. Write to us and we will send you a written proposal.{{ else }}Et fem l'auditoria sencera i, si vols, ho arreglem. Escriu-nos i et passem una proposta per escrit.{{ end }}</p>
+      <p class="cta-line"><a href="{{ "/contacte/" | relLangURL }}">→ {{ cond $en "Write to us" "Escriu-nos" }}</a></p>
+    </div>
+  </section>
+</article>
+<script src="{{ "js/analitza.js" | relURL }}?v={{ (os.Stat "static/js/analitza.js").ModTime.Unix }}" defer></script>
+{{ end }}
