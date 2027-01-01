@@ -2575,3 +2575,7 @@ servei de tercers ni galetes.
 ## 67. Demanar l'auditoria des del test — 2027-01-01
 
 - «Demana l'auditoria completa» porta a `/contacte/#auditoria`: mateix formulari i mateix `enviar.php`, sense el pas de perfil, amb el web analitzat ja escrit (`sessionStorage`, no per l'URL) i tipus `auditoria`.
+
+## 68. Límit d'anàlisis: dues sortides — 2027-01-01
+
+- Quan el test respon 429 (límit per hora, mensual o diari), surt «Vols continuar?» amb el formulari d'auditoria (web ja escrit) i la fitxa de `far`.

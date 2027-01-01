@@ -3128,3 +3128,4 @@ a.lbcn-servei-title:focus-visible {
 .lbcn-promo__boto { display: inline-block; background: #ff7a00; color: #111; padding: .55rem 1.1rem; font-weight: 600; text-decoration: none; }
 .lbcn-promo p.lbcn-promo__far { margin: .8rem 0 0; font-size: .85rem; color: #555; }
 @media (max-width: 768px) { .lbcn-promo { bottom: 5.75rem; } }
+.lbcn-cta[hidden] { display: none; }

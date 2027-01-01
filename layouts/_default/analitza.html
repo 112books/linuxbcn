@@ -20,6 +20,13 @@
 
   <p class="lbcn-analitza__estat" id="analitza-estat" role="status"></p>
 
+  <div class="lbcn-cta" id="analitza-limit" hidden>
+    <h2>{{ cond $en "Would you like to go on?" "Vols continuar?" }}</h2>
+    <p>{{ cond $en "We can do the full analysis for you, or you can get far, our app for Mac and Linux." "Et podem fer l’anàlisi completa, o pots tenir far, la nostra aplicació per a Mac i Linux." }}</p>
+    <p class="cta-line"><a href="{{ "/contacte/" | relLangURL }}#auditoria">→ {{ cond $en "Request an analysis or a quote" "Demana l’anàlisi o un pressupost" }}</a></p>
+    <p class="cta-line"><a href="{{ "/projectes/far/" | relLangURL }}">→ {{ cond $en "Discover far" "Coneix far" }}</a></p>
+  </div>
+
   <section class="lbcn-analitza__resultat" id="analitza-resultat" hidden>
     <h2 id="analitza-titol"></h2>
     <p class="lbcn-analitza__total"><span id="analitza-total"></span><sup>/100</sup></p>

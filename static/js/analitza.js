@@ -44,7 +44,7 @@
     var resposta = await fetch(API + cami, dades
       ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(dades) }
       : { cache: "no-store" });
-    return { ok: resposta.ok, dades: await resposta.json() };
+    return { ok: resposta.ok, codi: resposta.status, dades: await resposta.json() };
   }
 
   function element(etiqueta, classe, text) {
@@ -103,12 +103,15 @@
     resultat.scrollIntoView({ block: "start" });
   }
 
+  var limit = document.getElementById("analitza-limit");
+
   form.addEventListener("submit", async function (ev) {
     ev.preventDefault();
     var url = document.getElementById("analitza-url").value.trim();
     if (!url) { estat.textContent = T.buit; return; }
     boto.disabled = true;
     resultat.hidden = true;
+    limit.hidden = true;
     estat.textContent = T.espera;
     try {
       var inici = Date.now();
@@ -116,7 +119,14 @@
       var nonce = await resol(repte.dades.repte, repte.dades.bits);
       await dorm(Math.max(0, 3300 - (Date.now() - inici)));
       var encarrec = await demana("/analisi", { url: url, repte: repte.dades.repte, nonce: nonce, web: form.elements.web.value });
-      if (!encarrec.ok) { estat.textContent = encarrec.dades.error; return; }
+      if (!encarrec.ok) {
+        estat.textContent = encarrec.dades.error;
+        if (encarrec.codi === 429) {  // límit: que pugui demanar-nos-ho, amb el web ja escrit
+          try { sessionStorage.setItem("tast", JSON.stringify({ url: url })); } catch (e) {}
+          limit.hidden = false;
+        }
+        return;
+      }
       estat.textContent = T.corre;
       for (var i = 0; i < 100; i++) {
         var x = (await demana("/analisi/" + encodeURIComponent(encarrec.dades.id))).dades;
