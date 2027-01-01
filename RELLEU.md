@@ -1,7 +1,7 @@
 # RELLEU — on som i què toca ara
 
 > Fitxer curt de traspàs entre sessions i agents. **Màxim 120 línies.**
-> Última actualització: **2026-12-30**.
+> Última actualització: **2027-01-01**.
 >
 > **En acabar una sessió:** actualitza aquí l'estat i els pendents (esborra els que estiguin fets) i escriu el relat al final de [`HISTORIAL.md`](HISTORIAL.md).
 
@@ -15,14 +15,16 @@
 
 | Què | Estat |
 |---|---|
-| Producció | Desplegada el 2026-12-30 (guia d’opinió, llicències, pre-footer, menú, Nau Bostik, Qui som) |
+| Producció | Desplegada el 2027-01-01 (test gratuït, fitxa de far, avís, formulari d’auditoria, privacitat i galetes) |
 | Staging | `gh-pages` del 2026-12-13: endarrerit respecte de producció |
-| Contingut | 40 fitxes de projecte amb llicència on en tenen, pàgina `/llicencies/` i 6 guies (CA + EN) |
+| Contingut | 41 fitxes de projecte, `/serveis/analitza/`, `/llicencies/` i 6 guies (CA + EN) |
 | Pla SEO | Fases 0–4 fetes. Fase 5: falta la revisió de Search Console |
 
 ## 3. Pendents
 
 ### Només Joan
+- **Test i far (01/01):** provar «Demana l'auditoria completa» amb un enviament real; revisió legal dels textos nous de privacitat i galetes.
+- **Test:** el motor és al servidor (`~/far-servei`), del repo privat `far`; vegeu el seu `RELLEU.md`.
 - **Instagram:** publicar l'anunci de les Guies de Barcelona (text i captures a Telegram).
 - **Search Console:** exportar des de la propietat de prefix d'URL i revisar les consultes en posició 5–20 (els canvis són del 27/11).
 - **Google Business Profile:** crear la fitxa (el pas amb més impacte en SEO local).
