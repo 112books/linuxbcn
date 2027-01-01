@@ -2557,3 +2557,10 @@ servei de tercers ni galetes.
 - **Cuida:** AGPL-3.0 i nota en memòria a la fitxa.
 - **Estadístiques:** observacions amb el període explícit i error que no culpa el servidor.
 - **Menú:** ja no talla noms amb la capçalera petita.
+
+## 65. Tast gratuït del web — 2027-01-01
+
+- Pàgina nova `/serveis/analitza/` (CA i EN), maqueta aprovada per Joan, amb enllaç a `/serveis/` sota «Auditoria i compliment RGPD».
+- El motor és `far` (repo privat) i corre al VPS de producció a `~/far-servei`, sense root: port intern 8310, vigilant al `cron`. `static/analitza-api/.htaccess` li fa de proxy.
+- Sense navegador: SEO, GEO, seguretat i protecció de dades. 3 anàlisis per visitant cada 30 dies, amb prova anti-robots. Mai dona solucions.
+- Pendent: formulari de correu (SMTP i textos legals) i recollir el tractament de la IP a la política de privacitat.
