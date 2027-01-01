@@ -68,3 +68,5 @@ No cal saber res de tecnologia. El dashboard d'administració és tan senzill co
 {{< gallery "ressona.eu-02.png" "ressona.eu-03.png" "ressona.eu-04.png" "ressona.eu-05.png" "ressona.eu-06.png" "ressona.eu-07.png" >}}
 
 → [ressona.eu](https://ressona.eu)
+
+Projecte relacionat: [El mapa de Ressona](/projectes/ressona-mapa/), què sona a Catalunya.

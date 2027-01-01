@@ -68,3 +68,5 @@ No technical knowledge required. The admin dashboard is as simple as a social me
 {{< gallery "ressona.eu-02.png" "ressona.eu-03.png" "ressona.eu-04.png" "ressona.eu-05.png" "ressona.eu-06.png" "ressona.eu-07.png" >}}
 
 → [ressona.eu](https://ressona.eu)
+
+Related project: [The Ressona map](/en/projectes/ressona-map/), what is playing in Catalonia.

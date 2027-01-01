@@ -62,6 +62,7 @@ Cada projecte té versió en anglès sota /en/projectes/ amb el mateix slug.
 - [Envelat](https://linuxbcn.com/ca/projectes/envelat/): Programació i gestió d'esdeveniments d'un o diversos espais sobre WordPress: agenda pública, propostes, sales, tasques, difusió i informes.
 - [LinuxBCN Analytics for GoatCounter](https://linuxbcn.com/ca/projectes/linuxbcn-analytics-for-goatcounter/): Plugin de WordPress de codi obert per integrar GoatCounter: analítica sense cookies amb panell al tauler d'administració.
 - [Ressona](https://linuxbcn.com/ca/projectes/ressona/): Plataforma d'identitat digital per a artistes: web, press kit i comunicació. Hugo, multilingüe, galeria integrada.
+- [El mapa de Ressona](https://linuxbcn.com/ca/projectes/ressona-mapa/): Mapa dels concerts dels propers mesos a Catalunya amb dades obertes. Python, Leaflet i OpenStreetMap.
 - [Cuida](https://linuxbcn.com/ca/projectes/cuida/): App de coordinació familiar per a malalts a casa. React, backend distribuït, WCAG AA.
 - [Pocallum — presència digital renovada](https://linuxbcn.com/ca/projectes/pocallum-estatic/): Migració de WordPress a Hugo per a una agència de fotografia cultural: zero dependències i càrrega instantània.
 - [GoatCounter Dashboard](https://linuxbcn.com/ca/projectes/goatcounter-dashboard/): Panell d'analítica self-hosted sense cookies, construït sobre l'API de GoatCounter.

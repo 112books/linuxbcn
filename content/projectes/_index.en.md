@@ -34,6 +34,7 @@ draft: false
 → [40 Years of Blues in Barcelona](/projectes/40anysblues/) — photographic and biographical archive of Barcelona's blues scene (148 musicians, 3 languages, Hugo + GitHub Pages)
 → [Taro Photo App](/projectes/taro-photo-app/) — website, CMS and voting for photography collectives (AGPL-3.0)
 → [Ressona](/projectes/ressona/) — digital identity platform for artists
+→ [The Ressona map](/en/projectes/ressona-map/) — upcoming concerts in Catalonia from open data
 → [MalditasMaquinas.com](/projectes/malditasmaquinas/) — on-demand technical consultancy
 → [112 Revelats](/projectes/112revelats/) — analogue photography, lightweight site on GitHub Pages
 → [Positivador WebApp](/projectes/app-positivador/) — tool for analogue photography
