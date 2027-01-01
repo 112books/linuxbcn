@@ -194,6 +194,14 @@
       clearError(email, 'email-error');
     }
 
+    const webCamp = document.getElementById('web_auditar');
+    if (selectedTipus === 'auditoria' && !webCamp.value.trim()) {
+      setError(webCamp, 'web_auditar-error', isCA ? "Escriu l'adreça del web." : 'Please enter the website address.');
+      firstInvalid = firstInvalid || webCamp;
+    } else {
+      clearError(webCamp, 'web_auditar-error');
+    }
+
     if (!textarea.value.trim()) {
       setError(textarea, 'missatge-error', MSG.missatge);
       firstInvalid = firstInvalid || textarea;
@@ -215,6 +223,34 @@
       return false;
     }
     return true;
+  }
+
+  // Qui ve del test demana l'auditoria: directe al pas 2, sense triar perfil.
+  // L'adreça analitzada arriba per sessionStorage, no per l'URL.
+  if (location.hash === '#auditoria') {
+    selectedTipus = 'auditoria';
+    const oculta = document.createElement('input');
+    oculta.type = 'hidden'; oculta.name = 'tipus'; oculta.value = 'auditoria';
+    form.appendChild(oculta);
+    radios.forEach(function (r) { r.disabled = true; r.required = false; });
+    const webCamp = document.getElementById('web_auditar');
+    let tast = {};
+    try { tast = JSON.parse(sessionStorage.getItem('tast') || '{}') || {}; } catch (e) {}
+    document.getElementById('web-group').classList.remove('hidden');
+    webCamp.value = tast.url || '';
+    webCamp.addEventListener('input', function () { clearError(webCamp, 'web_auditar-error'); });
+    s2title.textContent = isCA ? "Demana l'auditoria completa" : 'Request the full audit';
+    (isCA ? ["Vull l'auditoria completa", "Vull que ho arregleu", "M'interessa far, per a Mac o Linux"]
+          : ['I want the full audit', 'I want you to fix it', 'I am interested in far, for Mac or Linux']).forEach(function (c, i) {
+      checksList.innerHTML += '<label class="mini-check"><input type="checkbox" name="interes[]" value="' + c.replace(/"/g, '&quot;') + '"' + (i === 0 ? ' checked' : '') + '><span>' + c + '</span></label>';
+    });
+    checksGrp.classList.remove('hidden');
+    textarea.value = isCA ? 'Voldria una proposta per escrit per a l\u2019auditoria completa del meu web.'
+                          : 'I would like a written proposal for a full audit of my website.';
+    if (tast.nota !== undefined) textarea.value += (isCA ? ' Resultat del test: ' : ' Check result: ') + tast.nota + '/100.';
+    btnEnr.classList.add('hidden');
+    step1.classList.remove('active');
+    step2.classList.add('active');
   }
 
   [nom, email, textarea].forEach(function (input) {

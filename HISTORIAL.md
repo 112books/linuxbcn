@@ -2571,3 +2571,7 @@ servei de tercers ni galetes.
 - Avís a la cantonada (`partials/promo-far.html`, `js/promo.js`), només en català: surt als 8 s, es tanca i no torna en 30 dies (`localStorage`). No surt al test, Contacte ni la fitxa.
 - `/llicencies/`: pregunta nova sobre «comercial».
 - Pendent: la xifra «100% programari lliure» de la portada, i esmentar el `localStorage` a la política de galetes.
+
+## 67. Demanar l'auditoria des del test — 2027-01-01
+
+- «Demana l'auditoria completa» porta a `/contacte/#auditoria`: mateix formulari i mateix `enviar.php`, sense el pas de perfil, amb el web analitzat ja escrit (`sessionStorage`, no per l'URL) i tipus `auditoria`.

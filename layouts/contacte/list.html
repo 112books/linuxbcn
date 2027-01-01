@@ -122,6 +122,12 @@
             <p class="field-error" id="email-error" aria-live="polite"></p>
           </div>
 
+          <div class="form-group hidden" id="web-group">
+            <label for="web_auditar" class="form-label">{{ cond $ca "Adreça del web a auditar" "Website to audit" }}</label>
+            <input type="text" id="web_auditar" name="web_auditar" class="form-input" inputmode="url" autocomplete="url" maxlength="200" aria-describedby="web_auditar-error">
+            <p class="field-error" id="web_auditar-error" aria-live="polite"></p>
+          </div>
+
           <div class="form-group hidden" id="checks-group">
             <div class="form-label" id="checks-label">{{ cond $ca "Què t'interessa?" "What are you looking for?" }}</div>
             <div class="checks-list" id="checks-list"></div>

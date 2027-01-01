@@ -72,6 +72,8 @@
 
   function pinta(informe) {
     document.getElementById("analitza-titol").textContent = informe.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+    // per al formulari d'auditoria: el web analitzat ja hi surt escrit
+    try { sessionStorage.setItem("tast", JSON.stringify({ url: informe.url, nota: informe.total })); } catch (e) {}
     document.getElementById("analitza-total").textContent = informe.total === null ? "–" : informe.total;
     document.getElementById("analitza-pagines").textContent = informe.pagines + T.pagines;
     var llista = document.getElementById("analitza-arees");

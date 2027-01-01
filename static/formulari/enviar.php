@@ -109,7 +109,7 @@ $email = str_replace(array("\r", "\n"), '', $email);
 $nom   = str_replace(array("\r", "\n"), ' ', $nom);
 
 // El tipus ha de ser un dels valors del formulari
-$tipus_valids = array('artista-music', 'entitat-collectiu', 'negoci', 'altres');
+$tipus_valids = array('artista-music', 'entitat-collectiu', 'negoci', 'altres', 'auditoria');
 if (!in_array($tipus, $tipus_valids, true)) $tipus = '';
 
 // Comanda d'Envelat: els mateixos filtres que el contacte, amb els camps de la factura.
@@ -174,6 +174,10 @@ foreach ($interes as $i) {
     if ($i !== '' && strlen($i) <= 200) $interes_net[] = $i;
 }
 
+// Adreça del web que es vol auditar (formulari d'auditoria)
+$web_auditar = trim(str_replace(array("\r", "\n", "\t"), ' ', (string)(isset($_POST['web_auditar']) && is_string($_POST['web_auditar']) ? $_POST['web_auditar'] : '')));
+if (strlen($web_auditar) > 200) $web_auditar = '';
+
 $esc = function($v) { return htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8'); };
 
 $fila = function($label, $valor) use ($esc) {
@@ -186,6 +190,7 @@ $fila = function($label, $valor) use ($esc) {
 $rows  = $fila($lang === 'en' ? 'Name' : 'Nom', $nom);
 $rows .= $fila($lang === 'en' ? 'Email' : 'Correu', $email);
 if ($tipus !== '') $rows .= $fila($lang === 'en' ? 'Type' : 'Tipus', $tipus);
+if ($web_auditar !== '') $rows .= $fila($lang === 'en' ? 'Website' : 'Web', $web_auditar);
 if ($interes_net) $rows .= $fila($lang === 'en' ? 'Interests' : 'Interessos', implode(', ', $interes_net));
 
 foreach ($comanda as $k => $v) $rows .= $fila($k, $v);
@@ -206,6 +211,7 @@ $htmlUs = email_frame($lang, $titleUs, '', $rows, $msgEsc, $legal);
 $textUs = $titleUs . "\n\n" . $comandaText
     . "Nom: $nom\nCorreu: $email\n"
     . ($tipus !== '' ? "Tipus: $tipus\n" : '')
+    . ($web_auditar !== '' ? "Web: $web_auditar\n" : '')
     . ($interes_net ? "Interessos: " . implode(', ', $interes_net) . "\n" : '')
     . "\nMissatge:\n$missatge\n";
 send_mail('hola@linuxbcn.com', $titleUs . ' - LinuxBCN', $nom, $email, $htmlUs, $textUs);

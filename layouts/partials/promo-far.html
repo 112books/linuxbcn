@@ -6,4 +6,4 @@
   <a class="lbcn-promo__boto" href="{{ "serveis/analitza/" | relLangURL }}">Fes el test gratuït</a>
   <p class="lbcn-promo__far">I si en portes uns quants, <a href="{{ "projectes/far/" | relLangURL }}">coneix far, per a Linux i Mac</a>.</p>
 </aside>
-<script src="{{ "js/promo.js" | relURL }}" defer></script>
+<script src="{{ "js/promo.js" | relURL }}?v={{ (os.Stat "static/js/promo.js").ModTime.Unix }}" defer></script>
