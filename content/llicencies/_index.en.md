@@ -2,7 +2,7 @@
 title: "Licences of our software"
 seo_title: "Free software licences explained | LinuxBCN"
 description: "What MIT, GPL and AGPL mean, what you can do with LinuxBCN's software and which licence each project has."
-lastmod: "2026-12-30"
+lastmod: "2027-01-01"
 draft: false
 faq:
   - q: "What is a software licence?"
@@ -32,6 +32,9 @@ faq:
   - q: "And the websites you built for others?"
     a: >-
       Content, images and brand belong to whoever commissioned them. They are not released under a free licence.
+  - q: "What does commercial mean?"
+    a: >-
+      Paid, closed-source software: you need a licence from us to use it, with the terms in writing. Today that is the case of far.
 ---
 
 Each [project](/en/projectes/) page says which licence it is released under. Here is what that means, in plain words. The text that counts is always the `LICENSE` file in each repository.

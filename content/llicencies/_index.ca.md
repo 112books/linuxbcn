@@ -2,7 +2,7 @@
 title: "Llicències del nostre programari"
 seo_title: "Llicències de programari lliure explicades | LinuxBCN"
 description: "Què vol dir MIT, GPL i AGPL, què podeu fer amb el programari de LinuxBCN i quina llicència té cada projecte."
-lastmod: "2026-12-30"
+lastmod: "2027-01-01"
 draft: false
 faq:
   - q: "Què és una llicència de programari?"
@@ -32,6 +32,9 @@ faq:
   - q: "I els webs que heu fet per a altres?"
     a: >-
       El contingut, les imatges i la marca són de qui els ha encarregat. No es publiquen amb llicència lliure.
+  - q: "Què vol dir comercial?"
+    a: >-
+      És programari de pagament i de codi tancat: per fer-lo servir cal una llicència nostra, amb les condicions per escrit. Avui és el cas de far.
 ---
 
 A cada fitxa de [projecte](/ca/projectes/) hi diu amb quina llicència es publica. Aquí expliquem què vol dir, en paraules planeres. El text que mana és sempre el fitxer `LICENSE` de cada repositori.

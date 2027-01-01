@@ -12,6 +12,7 @@
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
+  {{ if ne .Site.Language.Lang "en" }}{{ partial "promo-far.html" . }}{{ end }}
   <button id="back-to-top" aria-label="{{ i18n "back_to_top" | default "Tornar al capdamunt" }}">
     <svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true">
       <circle class="btt-track" cx="22" cy="22" r="18"/>

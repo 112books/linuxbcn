@@ -3118,3 +3118,13 @@ a.lbcn-servei-title:focus-visible {
 .lbcn-analitza__barra { display: block; width: 100%; height: 4px; margin: 0.4rem 0; fill: #fbe3d2; }
 .lbcn-analitza__barra rect:last-child { fill: #ff7a00; }
 .lbcn-analitza__arees ul { font-size: 0.9rem; margin: 0.4rem 0 0; }
+
+/* Avís de promoció de far */
+.lbcn-promo { position: fixed; left: 1rem; bottom: 1rem; z-index: 50; width: min(22rem, calc(100vw - 2rem)); box-sizing: border-box; background: #fff; color: #111; border: 1px solid #ddd; border-top: 4px solid #ff7a00; box-shadow: 0 8px 28px rgba(0,0,0,.16); padding: 1.1rem 1.25rem 1rem; }
+.lbcn-promo[hidden] { display: none; }
+.lbcn-promo p { margin: .4rem 0 .8rem; font-size: .95rem; line-height: 1.5; }
+.lbcn-promo__titol { margin: 0 2rem 0 0; font-size: 1.25rem; border: 0; padding: 0; }
+.lbcn-promo__tanca { position: absolute; top: .3rem; right: .4rem; width: 2.2rem; height: 2.2rem; border: 0; background: none; font-size: 1.5rem; cursor: pointer; color: #555; }
+.lbcn-promo__boto { display: inline-block; background: #ff7a00; color: #111; padding: .55rem 1.1rem; font-weight: 600; text-decoration: none; }
+.lbcn-promo p.lbcn-promo__far { margin: .8rem 0 0; font-size: .85rem; color: #555; }
+@media (max-width: 768px) { .lbcn-promo { bottom: 5.75rem; } }

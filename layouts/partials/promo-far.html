@@ -1,0 +1,9 @@
+{{ $ca := eq .Site.Language.Lang "ca" }}
+<aside class="lbcn-promo" id="promo-far" aria-labelledby="promo-far-titol" hidden>
+  <button type="button" class="lbcn-promo__tanca" aria-label="Tanca">&times;</button>
+  <h2 class="lbcn-promo__titol" id="promo-far-titol">Com està el teu web?</h2>
+  <p>Fes-ne el test gratuït en línia, en menys d'un minut i sense registrar-te.</p>
+  <a class="lbcn-promo__boto" href="{{ "serveis/analitza/" | relLangURL }}">Fes el test gratuït</a>
+  <p class="lbcn-promo__far">I si en portes uns quants, <a href="{{ "projectes/far/" | relLangURL }}">coneix far, per a Linux i Mac</a>.</p>
+</aside>
+<script src="{{ "js/promo.js" | relURL }}" defer></script>
