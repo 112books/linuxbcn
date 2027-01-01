@@ -2564,3 +2564,10 @@ servei de tercers ni galetes.
 - El motor és `far` (repo privat) i corre al VPS de producció a `~/far-servei`, sense root: port intern 8310, vigilant al `cron`. `static/analitza-api/.htaccess` li fa de proxy.
 - Sense navegador: SEO, GEO, seguretat i protecció de dades. 3 anàlisis per visitant cada 30 dies, amb prova anti-robots. Mai dona solucions.
 - Pendent: formulari de correu (SMTP i textos legals) i recollir el tractament de la IP a la política de privacitat.
+
+## 66. Fitxa de far i avís de promoció — 2027-01-01
+
+- `/projectes/far/` (CA i EN): programari comercial de codi tancat, 90 € + IVA per llicència i any. Captures d'una demostració fictícia.
+- Avís a la cantonada (`partials/promo-far.html`, `js/promo.js`), només en català: surt als 8 s, es tanca i no torna en 30 dies (`localStorage`). No surt al test, Contacte ni la fitxa.
+- `/llicencies/`: pregunta nova sobre «comercial».
+- Pendent: la xifra «100% programari lliure» de la portada, i esmentar el `localStorage` a la política de galetes.
