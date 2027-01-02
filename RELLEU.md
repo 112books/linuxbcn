@@ -17,7 +17,7 @@
 |---|---|
 | Producció | Desplegada el 2027-01-02: cara nova (tornar enrere: `HISTORIAL.md`) |
 | Staging | `gh-pages` al dia (2027-01-02) |
-| Contingut | 42 fitxes de projecte, `/webs/`, `/programari/`, `/wordpress/`, `/el-que-pensem/` i 6 guies (CA + EN) |
+| Contingut | 42 fitxes de projecte, `/webs/`, `/programari/`, `/wordpress/`, `/principis/` i 6 guies (CA + EN) |
 | Pla SEO | Fases 0–4 fetes. Fase 5: falta la revisió de Search Console |
 
 ## 3. Pendents
@@ -25,6 +25,8 @@
 ### Només Joan
 - **Contacte guiat (02/01):** fer un enviament real i comprovar que arriben els dos correus, amb «Fa servir ara» i «Termini».
 - **Prototip `positivitzat`** sense desar a `.claude/worktrees/relaxed-chatterjee-f88246/PROJECTS/`: decidir on va.
+- **Textos nous de `/webs/`, `/wordpress/`, `/programari/`** (redactats per l'agent, publicats el 02/01): revisar-los.
+- **Taronja nou `#ff7a00`:** decidir si s'aplica a imatges per compartir, icones i logotips fora del web (encara poden dur `#d4600a`).
 - **Cara nova:** revisar els textos en anglès nous; decidir si «LinuxBCN soc jo» (firma) es manté amb el discurs d’equip.
 - **Captures:** substituir logotips i cartells per captures homogènies als projectes.
 - **Test i far (01/01):** provar «Demana l'auditoria completa» amb un enviament real; revisió legal dels textos nous de privacitat i galetes.

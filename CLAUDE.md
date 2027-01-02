@@ -79,7 +79,9 @@ Mai al repo. Al servidor, `~/.linuxbcn-secrets.php` (600, fora de `www/`); es re
 - Enllaços interns `/seccio/slug/`, sense idioma. Si el `slug` no coincideix amb el directori: `{{< relref "seccio/directori" >}}`.
 - Imatges del bundle en Markdown normal: el render hook en fa WebP responsiu. Es mostren a mida intrínseca, sense ampliar.
 - Noms de fitxer sense `.cat.` ni codis d'idioma (Hugo no els troba) i extensió en minúscules.
-- Bloc de tancament: `{{% cta %}} … {{% /cta %}}`. El monoespaiat es reserva a les línies d'enllaç amb →.
+- Bloc de tancament: `{{% cta %}} … {{% /cta %}}`. El monoespaiat es reserva a les línies d'enllaç d'acció: al Markdown comencen amb →, que `content.html` treu i el CSS substitueix per un quadret d'accent. **No es pinten fletxes.**
+- **Color (aprovat per Joan el 02/01/2027):** accent `#ff7a00` (logotip, botons, quadrets, ratlles). El text d'enllaços i etiquetes va en tinta (`--accent-text`), perquè el taronja viu no es llegeix com a lletra. Els botons són taronja amb lletra negra.
+- **Com es presenta LinuxBCN:** sempre les dues portes, identitat digital i webs/programari a mida.
 
 ### Mai
 - **El telèfon** (ni el de Bizum) en cap pàgina ni captura. Després de sincronitzar: `grep -r '687' content/`.

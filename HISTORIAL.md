@@ -2594,3 +2594,10 @@ Portada, capçalera, peu, fitxes unificades (`data/fitxes/`), pàgines `/webs/`,
 **Tornar enrere:** codi a l'etiqueta `abans-redisseny-2027-01-02`; còpia del servidor a `~/Backups/linuxbcn/2027-01-02_1010/www/` (pujar-la amb rsync sense `--delete`).
 
 To en «vosaltres» publicat el mateix dia.
+
+## Historial de tasques — 2027-01-02 (tarda)
+
+- Auditoria d'accessibilitat, SEO, GEO i AEO (informe a `DOCS-linuxbcn/auditories/`) i correccions publicades: descripció única amb les dues portes, títols ≤ 60, descripcions dels textos legals, preguntes freqüents i dades `Service` a les tres portes, enllaç «Família» a les fitxes, llms, `sameAs` i retocs d'accessibilitat.
+- Les fletxes «→» passen a quadret d'accent.
+- Accent `#ff7a00` a tot el web, botons i logotip inclosos; text d'enllaços en tinta. No s'ha tornat a passar axe després del canvi de color.
+- Queda menor: avís `presentation-role-conflict` a la fitxa de la Nau Bostik i algun objectiu de menys de 24 px.
