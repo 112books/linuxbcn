@@ -1,4 +1,5 @@
 ---
+repo: "https://github.com/112books/cuida-plantilla"
 llicencia: "AGPL-3.0"
 title: "Cuida — App de coordinació familiar"
 seo_title: "Cuida: app de coordinació de cures a casa | LinuxBCN"
@@ -58,7 +59,7 @@ Un familiar de referència pot editar-ho tot des de l'app, amb contrasenya. La r
 
 Cuida és de **codi obert** (llicència AGPL-3.0). Podeu adaptar-la a la vostra situació. Sense subscripcions, sense publicitat, sense tracking.
 
-→ **La plantilla buida:** [demaneu-nos-la](/contacte/) i us la passem.
+→ **Repositori públic (plantilla):** [github.com/112books/cuida-plantilla](https://github.com/112books/cuida-plantilla)
 
 Si voleu ajuda per posar-la en marxa per a la vostra família, [contacteu amb LinuxBCN](/ca/contacte/). Ho fem de bon grat.
 

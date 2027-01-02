@@ -1,4 +1,5 @@
 ---
+repo: "https://github.com/112books/cuida-plantilla"
 llicencia: "AGPL-3.0"
 title: "Cuida — Family care coordination app"
 seo_title: "Cuida: home care coordination app | LinuxBCN"
@@ -58,7 +59,7 @@ A designated family member can edit everything from the app, with a password. Ev
 
 Cuida is **open source** (AGPL-3.0 licence). You can adapt it to your situation. No subscriptions, no advertising, no tracking.
 
-→ **The blank template:** [ask us](/contacte/) and we will send it to you.
+→ **Public repository (template):** [github.com/112books/cuida-plantilla](https://github.com/112books/cuida-plantilla)
 
 If you'd like help setting it up for your family, [contact LinuxBCN](/en/contacte/). We're happy to help.
 
