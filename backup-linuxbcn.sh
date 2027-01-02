@@ -20,7 +20,8 @@ mkdir -p "$OUT"
 echo "[backup] origen: $SSH_USER@$SSH_HOST"
 echo "[backup] destí:  $OUT"
 
-rsync -az --no-times --no-perms --ignore-errors   --exclude '/formularis'   --exclude '/admin/analytics-cache.json'   "$SSH_USER@$SSH_HOST:www/" "$OUT/www/"
+# Només la web de linuxbcn.com. Fora: el que conviu al mateix docroot (sbb, demo d'Envelat).
+rsync -az --no-times --no-perms --ignore-errors   --exclude '/formularis'   --exclude '/admin/analytics-cache.json'   --exclude '/sbb'   --exclude '/sbb-agenda'   --exclude '/envelat'   "$SSH_USER@$SSH_HOST:www/" "$OUT/www/"
 
 rsync -az --no-times --no-perms --ignore-errors   --exclude '__pycache__' --exclude '*.log' --exclude 'serve.pid'   "$SSH_USER@$SSH_HOST:apps/" "$OUT/apps/"
 
