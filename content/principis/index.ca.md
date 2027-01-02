@@ -8,24 +8,22 @@ lastmod: "2027-01-02"
 draft: false
 ---
 
-## El programari lliure no és ideologia.<br>És pràctica. {#programari-lliure}
+## El programari lliure no és només ideologia.<br>És ser pràctic. {#programari-lliure}
 
-Quan uses eines lliures, el codi és públic.
-Algú ha revisat si fa el que diu que fa.
-Algú ha comprovat que no envia les vostres dades a llocs que no heu autoritzat.
+Per a nosaltres la llibertat és el primer: poder triar les eines, entendre què fan i marxar quan vulgueu.
 
-Quan useu eines tancades, heu de confiar.
-I la confiança és cara quan el que hi ha en joc és la relació amb el vostre públic,
-les vostres comunicacions internes o les dades dels vostres clients.
+És molt còmode tenir-ho tot al núvol d’una gran multinacional, d’aquelles que gairebé no paguen impostos enlloc. Però voleu renunciar al control de les vostres dades? Sabeu què hi fa la IA, amb els vostres documents: pressupostos, proveïdors, factures?
 
-Hem vist projectes culturals perdre anys de feina
-perquè una plataforma va canviar les condicions d'un dia per l'altre.
-Hem vist músics sense accés a la seva pròpia base de fans
-perquè estava en un compte que no controlaven.
-Hem vist col·lectius pagar indefinidament per eines que no necessitaven
-però que no sabien com eliminar.
+A LinuxBCN no som paranoics, però preferim tenir el control de les nostres eines sense renunciar a res.
+
+Quan les eines són lliures, el codi és públic. Algú ha pogut revisar si fa el que diu que fa, i si envia les vostres dades on no heu autoritzat.
+
+Hem vist projectes culturals perdre anys de feina perquè una plataforma va canviar les condicions d’un dia per l’altre. Hem vist músics sense accés al seu propi públic perquè era en un compte que no controlaven.
+
+I el cost? Fem servir la tecnologia i els recursos que calen. Per fer una factura o contestar un correu no cal l’últim maquinari ni l’últim programari. El nostre portàtil, ara mateix, és un vell MacBook Air de 13 polzades de mitjan 2011, amb la darrera versió de Debian ;)
 
 La sobirania digital no és un luxe. És higiene bàsica.
+
 
 ## La majoria de problemes digitals<br>no són tècnics {#problemes-de-criteri}
 
