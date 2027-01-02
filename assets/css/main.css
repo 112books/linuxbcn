@@ -3379,3 +3379,20 @@ body:not(.nc-ample) main .content, body:not(.nc-ample) main .project-content, bo
 .nc-crida--peu p { color: var(--ink); }
 body:not(.nc-ample) main h2:not([class]) { font-family: var(--sans); font-weight: 400; letter-spacing: -.01em; border-bottom-color: var(--nc-line); }
 body:not(.nc-ample) main .contacte-wrap ~ * p, body:not(.nc-ample) main article .content p { font-size: max(1em, 16px); }
+
+/* ── Contacte guiat ── */
+.nc-progres { list-style: none; display: flex; gap: 8px; margin: 0 0 30px; padding: 0; }
+.nc-progres li { flex: 1; height: 3px; margin: 0; background: var(--nc-line); transition: background .4s; }
+.nc-progres li.fet { background: var(--accent); }
+.nc-progres[hidden], .btn-enrere[hidden], #accions-2[hidden] { display: none; }
+main .nc-llegenda { font: 500 21px/1.4 var(--mono); color: var(--ink); margin: 0 0 20px; padding: 0; }
+.contacte-form .nc-opcio { display: flex; gap: 14px; align-items: flex-start; border: 1px solid var(--nc-line); background: var(--nc-card); padding: 16px; margin: 0 0 12px; cursor: pointer; font-size: .8rem; text-align: left; }
+.contacte-form .nc-opcio:has(:checked) { border-color: var(--accent); box-shadow: inset 3px 0 var(--accent); }
+.contacte-form .nc-opcio input { position: static; opacity: 1; width: auto; height: auto; margin: 6px 0 0; accent-color: var(--accent); }
+.nc-opcio b { display: block; font: 500 15px var(--mono); color: var(--ink); }
+main .nc-pista { color: var(--nc-dim); margin-top: -8px; }
+.nc-idees { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.nc-boto.clar { background: none; color: var(--ink); }
+.nc-boto.clar:hover { background: var(--ink); color: var(--nc-bg); }
+.contacte-form button:disabled { opacity: .4; cursor: default; }
+.contacte-form .form-actions { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; }

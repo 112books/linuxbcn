@@ -7,25 +7,13 @@
 
 <article>
   <header class="page-header">
-    <p class="page-label">{{ cond $ca "Contacte" "Contact" }}</p>
-    <h1>{{ .Title }}</h1>
-    {{ with .Params.subtitle }}
-      <p class="subtitle">{{ . }}</p>
-    {{ end }}
+    <p class="nc-h2">{{ cond $ca "Expliqueu-nos el repte" "Tell us your challenge" }}</p>
+    <h1>{{ cond $ca "Tres preguntes. Us responem per escrit." "Three questions. We reply in writing." }}</h1>
   </header>
 
   <div class="contacte-wrap">
 
     <div class="contacte-form-bloc">
-      <div class="contacte-intro">
-        {{ if $ca }}
-        <p>Expliqueu-nos la vostra situació. No cal que tingueu clar el que necessiteu — sovint la conversa inicial és la part més útil.</p>
-        <p>Responem per correu, amb criteri i sense pressa. Si el que descriviu no és el que fem, us ho diem amb honestedat.</p>
-        {{ else }}
-        <p>Tell us about your situation. You don't need to have everything figured out — the initial conversation is often the most useful part.</p>
-        <p>We reply by email, with care and without rushing. If what you describe isn't what we do, we'll tell you honestly.</p>
-        {{ end }}
-      </div>
 
       <form id="contacte-form" class="contacte-form" action="{{ "formulari/enviar.php" | relURL }}" method="POST" novalidate data-contacte="{{ dict "lang" .Site.Language.Lang | jsonify }}">
 
@@ -41,127 +29,81 @@
         <input type="hidden" name="form_ts" id="form_ts" value="">
         <input type="hidden" name="form_sig" id="form_sig" value="">
 
+        {{ $portes := slice
+          (dict "v" "presencia" "t" (cond $ca "Crear o renovar la presència a Internet" "Create or renew your presence online") "d" (cond $ca "Web estàtic, WordPress o programació a mida: us ajudem a triar." "Static site, WordPress or custom code: we help you choose."))
+          (dict "v" "web" "t" (cond $ca "Webs estàtics" "Static websites") "d" (cond $ca "Robustos, segurs i lleugers." "Robust, secure and light."))
+          (dict "v" "programari" "t" (cond $ca "Programari" "Software") "d" (cond $ca "Una eina que cap de les que hi ha no cobreix bé." "A tool that none of the existing ones covers well."))
+          (dict "v" "wordpress" "t" (cond $ca "Mòduls per a WordPress" "WordPress modules") "d" (cond $ca "Afegir al vostre web el que li falta." "Add to your site what it lacks."))
+          (dict "v" "nose" "t" (cond $ca "Encara no ho sabem" "We don’t know yet") "d" (cond $ca "Perfecte: per això hi som." "Perfect: that is what we are here for.")) }}
+        <ol class="nc-progres" aria-hidden="true"><li class="fet"></li><li></li><li></li></ol>
+
         <!-- PAS 1 -->
         <div class="form-step active" id="step-1">
-          <div class="step-label" aria-hidden="true">
-            <span class="step-num">01</span>
-            <span class="step-text">{{ cond $ca "En què us podem ajudar?" "How can we help you?" }}</span>
-          </div>
-
           <fieldset class="opcions-fieldset" id="tipus-fieldset" aria-describedby="tipus-error">
-            <legend class="visually-hidden">{{ cond $ca "En què us podem ajudar?" "How can we help you?" }}</legend>
-            <div class="opcions-grid">
-            <label class="opcio">
-              <input type="radio" name="tipus" value="artista-music" required>
-              <span class="opcio-inner">
-                <span class="opcio-icon">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                </span>
-                <span class="opcio-title">{{ cond $ca "Soc artista o músic" "I'm an artist or musician" }}</span>
-                <span class="opcio-desc">{{ cond $ca "Solista, banda, projecte musical o escènic" "Solo artist, band, musical or performing arts project" }}</span>
-              </span>
-            </label>
-            <label class="opcio">
-              <input type="radio" name="tipus" value="entitat-collectiu" required>
-              <span class="opcio-inner">
-                <span class="opcio-icon">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
-                </span>
-                <span class="opcio-title">{{ cond $ca "Som una entitat o col·lectiu" "We're an organisation or collective" }}</span>
-                <span class="opcio-desc">{{ cond $ca "Associació, espai cultural, col·lectiu autogestionat" "Association, cultural space, self-managed collective" }}</span>
-              </span>
-            </label>
-            <label class="opcio">
-              <input type="radio" name="tipus" value="negoci" required>
-              <span class="opcio-inner">
-                <span class="opcio-icon">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
-                </span>
-                <span class="opcio-title">{{ cond $ca "Tenim un negoci amb valors" "We run a values-led business" }}</span>
-                <span class="opcio-desc">{{ cond $ca "Autònom, comerç, microempresa o projecte propi" "Freelancer, local business, micro-enterprise" }}</span>
-              </span>
-            </label>
-            <label class="opcio">
-              <input type="radio" name="tipus" value="altres" required>
-              <span class="opcio-inner">
-                <span class="opcio-icon">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-                </span>
-                <span class="opcio-title">{{ cond $ca "Altres" "Other" }}</span>
-                <span class="opcio-desc">{{ cond $ca "Una altra situació o simplement tinc una pregunta" "Another situation or just a question" }}</span>
-              </span>
-            </label>
-            </div>
+            <legend class="nc-llegenda" id="step1-title" tabindex="-1">1. {{ cond $ca "Per on va la cosa?" "Where is this heading?" }}</legend>
+            {{ range $portes }}<label class="opcio nc-opcio"><input type="radio" name="tipus" value="{{ .v }}" required><span><b>{{ .t }}</b>{{ .d }}</span></label>{{ end }}
           </fieldset>
           <p class="field-error" id="tipus-error" aria-live="polite"></p>
-
-          <div class="tipus-context" id="tipus-context" aria-live="polite"></div>
-
-          <button type="button" class="btn-seguent" id="btn-seguent" disabled>
-            {{ cond $ca "Continua" "Continue" }}
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
+          <div class="form-actions"><button type="button" class="nc-boto btn-seguent" id="btn-seguent" disabled>{{ cond $ca "Continua" "Continue" }}</button></div>
         </div>
 
         <!-- PAS 2 -->
         <div class="form-step" id="step-2">
-          <div class="step-label">
-            <span class="step-num">02</span>
-            <span class="step-text" id="step2-title" tabindex="-1">{{ cond $ca "Expliqueu-nos la vostra situació" "Tell us about your situation" }}</span>
-          </div>
-
-          <div class="form-group">
-            <label for="nom" class="form-label">{{ cond $ca "Com us dieu?" "Your name" }}</label>
-            <input type="text" id="nom" name="nom" class="form-input" placeholder="{{ cond $ca "Nom o nom del projecte" "Name or project name" }}" autocomplete="name" required aria-describedby="nom-error">
-            <p class="field-error" id="nom-error" aria-live="polite"></p>
-          </div>
-
-          <div class="form-group">
-            <label for="email" class="form-label">{{ cond $ca "Correu electrònic" "Email address" }}</label>
-            <input type="email" id="email" name="email" class="form-input" placeholder="hola@example.com" autocomplete="email" required aria-describedby="email-error">
-            <p class="field-error" id="email-error" aria-live="polite"></p>
-          </div>
-
+          <p class="nc-llegenda" id="step2-title" tabindex="-1">2. {{ cond $ca "Què us passa?" "What is going on?" }}</p>
+          <p class="nc-pista" id="pista"></p>
+          <div class="nc-idees idees" id="idees"></div>
           <div class="form-group hidden" id="web-group">
             <label for="web_auditar" class="form-label">{{ cond $ca "Adreça del web a auditar" "Website to audit" }}</label>
             <input type="text" id="web_auditar" name="web_auditar" class="form-input" inputmode="url" autocomplete="url" maxlength="200" aria-describedby="web_auditar-error">
             <p class="field-error" id="web_auditar-error" aria-live="polite"></p>
           </div>
-
           <div class="form-group hidden" id="checks-group">
-            <div class="form-label" id="checks-label">{{ cond $ca "Què us interessa?" "What are you looking for?" }}</div>
+            <div class="form-label">{{ cond $ca "Què us interessa?" "What are you looking for?" }}</div>
             <div class="checks-list" id="checks-list"></div>
           </div>
-
           <div class="form-group">
-            <label for="missatge" class="form-label">{{ cond $ca "Descriviu la vostra situació" "Describe your situation" }}</label>
-            <textarea id="missatge" name="missatge" class="form-textarea" rows="5" aria-describedby="missatge-error" placeholder="{{ cond $ca "Expliqueu-nos on sou i on voldríeu arribar. No cal que sigui llarg." "Tell us where you are and where you'd like to go. It doesn't need to be long." }}" required></textarea>
+            <label for="missatge" class="form-label">{{ cond $ca "El repte, amb les vostres paraules" "The challenge, in your own words" }}</label>
+            <textarea id="missatge" name="missatge" class="form-textarea" rows="6" maxlength="4500" aria-describedby="missatge-error" required></textarea>
             <p class="field-error" id="missatge-error" aria-live="polite"></p>
           </div>
+          <div class="form-group">
+            <label for="ara" class="form-label">{{ cond $ca "Què feu servir ara (opcional)" "What you use now (optional)" }}</label>
+            <input type="text" id="ara" name="ara" class="form-input" maxlength="300">
+          </div>
+          <div class="form-actions" id="accions-2">
+            <button type="button" class="nc-boto clar btn-enrere" data-pas="1">{{ cond $ca "Enrere" "Back" }}</button>
+            <button type="button" class="nc-boto" id="btn-seguent-2">{{ cond $ca "Continua" "Continue" }}</button>
+          </div>
+        </div>
 
+        <!-- PAS 3 -->
+        <div class="form-step" id="step-3">
+          <p class="nc-llegenda" id="step3-title" tabindex="-1">3. {{ cond $ca "Qui sou?" "Who are you?" }}</p>
+          <div class="form-group">
+            <label for="nom" class="form-label">{{ cond $ca "Nom o col·lectiu" "Name or collective" }}</label>
+            <input type="text" id="nom" name="nom" class="form-input" autocomplete="name" maxlength="200" required aria-describedby="nom-error">
+            <p class="field-error" id="nom-error" aria-live="polite"></p>
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">{{ cond $ca "Correu electrònic" "Email address" }}</label>
+            <input type="email" id="email" name="email" class="form-input" autocomplete="email" maxlength="200" required aria-describedby="email-error">
+            <p class="field-error" id="email-error" aria-live="polite"></p>
+          </div>
+          <div class="form-group">
+            <label for="termini" class="form-label">{{ cond $ca "Termini, si n’hi ha (opcional)" "Deadline, if any (optional)" }}</label>
+            <input type="text" id="termini" name="termini" class="form-input" maxlength="200">
+          </div>
           <div class="form-check">
             <label class="check-label">
               <input type="checkbox" id="rgpd" name="rgpd" required aria-describedby="rgpd-error">
-              {{ if $ca }}
-                <span>He llegit i accepto la <a href="{{ $privacitat }}">política de privacitat</a>. Les meves dades s'usaran únicament per respondre a aquesta consulta.</span>
-              {{ else }}
-                <span>I have read and accept the <a href="{{ $privacitat }}">privacy policy</a>. My data will be used solely to respond to this enquiry.</span>
-              {{ end }}
+              <span>{{ if $ca }}He llegit i accepto la <a href="{{ $privacitat }}">política de privacitat</a>. Les dades només es fan servir per respondre aquesta consulta.{{ else }}I have read and accept the <a href="{{ $privacitat }}">privacy policy</a>. The data is used only to reply to this enquiry.{{ end }}</span>
             </label>
             <p class="field-error" id="rgpd-error" aria-live="polite"></p>
           </div>
-
           <p class="form-status" id="form-status" role="alert" aria-live="assertive"></p>
-
           <div class="form-actions">
-            <button type="button" class="btn-enrere" id="btn-enrere">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-              {{ cond $ca "Tornar" "Back" }}
-            </button>
-            <button type="submit" class="btn-enviar">
-              {{ cond $ca "Enviar consulta" "Send enquiry" }}
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            </button>
+            <button type="button" class="nc-boto clar btn-enrere" data-pas="2">{{ cond $ca "Enrere" "Back" }}</button>
+            <button type="submit" class="nc-boto btn-enviar">{{ cond $ca "Envia" "Send" }}</button>
           </div>
         </div>
 

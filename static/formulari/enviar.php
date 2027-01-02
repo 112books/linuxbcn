@@ -109,7 +109,7 @@ $email = str_replace(array("\r", "\n"), '', $email);
 $nom   = str_replace(array("\r", "\n"), ' ', $nom);
 
 // El tipus ha de ser un dels valors del formulari
-$tipus_valids = array('artista-music', 'entitat-collectiu', 'negoci', 'altres', 'auditoria');
+$tipus_valids = array('presencia', 'web', 'programari', 'wordpress', 'nose', 'artista-music', 'entitat-collectiu', 'negoci', 'altres', 'auditoria');
 if (!in_array($tipus, $tipus_valids, true)) $tipus = '';
 
 // Comanda d'Envelat: els mateixos filtres que el contacte, amb els camps de la factura.
@@ -191,6 +191,12 @@ $rows  = $fila($lang === 'en' ? 'Name' : 'Nom', $nom);
 $rows .= $fila($lang === 'en' ? 'Email' : 'Correu', $email);
 if ($tipus !== '') $rows .= $fila($lang === 'en' ? 'Type' : 'Tipus', $tipus);
 if ($web_auditar !== '') $rows .= $fila($lang === 'en' ? 'Website' : 'Web', $web_auditar);
+// Camps opcionals del formulari guiat
+$extra = array();
+foreach (array('ara' => ($lang === 'en' ? 'Uses now' : 'Fa servir ara'), 'termini' => ($lang === 'en' ? 'Deadline' : 'Termini')) as $k => $etiqueta) {
+    $v = trim(str_replace(array("\r", "\n", "\t"), ' ', (string)(isset($_POST[$k]) && is_string($_POST[$k]) ? $_POST[$k] : '')));
+    if ($v !== '' && strlen($v) <= 400) { $extra[$etiqueta] = $v; $rows .= $fila($etiqueta, $v); }
+}
 if ($interes_net) $rows .= $fila($lang === 'en' ? 'Interests' : 'Interessos', implode(', ', $interes_net));
 
 foreach ($comanda as $k => $v) $rows .= $fila($k, $v);
@@ -212,6 +218,7 @@ $textUs = $titleUs . "\n\n" . $comandaText
     . "Nom: $nom\nCorreu: $email\n"
     . ($tipus !== '' ? "Tipus: $tipus\n" : '')
     . ($web_auditar !== '' ? "Web: $web_auditar\n" : '')
+    . implode('', array_map(function ($k, $v) { return "$k: $v\n"; }, array_keys($extra), $extra))
     . ($interes_net ? "Interessos: " . implode(', ', $interes_net) . "\n" : '')
     . "\nMissatge:\n$missatge\n";
 send_mail('hola@linuxbcn.com', $titleUs . ' - LinuxBCN', $nom, $email, $htmlUs, $textUs);
