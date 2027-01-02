@@ -55,7 +55,7 @@ Cap CDN extern. Cap script de tercers que no hàgim llegit. Cap framework JS. L'
 GoatCounter en lloc de Google Analytics. Dashboard privat a `/admin/` construït a mida amb Chart.js auto-allotjat. Les dades queden al nostre servidor, no a cap corporació nord-americana.
 
 **Sense Google. Punt.**
-Ni Analytics, ni Fonts, ni Maps, ni reCAPTCHA, ni Tag Manager. Cada servei de Google que elimines és un tracker menys sobre els teus visitants.
+Ni Analytics, ni Fonts, ni Maps, ni reCAPTCHA, ni Tag Manager. Cada servei de Google que elimineu és un tracker menys sobre els vostres visitants.
 
 **Accessibilitat WCAG 2.1 AA**
 Skip-to-content, contrast revisat, tot el contingut accessible per teclat, textos alternatius, estructura semàntica correcta. No com a compliment normatiu sinó perquè és el mínim exigible.

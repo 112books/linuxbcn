@@ -43,7 +43,7 @@ A la FAVB tenim pendent **redissenyar el tema del web**, en un futur no gaire ll
 
 No tots els webs han de sortir de WordPress. A la FAVB hi ha diverses persones publicant, campanyes que canvien sovint i una estructura editorial consolidada: aquí el CMS amb base de dades fa la feina, i fer-lo desaparèixer seria empitjorar-ho.
 
-El que cal no és canviar de tecnologia, sinó **endreçar-la, documentar-la i mantenir-la**. Ho diem quan convé: si el teu WordPress funciona i el problema és d'ordre, no de plataforma, no et vendrem una migració.
+El que cal no és canviar de tecnologia, sinó **endreçar-la, documentar-la i mantenir-la**. Ho diem quan convé: si el vostre WordPress funciona i el problema és d'ordre, no de plataforma, no us vendrem una migració.
 
 ## Tecnologia
 

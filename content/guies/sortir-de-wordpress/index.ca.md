@@ -80,12 +80,12 @@ Rarament és ideologia. Normalment és una d'aquestes tres coses:
 
 ## Quan no cal marxar
 
-Si tens botiga amb estocs i pagaments, àrea de socis o un flux editorial amb molts rols, WordPress o una plataforma equivalent probablement encara és el que toca. Marxar no és una millora automàtica; depèn de què hagi de fer el web.
+Si teniu botiga amb estocs i pagaments, àrea de socis o un flux editorial amb molts rols, WordPress o una plataforma equivalent probablement encara és el que toca. Marxar no és una millora automàtica; depèn de què hagi de fer el web.
 
 {{< faq >}}
 
-## Si vols, ho mirem
+## Si voleu, ho mirem
 
-Si creus que el teu web és d'aquests, [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/) és el punt de partida.
+Si creieu que el vostre web és d'aquests, [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/) és el punt de partida.
 
 → [Contacte](/contacte/) · [Com treballem](/com-treballem/)

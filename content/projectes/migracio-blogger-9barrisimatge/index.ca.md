@@ -89,4 +89,4 @@ El codi és obert, amb llicència AGPL-3.0, a [GitHub (112books/9bi)](https://gi
 
 ## La vostra entitat encara és a Blogger?
 
-Si el vostre arxiu fa anys que viu a Blogger, WordPress o una altra plataforma i cada cop costa més mantenir-lo, a LinuxBCN el podem portar a Taro Photo App o a un sistema a mida, amb programari lliure i sense perdre ni un article ni un enllaç. Parlem-ne. Abans, pots llegir [què comporta migrar un blog de Blogger](/guies/migrar-de-blogger/).
+Si el vostre arxiu fa anys que viu a Blogger, WordPress o una altra plataforma i cada cop costa més mantenir-lo, a LinuxBCN el podem portar a Taro Photo App o a un sistema a mida, amb programari lliure i sense perdre ni un article ni un enllaç. Parlem-ne. Abans, podeu llegir [què comporta migrar un blog de Blogger](/guies/migrar-de-blogger/).

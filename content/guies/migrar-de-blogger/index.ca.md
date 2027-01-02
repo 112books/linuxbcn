@@ -25,7 +25,7 @@ faq:
       de Google i poden deixar de fer-ho. Baixar-les i allotjar-les al projecte és part de la feina.
   - q: "I els comentaris?"
     a: >-
-      Es conserven com a contingut estàtic dins de cada entrada, amb autor i data. Si vols comentaris
+      Es conserven com a contingut estàtic dins de cada entrada, amb autor i data. Si voleu comentaris
       nous, es pot connectar un servei extern o deixar-los tancats.
   - q: "Cal mantenir el domini propi?"
     a: >-
@@ -39,21 +39,21 @@ faq:
 
 ## La resposta curta
 
-Sortir de Blogger és sobretot **treure el contingut del núvol de Google**: entrades, imatges i comentaris. Les adreces es conserven, però les imatges s'han de baixar i allotjar a la teva infraestructura, perquè avui viuen als servidors de Google.
+Sortir de Blogger és sobretot **treure el contingut del núvol de Google**: entrades, imatges i comentaris. Les adreces es conserven, però les imatges s'han de baixar i allotjar a la vostra infraestructura, perquè avui viuen als servidors de Google.
 
 ## Per què la gent marxa
 
-- **Control**: el contingut és en una plataforma que decideix per tu (disseny, plantilles, funcions).
+- **Control**: el contingut és en una plataforma que decideix per vosaltres (disseny, plantilles, funcions).
 - **Velocitat i aspecte**: les plantilles de Blogger han quedat molt lluny del que es pot fer avui.
 - **Confiança**: plataformes que tanquen serveis o canvien condicions. Ja ha passat altres vegades.
-- **Sobirania**: les fotos, els textos i els comentaris són teus, però no els tens.
+- **Sobirania**: les fotos, els textos i els comentaris són vostres, però no els teniu.
 
 ## Què cal preservar
 
 - **Les entrades**, amb data, autor i etiquetes.
 - **Les imatges**, que avui apunten als servidors de Google.
 - **Les adreces** de cada entrada i de cada etiqueta.
-- **Els comentaris**, si vols conservar-los.
+- **Els comentaris**, si voleu conservar-los.
 - **El domini**, que és el que fa possible que res no canviï de lloc.
 
 ## El cas de 9 Barris Imatge

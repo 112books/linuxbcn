@@ -7,11 +7,11 @@
 
   const MSG = isCA ? {
     tipus:    'Selecciona una opció per continuar.',
-    nom:      'Escriu el teu nom.',
+    nom:      'Escriviu el vostre nom.',
     email:    'Escriu un correu electrònic vàlid.',
-    missatge: 'Descriu la teva situació.',
+    missatge: 'Descriviu la vostra situació.',
     rgpd:     'Cal acceptar la política de privacitat.',
-    send:     "No hem pogut enviar la consulta. Torna-ho a provar d'aquí una estona."
+    send:     "No hem pogut enviar la consulta. Torneu-ho a provar d'aquí una estona."
   } : {
     tipus:    'Select an option to continue.',
     nom:      'Please enter your name.',
@@ -24,8 +24,8 @@
   const CONFIG = isCA ? {
     'artista-music': {
       context: 'Treballem amb músics, bandes i artistes escènics des de fa anys. Alguns exemples: <strong>Bratia</strong>, <strong>Barcelona Bib Blues Band</strong>, <strong>BGKO</strong>, <strong>Ivan Kovačević</strong>. Saben el que necessiten i el que no.',
-      step2title: 'Parla\'ns del teu projecte musical o artístic',
-      placeholder: 'Quina mena de projecte tens? Tens web ara? Quin és el principal problema que vols resoldre?',
+      step2title: 'Parleu-nos del vostre projecte musical o artístic',
+      placeholder: 'Quina mena de projecte teniu? Teniu web ara? Quin és el principal problema que voleu resoldre?',
       checks: ['Necessito una web nova o renovada', 'Vull gestionar agenda i concerts', 'Busco integrar discografia i streaming', 'Necessito press kit o seccions tècniques', 'Vull un butlletí per als fans']
     },
     'entitat-collectiu': {
@@ -36,14 +36,14 @@
     },
     'negoci': {
       context: 'Hem acompanyat negocis com <strong>Machiroku</strong>, <strong>Hotel Peninsular</strong>, <strong>Marhaba Viatges</strong> o <strong>Family Art Tattoo</strong>. Cadascun amb les seves necessitats, cap amb una plantilla.',
-      step2title: 'Explica\'ns el teu negoci i el que necessites',
-      placeholder: 'A què et dediques? Tens web ara? Vols vendre en línia? Quin és el principal fre digital que tens?',
+      step2title: 'Expliqueu-nos el vostre negoci i el que necessiteu',
+      placeholder: 'A què us dediqueu? Teniu web ara? Voleu vendre en línia? Quin és el principal fre digital que teniu?',
       checks: ['Necessito una web nova o renovada', 'Vull vendre en línia (e-commerce)', 'Vull unificar la meva comunicació digital', 'Necessito domini, hosting o correu professional', 'Vull deixar de dependre de plataformes externes']
     },
     'altres': {
-      context: 'Si no saps ben bé on encaixes o simplement tens una pregunta, explica\'ns. Ho llegim tot i responem amb honestedat.',
+      context: 'Si no sabeu ben bé on encaixeu o simplement teniu una pregunta, expliqueu-nos-ho. Ho llegim tot i responem amb honestedat.',
       step2title: 'Explica\'ns el que necessites',
-      placeholder: 'Explica\'ns la teva situació o la teva pregunta. Sense format, sense pressa.',
+      placeholder: 'Expliqueu-nos la vostra situació o la vostra pregunta. Sense format, sense pressa.',
       checks: []
     }
   } : {
@@ -196,7 +196,7 @@
 
     const webCamp = document.getElementById('web_auditar');
     if (selectedTipus === 'auditoria' && !webCamp.value.trim()) {
-      setError(webCamp, 'web_auditar-error', isCA ? "Escriu l'adreça del web." : 'Please enter the website address.');
+      setError(webCamp, 'web_auditar-error', isCA ? "Escriviu l'adreça del web." : 'Please enter the website address.');
       firstInvalid = firstInvalid || webCamp;
     } else {
       clearError(webCamp, 'web_auditar-error');
@@ -239,7 +239,7 @@
     document.getElementById('web-group').classList.remove('hidden');
     webCamp.value = tast.url || '';
     webCamp.addEventListener('input', function () { clearError(webCamp, 'web_auditar-error'); });
-    s2title.textContent = isCA ? "Demana l'auditoria completa" : 'Request the full audit';
+    s2title.textContent = isCA ? "Demaneu l'auditoria completa" : 'Request the full audit';
     (isCA ? ["Vull l'auditoria completa", "Vull que ho arregleu", "M'interessa far, per a Mac o Linux"]
           : ['I want the full audit', 'I want you to fix it', 'I am interested in far, for Mac or Linux']).forEach(function (c, i) {
       checksList.innerHTML += '<label class="mini-check"><input type="checkbox" name="interes[]" value="' + c.replace(/"/g, '&quot;') + '"' + (i === 0 ? ' checked' : '') + '><span>' + c + '</span></label>';

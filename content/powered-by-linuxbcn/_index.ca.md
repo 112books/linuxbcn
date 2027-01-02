@@ -13,4 +13,4 @@ A continuació hi ha els llocs que porten la signatura i, després, altres proje
 
 {{< signatura >}}
 
-Si vols que el teu projecte també hi sigui, [parlem](/contacte/).
+Si voleu que el vostre projecte també hi sigui, [parlem](/contacte/).

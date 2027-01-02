@@ -19,7 +19,7 @@ etiquetes: ["App Mac", "ProgramariLliure"]
 repo: "https://github.com/112books/favaritx"
 ---
 
-Un projecte obert, en català i sense cap dependència externa, que fa que les consultes DNS del teu Mac surtin xifrades i que les llistes de publicitat i rastreig facin la feina. Sense App Store, sense subscripció i sense haver d'escriure contrasenyes cada dia.
+Un projecte obert, en català i sense cap dependència externa, que fa que les consultes DNS del vostre Mac surtin xifrades i que les llistes de publicitat i rastreig facin la feina. Sense App Store, sense subscripció i sense haver d'escriure contrasenyes cada dia.
 
 ## Què és
 
@@ -29,9 +29,9 @@ pregunta passa per Favàritx: ell la xifra, la du al servidor que hagis triat (Q
 Mullvad, Cloudflare, AdGuard o un de propi) i, abans de res, mira si aquell domini és
 a les llistes de publicitat, rastreig o malware.
 
-Dit d'una manera planera: **és el porter del teu Mac**. No mira el que portes a dins
-les maletes (això és xifrat i no hi pot entrar), però sí que decideix amb qui pots
-parlar i a qui pots trucar.
+Dit d'una manera planera: **és el porter del vostre Mac**. No mira el que porteu a dins
+les maletes (això és xifrat i no hi pot entrar), però sí que decideix amb qui podeu
+parlar i a qui podeu trucar.
 
 ## Per què al DNS i no a les connexions
 
@@ -44,7 +44,7 @@ Això té una conseqüència bona i una de dolenta:
 
 - **Bo**: no necessita permisos especials d'Apple, funciona igual en un Mac de fa
   tres anys, i pot filtrar milers de dominis sense gastar ni un recurs del trànsit.
-- **Dolent**: no pot bloquejar **per aplicació**. Si vols que Telegram no surti i
+- **Dolent**: no pot bloquejar **per aplicació**. Si voleu que Telegram no surti i
   Safari sí, això no és a l'abast d'aquest disseny. Ho diem clar perquè és la
   pregunta que tothom fa.
 
@@ -60,24 +60,24 @@ Això té una conseqüència bona i una de dolenta:
   amb el seu propi DNS xifrat.
 - **Té mode monitor**: apunta què hauria bloquejat i deixa passar, per provar una
   llista nova sense quedar-se sense res.
-- **Recorda les teves decisions**: cada domini permès o bloquejat a mà queda amb data
+- **Recorda les vostres decisions**: cada domini permès o bloquejat a mà queda amb data
   i motiu.
 - **Opcionalment, un mode estricte** (kill switch): mentre no hi hagi una VPN
-  connectada, no surt res. Amb xarxes de seguretat perquè no et deixi el Mac
+  connectada, no surt res. Amb xarxes de seguretat perquè no us deixi el Mac
   incomunicat: es desarma sol si no detecta cap VPN als cinc minuts.
-- **Perfils per xarxa**: a una wifi concreta pots tenir una configuració diferent.
+- **Perfils per xarxa**: a una wifi concreta podeu tenir una configuració diferent.
 
 ## Requisits
 
 - macOS 14 o superior.
 - Permisos d'administrador: el dimoni DNS i les regles de pf són del sistema.
-- El binari publicat és **arm64** (Apple Silicon); en un Mac Intel, compila'l tu.
+- El binari publicat és **arm64** (Apple Silicon); en un Mac Intel, compileu-lo vosaltres.
 - Per compilar: les *Command Line Tools* (`xcode-select --install`). **No cal Xcode sencer.**
 
 És programari lliure (**GPL-3.0**) i no demana cap subscripció. No està signat amb el
 certificat de pagament d'Apple, així que no és a l'App Store ni es distribueix com un
 `.dmg` de doble clic. S'instal·la amb Homebrew o amb el zip de la release, i en tots dos
-casos qui fa la feina és el mateix `install.sh` del projecte: el pots llegir abans.
+casos qui fa la feina és el mateix `install.sh` del projecte: el podeu llegir abans.
 
 ## Instal·lació
 
@@ -92,7 +92,7 @@ Dues coses a saber abans de fer-ho servir:
 - **Demana la contrasenya.** La cask executa l'`install.sh` del projecte amb permisos
   d'administrador, perquè instal·la un dimoni del sistema, toca `/etc/pf.conf` i apunta
   el DNS del Mac al proxy local.
-- **Homebrew preguntarà si vols confiar en la cask.** Des de Homebrew 6, les casks dels
+- **Homebrew preguntarà si voleu confiar en la cask.** Des de Homebrew 6, les casks dels
   taps de tercers no es carreguen sense permís explícit; respondre «y» només autoritza
   aquesta cask, no la resta del tap.
 
@@ -106,7 +106,7 @@ descomprimeix-la i executa:
 sudo ./install.sh
 ```
 
-**Des del codi** (si vas amb un Mac Intel o vols tocar el codi):
+**Des del codi** (si aneu amb un Mac Intel o voleu tocar el codi):
 
 ```bash
 git clone https://github.com/112books/favaritx.git
@@ -127,7 +127,7 @@ L'instal·lador fa sis passos i, si alguna cosa surt malament, desfà el que ha 
 
 Al final fa la prova que importa: comprova que el **resolutor del sistema** (no només
 el proxy) resol noms. Si no, restaura el DNS original i atura el servei en lloc de
-deixar-te sense xarxa.
+deixar-vos sense xarxa.
 
 ## Comprovar que funciona
 
@@ -136,20 +136,20 @@ dig +short example.com            # ha de respondre, passant pel proxy
 dig google-analytics.com | grep status:   # ha de dir NXDOMAIN
 ```
 
-I des de la barra de menú tens el panell amb l'activitat DNS en directe: cada consulta
+I des de la barra de menú teniu el panell amb l'activitat DNS en directe: cada consulta
 amb el domini, el tipus de registre, si ha passat o s'ha bloquejat, i els botons per
 permetre o bloquejar amb un clic.
 
 ![El panell, amb l'activitat DNS i els comptadors](favaritx-panell.png)
 
-A la barra de menú hi tens l'accés ràpid: pausar la protecció sense obrir res, veure
+A la barra de menú hi teniu l'accés ràpid: pausar la protecció sense obrir res, veure
 quants dominis s'han bloquejat avui, i entrar al panell.
 
 ![El menú de la barra de menú](favaritx-menu.png)
 
 ## Un detall que ens agrada: la llegenda
 
-Quan surt `A`, `AAAA`, `HTTPS` o `SVCB` al registre, el panell t'ho explica: què és
+Quan surt `A`, `AAAA`, `HTTPS` o `SVCB` al registre, el panell us ho explica: què és
 cada tipus de registre i per què importa. Surt de la mateixa taula que fa servir el
 motor per escriure el nom, així que la llegenda i el codi no poden divergir.
 
@@ -190,7 +190,7 @@ sudo ./uninstall.sh --purge   # a més, esborra la configuració i les llistes
 ```
 
 L'ordre importa i l'script el respecta: primer torna els servidors DNS originals,
-després atura el servei i, al final, buida els *anchors* de pf. Si ho fes al revés,
+després atura el servei i, al final, buida els *anchors* de pf. Si ho féssiu al revés,
 el Mac quedaria una estona apuntant a un proxy aturat.
 
 Un avís honest sobre pf: en instal·lar, Favàritx **activa pf** i anota si ja estava
@@ -199,20 +199,20 @@ desactivat (que és el valor de fàbrica de macOS), l'script el tornarà a atura
 
 ## Privacitat: què veu i què no
 
-- Favàritx **veu els noms de domini** que consulta el teu Mac. Són al teu ordinador,
-  en un registre de 5 MB que rota i que pots esborrar.
+- Favàritx **veu els noms de domini** que consulta el vostre Mac. Són al vostre ordinador,
+  en un registre de 5 MB que rota i que podeu esborrar.
 - Favàritx **no veu** el contingut: el trànsit web, els correus o els missatges van
   xifrats i no passen per ell.
 - El servidor DoH que triïs **sí que veu** els dominis que demanes (xifrats pel camí,
   però els veu ell). Per això es pot triar: Quad9, Mullvad, AdGuard, Cloudflare o el
-  teu.
+  vostre.
 - El panell i l'API només escolten a `127.0.0.1`, i l'API demana un token que només
   pot llegir un administrador.
 
 ## Què no fa, i no pensem amagar-ho
 
 - No bloqueja per aplicació (caldria un permís especial d'Apple que no tenim).
-- No és una VPN: no amaga la teva adreça IP.
+- No és una VPN: no amaga la vostra adreça IP.
 - No xifra el trànsit: això ja ho fa HTTPS.
 - No impedeix que una app parli directament amb una IP sense passar pel DNS. És un
   filtre, no una gàbia.
@@ -227,4 +227,4 @@ explicada amb els seus costos.
 - Llicència: GPL-3.0
 - Documentació: `docs/` del mateix repositori
 
-Si el proves, digue'm què et trenca. Sobretot això: **què et trenca**.
+Si el proveu, digueu-me què us trenca. Sobretot això: **què us trenca**.

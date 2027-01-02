@@ -1,6 +1,6 @@
 ---
 llicencia: "Comercial"
-title: "far: l'estat dels teus webs, i què fer-hi"
+title: "far: l'estat dels vostres webs, i què fer-hi"
 slug: "far"
 weight: 2
 featured: false
@@ -10,14 +10,14 @@ date: 2027-01-01
 lastmod: "2027-01-01"
 client: "LinuxBCN"
 sector: "app"
-description: "Aplicació per auditar i seguir webs des del teu ordinador: cercadors, IA, accessibilitat, seguretat, protecció de dades i velocitat."
+description: "Aplicació per auditar i seguir webs des del vostre ordinador: cercadors, IA, accessibilitat, seguretat, protecció de dades i velocitat."
 draft: false
 serveis: ["analitica-i-rgpd", "cas-propi"]
 slides: ["demo-web.png", "demo-tauler.png"]
 card_image: "demo-tauler.png"
 ---
 
-**far mira els teus webs, els posa nota i et diu per on començar.** Per a qui en porta uns quants i vol saber
+**far mira els vostres webs, els posa nota i us diu per on començar.** Per a qui en porta uns quants i vol saber
 com estan sense passar-se el dia obrint eines: entitats, petites empreses i professionals del web.
 
 → [Feu primer el tast gratuït del vostre web](/ca/serveis/analitza/)

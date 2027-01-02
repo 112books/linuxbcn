@@ -1,7 +1,7 @@
 ---
-title: "Hugo o WordPress: quan et convé cada opció"
-seo_title: "Hugo o WordPress: quina opció et convé | LinuxBCN"
-subtitle: "La comparació honesta, sense vendre't la meva"
+title: "Hugo o WordPress: quan us convé cada opció"
+seo_title: "Hugo o WordPress: quina opció us convé | LinuxBCN"
+subtitle: "La comparació honesta, sense vendre-us la nostra"
 description: "Comparació entre Hugo i WordPress per a webs culturals, artístics i de petites empreses: manteniment, velocitat, edició i cost real de cada opció."
 weight: 2
 date: "2026-11-18"
@@ -20,9 +20,9 @@ faq:
       que la facilitat de mantenir-lo bé.
   - q: "I si vull escriure cada dia?"
     a: >-
-      Es pot fer amb tots dos. Amb WordPress tens més extensions per a coses rares; amb Hugo tens un
-      editor més simple i un web que no s'ha d'actualitzar. Si publiques molt i amb molta gent,
-      valora-ho amb atenció.
+      Es pot fer amb tots dos. Amb WordPress teniu més extensions per a coses rares; amb Hugo teniu un
+      editor més simple i un web que no s'ha d'actualitzar. Si publiqueu molt i amb molta gent,
+      valoreu-ho amb atenció.
   - q: "Quin és més barat?"
     a: >-
       Depèn de com comptis. El cost de fer-lo no és el mateix que el de mantenir-lo set anys. Un web
@@ -32,7 +32,7 @@ faq:
 
 ## La resposta curta
 
-**Hugo** si el web publica informació i vols poques peces que es puguin trencar. **WordPress** si necessites botiga, usuaris, flux editorial complex o un ecosistema d'extensions que ja cobreix el teu cas.
+**Hugo** si el web publica informació i voleu poques peces que es puguin trencar. **WordPress** si necessiteu botiga, usuaris, flux editorial complex o un ecosistema d'extensions que ja cobreix el vostre cas.
 
 ## La comparació, en una taula
 
@@ -47,28 +47,28 @@ faq:
 | Publicació massiva | Molt bona | Molt bona |
 | Persones que el saben tocar | Menys, però no cal tocar-lo | Moltes, i sovint cal |
 
-## Quan et convé Hugo
+## Quan us convé Hugo
 
 - Webs de 5 a 200 pàgines que **informen** d'alguna cosa: un espai cultural, una banda, un estudi, una editorial, un restaurant.
 - Projectes on ningú no vol pensar en actualitzacions.
 - Webs que han de carregar ràpid en mòbil i funcionar en condicions difícils.
 - Projectes on les dades dels visitants no han de passar per tercers.
 
-## Quan et convé WordPress
+## Quan us convé WordPress
 
 - **Botiga** amb estocs, variants, cupons i enviaments (WooCommerce).
 - **Àrea de socis** o cursos amb inscripcions i seguiment d'alumnes.
 - **Flux editorial** amb molts rols, calendaris i aprovacions.
-- Quan ja tens un equip format en WordPress i el que vols és mantenir-lo bé.
-- Quan depens d'un plugin molt concret que fa exactament el que necessites.
+- Quan ja teniu un equip format en WordPress i el que voleu és mantenir-lo bé.
+- Quan depeneu d'un plugin molt concret que fa exactament el que necessiteu.
 
-## El que no et dirà una agència que ven WordPress
+## El que no us dirà una agència que ven WordPress
 
 Que el cost real no és fer el web: és mantenir-lo. Un web amb quinze plugins és una feina mensual que algú ha de fer —o que no es fa. Molts problemes de seguretat i de lentitud que veiem no són de WordPress, són de no haver pagat aquesta feina.
 
-## El que no et dirà una agència que ven web estàtica
+## El que no us dirà una agència que ven web estàtica
 
-Que no tot es pot fer. Si necessites botiga complexa o àrea de socis, una estàtica no hi arriba i endollar-la amb serveis externs pot acabar costant més i depenent de tercers.
+Que no tot es pot fer. Si necessiteu botiga complexa o àrea de socis, una estàtica no hi arriba i endollar-la amb serveis externs pot acabar costant més i depenent de tercers.
 
 {{< faq >}}
 

@@ -21,8 +21,8 @@ faq:
   - q: "He de tenir el web allotjat amb vosaltres?"
     a: >-
       No és obligatori. Hi ha clients que allotgen el web on volen i només ens demanen el
-      desenvolupament. Si el vols amb nosaltres, el manteniment i les còpies queden coberts;
-      si no, t'indiquem què hauria de fer el teu proveïdor perquè no quedi desemparat.
+      desenvolupament. Si el voleu amb nosaltres, el manteniment i les còpies queden coberts;
+      si no, us indiquem què hauria de fer el vostre proveïdor perquè no quedi desemparat.
   - q: "Què passa si el servidor cau?"
     a: >-
       Tenim còpia del web i de les dades fora del servidor amfitrió, i el procediment escrit per
@@ -33,8 +33,8 @@ faq:
       incidències crítiques hi ha un camí ràpid; per a canvis petits, un dia laborable.
   - q: "Puc marxar quan vulgui?"
     a: >-
-      Sí. El domini és teu, el codi és teu i les dades són exportables. Si te'n vas, t'ho deixem
-      endreçat i documentat: no retenim res perquè no puguis fer-ho.
+      Sí. El domini és vostre, el codi és vostre i les dades són exportables. Si marxeu, us ho deixem
+      endreçat i documentat: no retenim res perquè no pugueu fer-ho.
 ---
 
 ## Què inclou el manteniment
@@ -76,7 +76,7 @@ Actualitzacions planificades del que en necessiti, amb prova prèvia, i un canal
 - No gestionem xarxes socials ni campanyes de publicitat.
 - No arreglem servidors de tercers on no tenim accés.
 
-Si el web que tens és un WordPress que et demana manteniment cada setmana, potser el que cal no és mantenir-lo sinó [passar-lo a una web estàtica](/serveis/migracio-wordpress/). I si vols saber què li passa abans de decidir, [diagnostica'l per causes](/guies/wordpress-lent-o-insegur/).
+Si el web que teniu és un WordPress que us demana manteniment cada setmana, potser el que cal no és mantenir-lo sinó [passar-lo a una web estàtica](/serveis/migracio-wordpress/). I si voleu saber què li passa abans de decidir, [diagnostiqueu-lo per causes](/guies/wordpress-lent-o-insegur/).
 
 ## Els llocs que mantenim
 
@@ -84,8 +84,8 @@ Els trobaràs tots a [Powered by LinuxBCN](/powered-by-linuxbcn/): projectes cul
 
 {{< faq >}}
 
-## Parlem del teu web
+## Parlem del vostre web
 
-Si tens un web que funciona però ningú mira si el certificat caduca o si hi ha còpia, parlem-ne.
+Si teniu un web que funciona però ningú mira si el certificat caduca o si hi ha còpia, parlem-ne.
 
 → [Contacte](/contacte/) · [Com treballem](/com-treballem/)

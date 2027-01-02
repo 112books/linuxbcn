@@ -19,7 +19,7 @@ No oferim un catàleg. Oferim solucions pensades per a situacions concretes.
 
 ---
 
-## Troba la teva situació
+## Trobeu la vostra situació
 
 {{< perfils >}}
 
@@ -31,7 +31,7 @@ No oferim un catàleg. Oferim solucions pensades per a situacions concretes.
 
 ---
 
-## El teu projecte no encaixa aquí?
+## El vostre projecte no encaixa aquí?
 
 Treballem també a mida per a situacions que no entren en cap d'aquests perfils.
 

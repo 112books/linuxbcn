@@ -124,7 +124,7 @@ No cal un equip gran: cal tenir clar què es publica i què es conserva.
 
 ---
 
-## Si vens de WordPress
+## Si veniu de WordPress
 
 De vegades WordPress és la resposta correcta, i ho diem. Un equip editorial amb flux de revisions, una botiga amb estocs i pagaments o unes funcionalitats que depenen de complements molt concrets: aquí WordPress continua tenint sentit, i la feina és ordenar-lo en lloc de canviar-lo. És el que vam fer a [Carrer.cat](/projectes/carrer/).
 

@@ -2,7 +2,7 @@
 title: "Migrar de WordPress a una web estàtica"
 seo_title: "Migrar de WordPress a una web estàtica | LinuxBCN"
 subtitle: "Mateix contingut, molta menys maquinària"
-description: "Passem el teu WordPress a una web estàtica sense perdre URLs, imatges ni posicionament, i et deixem un editor que entens."
+description: "Passem el vostre WordPress a una web estàtica sense perdre URLs, imatges ni posicionament, i us deixem un editor que enteneu."
 weight: 1
 lastmod: "2026-11-18"
 casos: ["blog-pocallum", "migracio-blogger-9barrisimatge", "pocallum-estatic", "barcelona-big-blues-band"]
@@ -15,17 +15,17 @@ faq:
   - q: "Podré editar el web jo mateix, sense saber programar?"
     a: >-
       Sí. El web es publica amb un editor visual (Sveltia o Decap) que treballa sobre
-      fitxers de text: escrius, puges imatges i deses, i el canvi surt publicat. Inclou
-      una sessió de formació i les notes escrites perquè no depenguis de nosaltres.
+      fitxers de text: escriviu, pugeu imatges i deseu, i el canvi surt publicat. Inclou
+      una sessió de formació i les notes escrites perquè no depengueu de nosaltres.
   - q: "I els comentaris del blog antic?"
     a: >-
       Es conserven com a contingut estàtic dins de cada entrada, amb la seva data i autor.
-      Si vols comentaris nous, es pot connectar un servei extern —t'expliquem les opcions
+      Si voleu comentaris nous, es pot connectar un servei extern —us expliquem les opcions
       i el que implica per a la privacitat de qui comenta— o deixar-los tancats.
   - q: "Quant triga una migració?"
     a: >-
       Depèn del volum i del nombre d'adreces, no del tipus de web. Després de l'inventari
-      inicial et donem una data concreta; no fem estimacions abans de saber què hi ha.
+      inicial us donem una data concreta; no fem estimacions abans de saber què hi ha.
   - q: "Què passa amb el domini i el correu?"
     a: >-
       No es toquen. El domini i les bústies de correu són independents del web i es queden
@@ -50,22 +50,22 @@ Migrar a una web estàtica vol dir deixar de servir cada visita amb PHP i MySQL 
 
 Un WordPress té sentit quan hi ha molta gent editant, comandes i usuaris. Quan el web només **publica** —notícies, projectes, catàlegs, portfolis— la maquinària sobra i es converteix en una feina de manteniment permanent.
 
-Et reconeixeràs en algun d'aquests casos:
+Us reconeixereu en algun d'aquests casos:
 
 - El web publica contingut, però no ven res ni gestiona reserves.
-- Tens una pila de plugins i no sabries dir què fa cadascun.
+- Teniu una pila de plugins i no sabríeu dir què fa cadascun.
 - Les actualitzacions fan por: un dimarts qualsevol poden trencar el web.
 - El web va lent, sobretot al mòbil, i ho atribueixes a «la connexió».
-- Reps atacs de força bruta, correu brossa pel formulari o intents d'entrar a l'administrador.
+- Rebeu atacs de força bruta, correu brossa pel formulari o intents d'entrar a l'administrador.
 - Ningú de l'equip s'atreveix a tocar el web sense por d'espatllar-lo.
 
 Cap d'aquests problemes és un defecte de WordPress. És el cost de fer servir una plataforma pensada per a una altra feina.
 
-Si vols veure-ho aplicat al teu cas, mira els perfils per a [associacions i entitats de barri](/solucions/associacions/) i per a [mitjans i editorials](/solucions/mitjans-editorials/).
+Si voleu veure-ho aplicat al vostre cas, mireu els perfils per a [associacions i entitats de barri](/solucions/associacions/) i per a [mitjans i editorials](/solucions/mitjans-editorials/).
 
 ## Quan NO ho recomanem
 
-No tot es pot —ni s'ha de— passar a estàtic. Si ets en algun d'aquests casos, t'ho diem abans de començar:
+No tot es pot —ni s'ha de— passar a estàtic. Si sou en algun d'aquests casos, us ho diem abans de començar:
 
 - **Botiga complexa:** estocs, variants, cupons, pagaments i enviaments. WooCommerce fa aquesta feina i una web estàtica no la substitueix.
 - **Flux editorial amb molts rols:** calendaris de publicació, aprovacions, diversos equips. Si hi ha deu persones editant cada dia, el CMS amb base de dades sovint és el que toca.
@@ -104,21 +104,21 @@ No fem servir exemples genèrics. Aquestes són dades de projectes que hem porta
 - **Correu i domini:** no es toquen. Són independents del web.
 - **Analítica:** si venies de Google Analytics, es pot substituir per una analítica sense cookies que no rastreja persones.
 
-## Què necessitem de tu
+## Què necessitem de vosaltres
 
 Accés al panell del WordPress, el domini i l'allotjament actual, i una persona que validi el contingut. La resta és feina nostra.
 
 ## Abans de decidir-ho
 
 - [Com sortir de WordPress sense perdre res](/guies/sortir-de-wordpress/) — ordre, inventari i paritat d'URLs.
-- [Hugo o WordPress: quan et convé cada opció](/guies/hugo-vs-wordpress/) — la comparació honesta.
-- [El teu WordPress va lent o t'han atacat](/guies/wordpress-lent-o-insegur/) — diagnòstic abans de solució.
+- [Hugo o WordPress: quan us convé cada opció](/guies/hugo-vs-wordpress/) — la comparació honesta.
+- [El vostre WordPress va lent o us han atacat](/guies/wordpress-lent-o-insegur/) — diagnòstic abans de solució.
 - [Migrar de Blogger a una web pròpia](/guies/migrar-de-blogger/) — el cas de 9 Barris Imatge.
 
 {{< faq >}}
 
-## Parlem del teu WordPress
+## Parlem del vostre WordPress
 
-Explica'ns què tens i què et molesta. Si la migració no és la solució, també t'ho direm.
+Expliqueu-nos què teniu i què us molesta. Si la migració no és la solució, també us ho direm.
 
 → [Contacte](/contacte/) · [Com treballem](/com-treballem/)

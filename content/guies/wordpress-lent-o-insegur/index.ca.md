@@ -1,5 +1,5 @@
 ---
-title: "El teu WordPress va lent o t'han atacat: com saber què passa"
+title: "El vostre WordPress va lent o us han atacat: com saber què passa"
 seo_title: "WordPress lent o atacat: què fer | LinuxBCN"
 subtitle: "Diagnòstic abans de solució: mesurar, no endevinar"
 description: "Per què un WordPress es torna lent o rep atacs, com diagnosticar-ho amb dades i quines solucions tenen sentit segons el cas."
@@ -17,7 +17,7 @@ faq:
   - q: "Actualitzar sempre ajuda?"
     a: >-
       Actualitzar tanca forats coneguts, però no arregla un web pesat ni un servidor saturat. I una
-      actualització sense còpia prèvia pot deixar-te el web a mitges.
+      actualització sense còpia prèvia pot deixar-vos el web a mitges.
   - q: "He de reinstal·lar-ho tot?"
     a: >-
       Gairebé mai. Primer se separen les causes: maquinària, plugins, contingut, trànsit o atac. La
@@ -46,7 +46,7 @@ Un WordPress lent o atacat gairebé mai té una sola causa. Es diagnostica **mes
 
 - Mesura el temps de resposta del servidor amb una pàgina simple.
 - Mesura el pes i el nombre de fitxers de la portada.
-- Mira l'historial d'accessos: intents repetits a `wp-login` o a `xmlrpc`.
+- Mireu l'historial d'accessos: intents repetits a `wp-login` o a `xmlrpc`.
 - Comprova l'espai i la salut de la base de dades.
 - Revisa quins plugins estan actius i quins no s'han actualitzat mai.
 - Comprova certificat, còpies i versió de PHP.

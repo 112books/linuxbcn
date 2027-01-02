@@ -26,8 +26,8 @@ faq:
       política de privacitat i limitar el que es recull.
   - q: "Perdré informació respecte de Google Analytics?"
     a: >-
-      Perdràs el que no necessites: atribució publicitària, perfils de visitants i seguiment entre
-      webs. Guanyaràs dades que entens, que no canvien cada mes de criteri i que no obliguen a
+      Perdreu el que no necessiteu: atribució publicitària, perfils de visitants i seguiment entre
+      webs. Guanyareu dades que enteneu, que no canvien cada mes de criteri i que no obliguen a
       exposar els visitants a tercers.
   - q: "Què és exactament una auditoria RGPD?"
     a: >-
@@ -40,7 +40,7 @@ faq:
       fa servir. Revisem WCAG 2.1 AA: contrast, teclat, focus, formularis, estructura semàntica.
   - q: "Em podeu fer l'auditoria si el web no l'heu fet vosaltres?"
     a: >-
-      Sí. Mirem el que hi ha, encara que l'hagi fet un altre. Si cal tocar codi, t'ho diem amb
+      Sí. Mirem el que hi ha, encara que l'hagi fet un altre. Si cal tocar codi, us ho diem amb
       el detall i el pressupost per separat.
 ---
 
@@ -91,12 +91,12 @@ Si el que cal revisar és la base tècnica del web —velocitat, accessibilitat,
 
 ## Una advertència honesta
 
-Aquesta feina no et farà vendre més per si sola. Et farà entendre què passa al web amb dades que no t'has de creure per fe i et traurà un risc legal de sobre. Si el que busques és atribució publicitària perfecta, no és el nostre servei i t'ho direm.
+Aquesta feina no us farà vendre més per si sola. Us farà entendre què passa al web amb dades que no us heu de creure per fe i us traurà un risc legal de sobre. Si el que busqueu és atribució publicitària perfecta, no és el nostre servei i us ho direm.
 
 {{< faq >}}
 
 ## Parlem-ne
 
-Tens web però no saps què hi passa? Tens textos legals que no tenen res a veure amb el que fa el codi?
+Teniu web però no sabeu què hi passa? Teniu textos legals que no tenen res a veure amb el que fa el codi?
 
 → [Contacte](/contacte/) · [Com treballem](/com-treballem/)

@@ -19,8 +19,8 @@
     <div class="contacte-form-bloc">
       <div class="contacte-intro">
         {{ if $ca }}
-        <p>Explica'ns la teva situació. No cal que tinguis clar el que necessites — sovint la conversa inicial és la part més útil.</p>
-        <p>Responem per correu, amb criteri i sense pressa. Si el que descrips no és el que fem, t'ho diem amb honestedat.</p>
+        <p>Expliqueu-nos la vostra situació. No cal que tingueu clar el que necessiteu — sovint la conversa inicial és la part més útil.</p>
+        <p>Responem per correu, amb criteri i sense pressa. Si el que descriviu no és el que fem, us ho diem amb honestedat.</p>
         {{ else }}
         <p>Tell us about your situation. You don't need to have everything figured out — the initial conversation is often the most useful part.</p>
         <p>We reply by email, with care and without rushing. If what you describe isn't what we do, we'll tell you honestly.</p>
@@ -45,11 +45,11 @@
         <div class="form-step active" id="step-1">
           <div class="step-label" aria-hidden="true">
             <span class="step-num">01</span>
-            <span class="step-text">{{ cond $ca "En que et podem ajudar?" "How can we help you?" }}</span>
+            <span class="step-text">{{ cond $ca "En què us podem ajudar?" "How can we help you?" }}</span>
           </div>
 
           <fieldset class="opcions-fieldset" id="tipus-fieldset" aria-describedby="tipus-error">
-            <legend class="visually-hidden">{{ cond $ca "En que et podem ajudar?" "How can we help you?" }}</legend>
+            <legend class="visually-hidden">{{ cond $ca "En què us podem ajudar?" "How can we help you?" }}</legend>
             <div class="opcions-grid">
             <label class="opcio">
               <input type="radio" name="tipus" value="artista-music" required>
@@ -107,11 +107,11 @@
         <div class="form-step" id="step-2">
           <div class="step-label">
             <span class="step-num">02</span>
-            <span class="step-text" id="step2-title" tabindex="-1">{{ cond $ca "Explica'ns la teva situació" "Tell us about your situation" }}</span>
+            <span class="step-text" id="step2-title" tabindex="-1">{{ cond $ca "Expliqueu-nos la vostra situació" "Tell us about your situation" }}</span>
           </div>
 
           <div class="form-group">
-            <label for="nom" class="form-label">{{ cond $ca "Com et dius?" "Your name" }}</label>
+            <label for="nom" class="form-label">{{ cond $ca "Com us dieu?" "Your name" }}</label>
             <input type="text" id="nom" name="nom" class="form-input" placeholder="{{ cond $ca "Nom o nom del projecte" "Name or project name" }}" autocomplete="name" required aria-describedby="nom-error">
             <p class="field-error" id="nom-error" aria-live="polite"></p>
           </div>
@@ -129,13 +129,13 @@
           </div>
 
           <div class="form-group hidden" id="checks-group">
-            <div class="form-label" id="checks-label">{{ cond $ca "Què t'interessa?" "What are you looking for?" }}</div>
+            <div class="form-label" id="checks-label">{{ cond $ca "Què us interessa?" "What are you looking for?" }}</div>
             <div class="checks-list" id="checks-list"></div>
           </div>
 
           <div class="form-group">
-            <label for="missatge" class="form-label">{{ cond $ca "Descriu la teva situació" "Describe your situation" }}</label>
-            <textarea id="missatge" name="missatge" class="form-textarea" rows="5" aria-describedby="missatge-error" placeholder="{{ cond $ca "Explica'ns on ets i on voldries arribar. No cal que sigui llarg." "Tell us where you are and where you'd like to go. It doesn't need to be long." }}" required></textarea>
+            <label for="missatge" class="form-label">{{ cond $ca "Descriviu la vostra situació" "Describe your situation" }}</label>
+            <textarea id="missatge" name="missatge" class="form-textarea" rows="5" aria-describedby="missatge-error" placeholder="{{ cond $ca "Expliqueu-nos on sou i on voldríeu arribar. No cal que sigui llarg." "Tell us where you are and where you'd like to go. It doesn't need to be long." }}" required></textarea>
             <p class="field-error" id="missatge-error" aria-live="polite"></p>
           </div>
 
@@ -170,7 +170,7 @@
           <div class="form-done">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" width="52" height="52"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
             <h2>{{ cond $ca "Rebut." "Got it." }}</h2>
-            <p>{{ cond $ca "Hem rebut la teva consulta. Respondrem per correu, normalment en menys de 48h." "We've received your enquiry. We'll reply by email, usually within 48 hours." }}</p>
+            <p>{{ cond $ca "Hem rebut la vostra consulta. Respondrem per correu, normalment en menys de 48h." "We've received your enquiry. We'll reply by email, usually within 48 hours." }}</p>
           </div>
         </div>
 
@@ -184,7 +184,7 @@
       <p class="contacte-note">
         {{ if $ca }}
           Treballem per correu. És asíncron, queda registre i ens permet respondre amb criteri.<br><br>
-          No donem telèfon. Si tens un dubte tècnic puntual o no saps per on començar, <a href="{{ $malditasURL }}">MalditasMaquinas</a> pot ajudar-te.
+          No donem telèfon. Si teniu un dubte tècnic puntual o no sabeu per on començar, <a href="{{ $malditasURL }}">MalditasMaquinas</a> us pot ajudar.
         {{ else }}
           We work by email. It's asynchronous, keeps a record and lets us respond thoughtfully.<br><br>
           We don't give out a phone number. For specific technical questions or if you're not sure where to start, <a href="{{ $malditasURL }}">MalditasMaquinas</a> can help.

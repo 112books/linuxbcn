@@ -118,11 +118,11 @@ Requisits: **Hugo extended ≥ 0.158** (provat amb 0.164 i 0.168) i Pagefind, qu
 
 ## Què no hi és
 
-Ho diem abans que ho trobis tu:
+Ho diem abans que ho trobeu:
 
 - **Només en català.** Els textos de les plantilles són en català, i també els formats de data i de número; no hi ha catàleg d'idiomes.
 - **Un sol idioma per lloc.** No està preparat per a un web bilingüe amb contingut duplicat.
-- **Comentaris i analítica són de fora.** giscus i GoatCounter són serveis que s'activen si els vols; el tema no n'inclou cap d'alternatiu.
+- **Comentaris i analítica són de fora.** giscus i GoatCounter són serveis que s'activen si els voleu; el tema no n'inclou cap d'alternatiu.
 - **No porta gestor de continguts.** El blog de Pocallum publica amb Sveltia CMS, però això és del blog, no del tema.
 - **Sense mode fosc.** El disseny és d'una sola pell.
 
@@ -156,6 +156,6 @@ Ho diem abans que ho trobis tu:
 
 ## El codi és vostre
 
-Si tens un blog de fotografia amb arxiu, et pots estalviar la feina que vam fer nosaltres. El tema és teu sota llicència MIT: pots fer-lo servir, modificar-lo i publicar-lo, també comercialment, amb una sola condició: deixar-hi el text de la llicència.
+Si teniu un blog de fotografia amb arxiu, us podeu estalviar la feina que vam fer nosaltres. El tema és vostre sota llicència MIT: podeu fer-lo servir, modificar-lo i publicar-lo, també comercialment, amb una sola condició: deixar-hi el text de la llicència.
 
-I si vols el tema però no vols tocar-lo, o necessites un web com aquest per al teu projecte, des de LinuxBCN ens n'encarreguem.
+I si voleu el tema però no voleu tocar-lo, o necessiteu un web com aquest per al vostre projecte, des de LinuxBCN ens n'encarreguem.

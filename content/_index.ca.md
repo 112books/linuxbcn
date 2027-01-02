@@ -12,7 +12,7 @@ draft: false
 
 {{< perfils >}}
 
-Si el teu projecte no encaixa exactament en cap d'aquests, parlem igualment. Cada situació és diferent.
+Si el vostre projecte no encaixa exactament en cap d'aquests, parlem igualment. Cada situació és diferent.
 
 ---
 

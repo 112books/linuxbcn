@@ -34,7 +34,7 @@ a colze amb l'equip d'El Globus Vermell, i la seva exigència i el seu bon fer e
 
 - **L'aposta per deixar enrere [WordPress](https://wordpress.org/):** hem simplificat el projecte combinant [Hugo Server](https://gohugo.io/), [Sveltia CMS](https://github.com/sveltia/sveltia-cms) i mapes lliures
 - **Mapes lliures amb l'estètica del projecte:** [OpenStreetMap](https://www.openstreetmap.org/), [Leaflet](https://leafletjs.com/) i [Stadia Maps](https://stadiamaps.com/), adaptats al disseny que demanaven les guies
-- **Geolocalització:** el mapa et pot situar, que és on agafa més sentit quan es consulta des del mòbil, al carrer
+- **Geolocalització:** el mapa us pot situar, que és on agafa més sentit quan es consulta des del mòbil, al carrer
 - **Com una app al telèfon:** la webapp es pot [instal·lar a la pantalla d'inici del mòbil](https://guiesbarcelona.elglobusvermell.org/instal-la-al-mobil/), tant a iPhone com a Android
 - **Gestor de continguts a mida:** hem adaptat [Sveltia CMS](https://github.com/sveltia/sveltia-cms) a les necessitats del projecte i hem [aportat la traducció al català](https://github.com/sveltia/sveltia-cms/pull/867) a la comunitat
 - **Independència tecnològica:** funciona en ordinadors, tauletes i, que era l'objectiu, telèfons de qualsevol marca; només cal un navegador i dades

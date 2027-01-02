@@ -41,15 +41,15 @@ Quan s'acaba el temps, l'**alarma** sona fins que la pares. Durant el compte enr
 
 Cada bany acabat queda apuntat en un **registre** amb la data i la durada, que es pot exportar en CSV. I el que és més útil: el rellotge porta el **compte de les còpies** que han passat per cada bany i avisa quan la dissolució de treball està esgotada.
 
-Els límits de partida són els que recomana el fabricant per a 1 litre i còpies de 20×25 cm (ILFORD MULTIGRADE 1+9, 100 còpies; ILFOSTOP 1+19, 60 còpies de paper RC; RAPID FIXER 1+4, 40 còpies), i es poden adaptar a la teva química i a la teva manera de treballar.
+Els límits de partida són els que recomana el fabricant per a 1 litre i còpies de 20×25 cm (ILFORD MULTIGRADE 1+9, 100 còpies; ILFOSTOP 1+19, 60 còpies de paper RC; RAPID FIXER 1+4, 40 còpies), i es poden adaptar a la vostra química i a la vostra manera de treballar.
 
 {{< gallery "02-control-horari.png" "04-ajustos-quimica.png" >}}
 
 ---
 
-## Cap avís no et vetllarà el paper
+## Cap avís no us vetllarà el paper
 
-Hi ha un risc que no és el rellotge: una finestra de WhatsApp o una trucada que entra encén la pantalla i vetlla el full. Cap aplicació web no pot silenciar les notificacions del telèfon, per això el rellotge, abans d'engegar un compte enrere, et recorda de posar el dispositiu en **mode avió** o en **No molestar**. El recordatori surt un cop per sessió i es pot desactivar des del panell d'ajustos.
+Hi ha un risc que no és el rellotge: una finestra de WhatsApp o una trucada que entra encén la pantalla i vetlla el full. Cap aplicació web no pot silenciar les notificacions del telèfon, per això el rellotge, abans d'engegar un compte enrere, us recorda de posar el dispositiu en **mode avió** o en **No molestar**. El recordatori surt un cop per sessió i es pot desactivar des del panell d'ajustos.
 
 ---
 
@@ -65,9 +65,9 @@ També està fet per a **aparells vells**: funciona amb iOS 9, amb pantalles de 
 
 ## Com instal·lar-lo
 
-1. Obre **[112books.github.io/rellotge-laboratori](https://112books.github.io/rellotge-laboratori/)** en el navegador que facis servir (Safari, Chrome, Firefox, Edge…). Va igual en un mòbil, una tauleta o un ordinador.
+1. Obriu **[112books.github.io/rellotge-laboratori](https://112books.github.io/rellotge-laboratori/)** en el navegador que feu servir (Safari, Chrome, Firefox, Edge…). Va igual en un mòbil, una tauleta o un ordinador.
 2. Toca **Compartir → Afegeix a la pantalla d'inici**. A partir d'aquí s'obre a pantalla completa i ja funciona sense internet.
-3. Si el vols del tot independent de la xarxa: descarrega el [ZIP del projecte](https://github.com/112books/rellotge-laboratori/archive/refs/heads/main.zip) o el [fitxer únic HTML](https://github.com/112books/rellotge-laboratori/raw/main/dist/rellotge-laboratori.html), que porta tot el codi a dins i s'obre amb dos tocs.
+3. Si el voleu del tot independent de la xarxa: descarregueu el [ZIP del projecte](https://github.com/112books/rellotge-laboratori/archive/refs/heads/main.zip) o el [fitxer únic HTML](https://github.com/112books/rellotge-laboratori/raw/main/dist/rellotge-laboratori.html), que porta tot el codi a dins i s'obre amb dos tocs.
 4. Per provar-lo en local: `python3 eines/servidor-local.py` i obrir `http://localhost:8080`.
 
 ---
@@ -82,7 +82,7 @@ Zero Google Analytics, zero scripts de tercers, zero peticions externes. Es pot 
 
 ## Es pot patrocinar
 
-Aquesta eina la fan servir fotògrafs de cambra fosca, escoles i tallers. La proposem entre dos: **LinuxBCN.com**, que la desenvolupa i la manté, i **[Llumàtics](https://linuxbcn.com/ca/projectes/llumatics/)**, l'escola de fotografia química de Barcelona, que la fa servir a les classes i als tallers. Si tens un negoci relacionat amb la fotografia analògica —**fabricant o distribuïdor de química de laboratori, de paper fotogràfic, de pel·lícula, de cubetes o de material de cambra fosca**— pots col·laborar de tres maneres:
+Aquesta eina la fan servir fotògrafs de cambra fosca, escoles i tallers. La proposem entre dos: **LinuxBCN.com**, que la desenvolupa i la manté, i **[Llumàtics](https://linuxbcn.com/ca/projectes/llumatics/)**, l'escola de fotografia química de Barcelona, que la fa servir a les classes i als tallers. Si teniu un negoci relacionat amb la fotografia analògica —**fabricant o distribuïdor de química de laboratori, de paper fotogràfic, de pel·lícula, de cubetes o de material de cambra fosca**— podeu col·laborar de tres maneres:
 
 - **Gold · patrocinador principal (500 €/any o 50 €/mes)** — el vostre nom o logotip **dins l'aplicació** (al peu i als crèdits del panell d'ajustos), amb un enllaç específic i una **recomanació dels vostres productes** a la mateixa aplicació.
 - **Silver · patrocinador (150 €/any o 15 €/mes)** — logotip i enllaç a aquesta pàgina i a la pàgina de Llumàtics, en els tres idiomes (català, castellà i anglès).
@@ -94,7 +94,7 @@ Tot és sempre material de fotografia analògica i tot és sempre **en vermell s
 
 ## Convida'm a un chupito de Rodinal
 
-El rellotge és gratuït i es manté amb temps voluntari. Si t'ha estalviat una còpia o una estona a la cambra fosca i vols contribuir a pagar les hores de proves, escriu-nos des de la [pàgina de contacte](/contacte/) i t'expliquem com fer-ho (Bizum o transferència): les dades no es publiquen aquí.
+El rellotge és gratuït i es manté amb temps voluntari. Si us ha estalviat una còpia o una estona a la cambra fosca i voleu contribuir a pagar les hores de proves, escriviu-nos des de la [pàgina de contacte](/contacte/) i us expliquem com fer-ho (Bizum o transferència): les dades no es publiquen aquí.
 
 → [112books.github.io/rellotge-laboratori](https://112books.github.io/rellotge-laboratori/)
 → [Codi font a GitHub](https://github.com/112books/rellotge-laboratori)

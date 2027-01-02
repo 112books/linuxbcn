@@ -32,7 +32,7 @@ El sistema genera un fitxer diari per cada projecte. Al final de cada sessió, s
 
 ![Registre diari d'una sessió de treball amb Client 01](gestor-hores-sessio.png)
 
-Quan vols la visió global d'un projecte, el report complet s'genera amb `/time-report`:
+Quan voleu la visió global d'un projecte, el report complet s'genera amb `/time-report`:
 
 ![Report complet: totals, hores per dia, activitat setmanal, evolució acumulada, pressupost i rentabilitat](gestor-hores-report.png)
 

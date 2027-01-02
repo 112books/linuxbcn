@@ -2,14 +2,14 @@
 title: "Web a mida"
 seo_title: "Web i programari a mida a Barcelona | LinuxBCN"
 subtitle: "Un web que encaixa amb el projecte, no amb una plantilla"
-description: "Webs i programari a mida a Barcelona: lleugers, accessibles i editables per tu, amb formació i sense dependències de cap plataforma."
+description: "Webs i programari a mida a Barcelona: lleugers, accessibles i editables per vosaltres, amb formació i sense dependències de cap plataforma."
 weight: 2
 lastmod: "2026-11-18"
 casos: ["bratia", "llumatics", "machiroku", "nau-bostik"]
 faq:
   - q: "Podré editar el web jo mateix, sense programar?"
     a: >-
-      Sí. El web es publica amb un editor visual sobre fitxers de text: escrius, puges imatges,
+      Sí. El web es publica amb un editor visual sobre fitxers de text: escriviu, pugeu imatges,
       deses i el canvi surt publicat. Inclou formació i notes escrites perquè no depenguis de
       nosaltres per canviar un text o afegir una foto.
   - q: "Quant costa un web així?"
@@ -19,17 +19,17 @@ faq:
       funcionament és a [Com treballem](/com-treballem/); no donem xifres abans de saber-ho.
   - q: "Treballeu amb la feina d'un dissenyador o dissenyadora?"
     a: >-
-      Sí, i és habitual. Si ja tens identitat visual o un disseny fet, el respectem i el portem
-      al web. Si no en tens, la construïm junts a partir del que el projecte necessita.
+      Sí, i és habitual. Si ja teniu identitat visual o un disseny fet, el respectem i el portem
+      al web. Si no en teniu, la construïm junts a partir del que el projecte necessita.
   - q: "Podem vendre des del web?"
     a: >-
-      Sí, si és una botiga senzilla: catàleg, comandes i pagament. Si necessites estocs complexos,
-      variants, cupons i enviaments, t'ho direm clarament: hi ha plataformes que fan això millor
+      Sí, si és una botiga senzilla: catàleg, comandes i pagament. Si necessiteu estocs complexos,
+      variants, cupons i enviaments, us ho direm clarament: hi ha plataformes que fan això millor
       que una web feta a mida i no té sentit forçar-la.
   - q: "Què passa amb el domini i el correu?"
     a: >-
-      Són teus i es queden al teu nom. Nosaltres els configurem i els deixem funcionant, però
-      no els retenim: si un dia marxem, se'n van amb tu.
+      Són vostres i es queden al vostre nom. Nosaltres els configurem i els deixem funcionant, però
+      no els retenim: si un dia marxeu, se'n van amb vosaltres.
 howto:
   name: "Com construïm un web a mida"
   description: "El procés de LinuxBCN per dissenyar i construir un web a mida: escoltar, estructurar, construir i acompanyar."
@@ -55,32 +55,32 @@ La majoria de webs que veiem tenen el problema invers: una plantilla amb vint se
 - **Artistes, músics i bandes** que volen una web pròpia i no dependre d'un perfil en una plataforma.
 - **Espais culturals i col·lectius** que necessiten informar i, sovint, gestionar coses.
 - **Microempreses i professionals** que volen una presència coherent amb la seva manera de treballar.
-- **Projectes que venen d'un WordPress** que ja no poden mantenir: en aquest cas, comença per [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
+- **Projectes que venen d'un WordPress** que ja no poden mantenir: en aquest cas, comenceu per [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
 
 ## Què inclou
 
-- Disseny a mida, amb la teva identitat o construïda des de zero.
+- Disseny a mida, amb la vostra identitat o construïda des de zero.
 - Estructura de continguts pensada per créixer sense refeta.
 - **Editor visual** perquè l'equip publiqui sense codi.
 - Multidioma (català i anglès com a mínim) quan el projecte ho necessita.
 - Imatges optimitzades, HTML semàntic, accessibilitat WCAG AA.
-- Formularis que arriben al teu correu sense serveis intermediaris.
-- Analítica sense cookies, si en vols.
+- Formularis que arriben al vostre correu sense serveis intermediaris.
+- Analítica sense cookies, si en voleu.
 - Formació i notes escrites.
 
 ## Què no inclou
 
 - **Botigues complexes.** Catàlegs petits sí; estocs, variants, cupons i enviaments, no.
-- **Sistemes de socis o cursos tancats.** Si el projecte ho necessita, t'ho diem i busquem l'opció que encaixi, encara que no sigui nostra.
+- **Sistemes de socis o cursos tancats.** Si el projecte ho necessita, us ho diem i busquem l'opció que encaixi, encara que no sigui nostra.
 - **Màrqueting.** No venem publicitat ni gestió de xarxes.
 
 ## Programari a mida, quan el web ha de fer coses
 
-Un web deixa de ser un fulletó quan ha de gestionar coses: socis, inscripcions, votacions, concursos, hores, permisos o pagaments. En aquest punt no cal una plataforma més gran; cal **programari fet a mida** per a la feina concreta, amb les dades al teu servidor i sense llicències que et lliguin.
+Un web deixa de ser un fulletó quan ha de gestionar coses: socis, inscripcions, votacions, concursos, hores, permisos o pagaments. En aquest punt no cal una plataforma més gran; cal **programari fet a mida** per a la feina concreta, amb les dades al vostre servidor i sense llicències que us lliguin.
 
 És el mateix equip i el mateix criteri que quan construïm un web, però amb més codi i més decisions de producte. Ho hem fet per a un col·lectiu fotogràfic que gestiona socis, concursos i votacions ([Taro Photo App](/projectes/taro-photo-app/)) i per al vot públic d'una exposició, amb un vot per persona i dispositiu i sense recollir dades personals ([Votació del públic](/projectes/votacio-public/)).
 
-I quan no cal: si el problema es resol amb una eina que ja existeix, t'ho direm. No fem programari per fer programari.
+I quan no cal: si el problema es resol amb una eina que ja existeix, us ho direm. No fem programari per fer programari.
 
 → [Què comporta una aplicació web](/serveis/aplicacio-web/)
 
@@ -104,7 +104,7 @@ Formació, notes escrites i una posada en marxa acompanyada. El web ha de quedar
 
 ## Abans de decidir
 
-Si dubtes entre fer el web a mida i mantenir el WordPress que ja tens, [la comparació honesta entre Hugo i WordPress](/guies/hugo-vs-wordpress/) et pot estalviar la trucada.
+Si dubteu entre fer el web a mida i mantenir el WordPress que ja teniu, [la comparació honesta entre Hugo i WordPress](/guies/hugo-vs-wordpress/) us pot estalviar la trucada.
 
 ## Tecnologia
 
@@ -112,8 +112,8 @@ Hugo genera el web; el resultat són fitxers estàtics que no depenen d'una base
 
 {{< faq >}}
 
-## Parlem del teu web
+## Parlem del vostre web
 
-Explica'ns què tens al cap i què has provat. Si el que necessites no és una web nova, també t'ho direm.
+Expliqueu-nos què teniu al cap i què heu provat. Si el que necessiteu no és una web nova, també us ho direm.
 
 → [Contacte](/contacte/) · [Com treballem](/com-treballem/)

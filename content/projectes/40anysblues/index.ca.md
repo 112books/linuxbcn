@@ -65,7 +65,7 @@ Sobirania total de les dades: el repositori és públic, el web és independent,
 La portada original pesava 3,5 MB; ara pesa 528 KB. Els tres idiomes (català, castellà, anglès) comparteixen
 el mateix contingut: els noms es mantenen i els textos se situen en context local, no en traducció literal.
 
-**Reutilització intel·ligent del contingut:** cada músic portava associada una llista de referències externes (músics de referència, músics vius admirats, grups emblemàtics). En lloc d'esborrar-la, s'ha convertit en hipervincles interns i externs: des de la fitxa de qualsevol músic pots arribar als seus mestres, als seus companys de banda, als seus col·laboradors i als seus influents.
+**Reutilització intel·ligent del contingut:** cada músic portava associada una llista de referències externes (músics de referència, músics vius admirats, grups emblemàtics). En lloc d'esborrar-la, s'ha convertit en hipervincles interns i externs: des de la fitxa de qualsevol músic podeu arribar als seus mestres, als seus companys de banda, als seus col·laboradors i als seus influents.
 
 **Dinamisme:** cada vegada que es carrega la portada, un músic destacat surt de forma aleatòria, perquè mai es vegi la mateixa cara dues vegades seguides. El web no és estàtic, sinó viu.
 

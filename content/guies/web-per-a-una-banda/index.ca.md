@@ -2,7 +2,7 @@
 title: "Què ha de tenir el web d'una banda"
 seo_title: "Què ha de tenir el web d'una banda | LinuxBCN"
 subtitle: "Les quatre preguntes que tothom es fa en arribar, i com es responen"
-description: "Què ha de respondre el web d'una banda, què no cal posar-hi i com saber si et convé una plantilla. Amb una llista per repassar abans de contractar res."
+description: "Què ha de respondre el web d'una banda, què no cal posar-hi i com saber si us convé una plantilla. Amb una llista per repassar abans de contractar res."
 weight: 5
 date: "2026-11-19"
 lastmod: "2026-11-19"
@@ -38,7 +38,7 @@ faq:
 
 ## La resposta curta
 
-El web d'una banda no és un aparador: és **la peça on algú que no et coneix decideix si t'escolta, si et contracta o si passa de llarg**. Ho fa en pocs segons i amb quatre preguntes: qui sou, com sona, quan toqueu i com us contracto. Si les respon sense fer pensar, la resta és decoració.
+El web d'una banda no és un aparador: és **la peça on algú que no us coneix decideix si us escolta, si us contracta o si passa de llarg**. Ho fa en pocs segons i amb quatre preguntes: qui sou, com sona, quan toqueu i com us contracto. Si les respon sense fer pensar, la resta és decoració.
 
 ## Les quatre preguntes
 
@@ -64,30 +64,30 @@ Una pàgina pensada per a sales, festivals i mitjans: formats (solo, trio, big b
 - **Un blog aturat des de fa dos anys.** És pitjor que no tenir-ne: dona la imatge que el projecte està parat.
 - **Animacions i efectes** que no aporten res. Si el web triga a carregar-se, el disc no es reprodueix.
 - **Seccions buides** de plantilla: una galeria amb dues fotos, una pàgina de premsa sense retalls, una botiga sense res a vendre.
-- **Bàner de cookies** si no tens cap galeta de seguiment. La majoria de webs de banda que fem no en tenen.
-- **Comptador de visites** al peu. No interessa el públic i et delata.
+- **Bàner de cookies** si no teniu cap galeta de seguiment. La majoria de webs de banda que fem no en tenen.
+- **Comptador de visites** al peu. No interessa el públic i us delata.
 
-## Si ja ho tens tot a les plataformes, per què una web?
+## Si ja ho teniu tot a les plataformes, per què una web?
 
-Perquè les xarxes serveixen per arribar als qui ja et segueixen, i la web és l'única peça que és teva: no depèn d'un algoritme, no desapareix si una plataforma tanca i és el que troba qui busca el teu nom. No competeixen: el web llegeix Instagram, Spotify i YouTube i els mostra al costat del que és teu.
+Perquè les xarxes serveixen per arribar als qui ja us segueixen, i la web és l'única peça que és vostra: no depèn d'un algoritme, no desapareix si una plataforma tanca i és el que troba qui busca el vostre nom. No competeixen: el web llegeix Instagram, Spotify i YouTube i els mostra al costat del que és vostre.
 
-## Quan encara et convé una plantilla
+## Quan encara us convé una plantilla
 
-Sigues sincer amb tu mateix: si toques dues vegades l'any, no has publicat cap disc i la teva presència és sobretot Instagram, una plantilla senzilla ben editada et fa la feina i no necessites res més. Una web a mida té sentit quan hi ha catàleg, agenda continuada, contractació o més d'una llengua — és a dir, quan el contingut es repeteix i es desactualitza, i mantenir-lo a mà ja costa més que tenir-lo bé.
+Sigueu sincers amb vosaltres mateixos: si toqueu dues vegades l'any, no heu publicat cap disc i la vostra presència és sobretot Instagram, una plantilla senzilla ben editada us fa la feina i no necessiteu res més. Una web a mida té sentit quan hi ha catàleg, agenda continuada, contractació o més d'una llengua — és a dir, quan el contingut es repeteix i es desactualitza, i mantenir-lo a mà ja costa més que tenir-lo bé.
 
 ## Una llista per repassar abans de contractar res
 
 1. Qui l'haurà d'actualitzar i a quin ritme.
 2. Si l'agenda s'actualitza sola o a mà.
 3. Si els discos tindran URL pròpia i enllaços per plataforma.
-4. Com es farà la migració del que ja tens, i si es conserven les adreces.
+4. Com es farà la migració del que ja teniu, i si es conserven les adreces.
 5. Si funcionarà en mòbil sense haver d'ampliar la pantalla.
-6. Si un dia podràs marxar amb els textos i les imatges.
-7. Si qui te'l fa t'explica com funciona. Si no ho fa, és un senyal.
+6. Si un dia podreu marxar amb els textos i les imatges.
+7. Si qui us el fa us explica com funciona. Si no ho fa, és un senyal.
 
 ## Com ho resolem nosaltres
 
-Fem servir una base consolidada amb els mateixos vuit elements a tots els projectes de música — els tens explicats a [solucions per a músics](/solucions/musics/) — i la personalitzem a fons: estètica, estructura, textos i integracions.
+Fem servir una base consolidada amb els mateixos vuit elements a tots els projectes de música — els teniu explicats a [solucions per a músics](/solucions/musics/) — i la personalitzem a fons: estètica, estructura, textos i integracions.
 
 Tres casos que ho mostren:
 
@@ -99,7 +99,7 @@ Tres casos que ho mostren:
 
 ## Seguir llegint
 
-- [Hugo o WordPress: quan et convé cada opció](/guies/hugo-vs-wordpress/)
+- [Hugo o WordPress: quan us convé cada opció](/guies/hugo-vs-wordpress/)
 - [Com sortir de WordPress sense perdre res](/guies/sortir-de-wordpress/)
 - [Com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/)
 

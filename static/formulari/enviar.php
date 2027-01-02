@@ -200,7 +200,7 @@ foreach ($comanda as $k => $v) $comandaText .= "$k: $v\n";
 $priv = $lang === 'en' ? 'https://linuxbcn.com/en/privacitat/' : 'https://linuxbcn.com/ca/privacitat/';
 $legalText = $lang === 'en'
     ? 'LinuxBCN · hola@linuxbcn.com · Barcelona<br>This email confirms your enquiry through linuxbcn.com. We use your data only to reply to you. See the <a href="' . $priv . '" style="color:#ad5209;">privacy policy</a>.'
-    : 'LinuxBCN · hola@linuxbcn.com · Barcelona<br>Aquest correu &eacute;s la confirmaci&oacute; de la teva consulta a linuxbcn.com. Fem servir les teves dades nom&eacute;s per respondre&#39;t. Consulta la <a href="' . $priv . '" style="color:#ad5209;">pol&iacute;tica de privacitat</a>.';
+    : 'LinuxBCN · hola@linuxbcn.com · Barcelona<br>Aquest correu &eacute;s la confirmaci&oacute; de la vostra consulta a linuxbcn.com. Fem servir les vostres dades nom&eacute;s per respondre-us. Consulteu la <a href="' . $priv . '" style="color:#ad5209;">pol&iacute;tica de privacitat</a>.';
 $legal = '<p style="color:#6f6f6a;font-size:11px;line-height:1.6;margin:0;">' . $legalText . '</p>';
 
 $msgEsc = $esc($missatge);
@@ -218,10 +218,10 @@ send_mail('hola@linuxbcn.com', $titleUs . ' - LinuxBCN', $nom, $email, $htmlUs, 
 
 // Confirmacio al visitant (nomes si el POST ve del nostre web)
 if ($ref === 'linuxbcn.com' || $ref === 'www.linuxbcn.com') {
-    $titleYou = $lang === 'en' ? 'We have received your enquiry' : 'Hem rebut la teva consulta';
+    $titleYou = $lang === 'en' ? 'We have received your enquiry' : 'Hem rebut la vostra consulta';
     $introYou = $lang === 'en'
         ? 'Thank you for writing to us. We have received your enquiry and will reply by email, usually within 48 hours. Here is a copy of what you sent us:'
-        : 'Gràcies per escriure\'ns. Hem rebut la teva consulta i et respondrem per correu, normalment en menys de 48 hores. Aquí tens una còpia del que ens has enviat:';
+        : 'Gràcies per escriure\'ns. Hem rebut la vostra consulta i us respondrem per correu, normalment en menys de 48 hores. Aquí teniu una còpia del que ens heu enviat:';
     if ($comanda) {
         $titleYou = $lang === 'en' ? 'We have received your order' : 'Hem rebut la vostra comanda';
         $introYou = $lang === 'en'
@@ -229,7 +229,7 @@ if ($ref === 'linuxbcn.com' || $ref === 'www.linuxbcn.com') {
             : 'Gràcies. Us enviarem la factura per correu i, quan hàgim rebut la transferència, la clau de llicència i l\'extensió. Aquesta és la còpia de la comanda:';
     }
     $htmlYou = email_frame($lang, $titleYou, $introYou, $rows, $msgEsc, $legal);
-    $textYou = $comanda ? $introYou . "\n\n" . $comandaText . "\nLinuxBCN - hola@linuxbcn.com" : ($lang === 'en' ? "Thank you for writing to us. We have received your enquiry and will reply by email, usually within 48 hours." : "Gracies per escriure'ns. Hem rebut la teva consulta i et respondrem per correu, normalment en menys de 48 hores.") . "\n\nMissatge:\n$missatge\n\nLinuxBCN - hola@linuxbcn.com";
+    $textYou = $comanda ? $introYou . "\n\n" . $comandaText . "\nLinuxBCN - hola@linuxbcn.com" : ($lang === 'en' ? "Thank you for writing to us. We have received your enquiry and will reply by email, usually within 48 hours." : "Gracies per escriure'ns. Hem rebut la vostra consulta i us respondrem per correu, normalment en menys de 48 hores.") . "\n\nMissatge:\n$missatge\n\nLinuxBCN - hola@linuxbcn.com";
     send_mail($email, $titleYou . ' - LinuxBCN', 'LinuxBCN', 'hola@linuxbcn.com', $htmlYou, $textYou);
 }
 

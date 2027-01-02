@@ -22,12 +22,12 @@ Utilitzem un comptador propi i **GoatCounter**, que **no instal·la cookies** i 
 
 ## Què desa el navegador (no són cookies)
 
-Dues dades queden només al teu navegador i no s'envien soles enlloc:
+Dues dades queden només al vostre navegador i no s'envien soles enlloc:
 
-- **Avís tancat:** si tanques l'avís del test gratuït, hi desem la data per no tornar-te'l a ensenyar en 30 dies (`localStorage`).
+- **Avís tancat:** si tanqueu l'avís del test gratuït, hi desem la data per no tornar-vos-el a ensenyar en 30 dies (`localStorage`).
 - **Web analitzat:** després del test, l'adreça i la nota es guarden mentre la pestanya és oberta, per omplir el formulari si demanes l'auditoria (`sessionStorage`).
 
-Les pots esborrar des del navegador quan vulguis.
+Les podeu esborrar des del navegador quan vulgueu.
 
 ---
 
@@ -49,12 +49,12 @@ Les tipografies d'aquest web (**IBM Plex Sans** i **IBM Plex Mono**) estan **all
 
 ## Com gestionar les cookies
 
-Pots configurar el navegador per bloquejar o eliminar cookies en qualsevol moment. Com que no n'instal·lem de seguiment, no perdràs cap funcionalitat del web per fer-ho.
+Podeu configurar el navegador per bloquejar o eliminar cookies en qualsevol moment. Com que no n'instal·lem de seguiment, no perdreu cap funcionalitat del web per fer-ho.
 
 ---
 
 ## Més informació
 
-Per a qualsevol dubte sobre aquesta política, escriu-nos a {{< email >}} o consulta la [Política de privacitat](https://linuxbcn.com/ca/privacitat/).
+Per a qualsevol dubte sobre aquesta política, escriviu-nos a {{< email >}} o consulteu la [Política de privacitat](https://linuxbcn.com/ca/privacitat/).
 
 Darrera actualització: gener de 2027

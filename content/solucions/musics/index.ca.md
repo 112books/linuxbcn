@@ -1,7 +1,7 @@
 ---
 title: "Solucions per a artistes i músics"
 seo_title: "Web per a músics i artistes a Barcelona | LinuxBCN"
-subtitle: "Una web que és teva de debò, dissenyada des de zero"
+subtitle: "Una web que és vostra de debò, dissenyada des de zero"
 slug: "musics"
 description: "Web per a músics i bandes a Barcelona: agenda automàtica, discografia, portfolio a mida. Sense plantilles. LinuxBCN, més de 25 anys d'experiència."
 lastmod: "2026-11-18"
@@ -33,9 +33,9 @@ Qualsevol canvi requereix tocar cinc llocs o dependre d'algú extern.
 
 ## El que proposem
 
-Una presència digital pensada des de zero per al teu projecte. No per a "un músic genèric".
+Una presència digital pensada des de zero per al vostre projecte. No per a "un músic genèric".
 
-Partim d'una base que hem consolidat amb anys d'experiència — i la personalitzem a fons: estètica, estructura, continguts, integracions. El resultat ha de semblar que l'has fet tu.
+Partim d'una base que hem consolidat amb anys d'experiència — i la personalitzem a fons: estètica, estructura, continguts, integracions. El resultat ha de semblar que l'heu fet vosaltres.
 
 No comencem de zero a cada banda: el web de la [Barcelona Big Blues Band](/projectes/barcelona-big-blues-band/) es va construir sobre la mateixa base que el d'[Ivan Kovačević](/projectes/ivan-kovacevic/). Menys feina repetida vol dir menys errors, un resultat professional des del primer dia i un projecte assumible també per a grups emergents.
 
@@ -56,7 +56,7 @@ La base que fem servir a tots els projectes de música:
 
 I, per sota, el que no es veu però compta: web ràpid, accessible (WCAG 2.1 AA), dades estructurades per als cercadors i per als motors amb IA, i cap plugin per actualitzar.
 
-Si abans de res vols la llista del que ha de tenir i del que sobra, la tens a [què ha de tenir el web d'una banda](/guies/web-per-a-una-banda/): està escrita perquè la puguis fer servir amb nosaltres o sense.
+Si abans de res voleu la llista del que ha de tenir i del que sobra, la teniu a [què ha de tenir el web d'una banda](/guies/web-per-a-una-banda/): està escrita perquè la pugueu fer servir amb nosaltres o sense.
 
 ---
 
@@ -102,9 +102,9 @@ Per a músics, solistes i bandes a Barcelona i Catalunya que:
 
 ---
 
-## Si el web que tens és un WordPress antic
+## Si el web que teniu és un WordPress antic
 
-Molta gent arriba aquí amb un web de fa anys que ja no pot mantenir. No cal començar de zero: mira [quan et convé Hugo i quan et convé WordPress](/guies/hugo-vs-wordpress/) i, si el que vols és marxar, [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
+Molta gent arriba aquí amb un web de fa anys que ja no pot mantenir. No cal començar de zero: mireu [quan us convé Hugo i quan us convé WordPress](/guies/hugo-vs-wordpress/) i, si el que voleu és marxar, [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
 
 ---
 
@@ -114,6 +114,6 @@ Molta gent arriba aquí amb un web de fa anys que ja no pot mantenir. No cal com
 
 ## Parlem
 
-No per vendre una web. Per entendre com hauria de funcionar la teva.
+No per vendre una web. Per entendre com hauria de funcionar la vostra.
 
 → [Contacte](/contacte/)

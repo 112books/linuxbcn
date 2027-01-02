@@ -130,11 +130,11 @@ No cal un equip tècnic ni una persona alliberada per al web: cal que dues o tre
 
 ---
 
-## Si vens de WordPress
+## Si veniu de WordPress
 
-Si vens de WordPress, no cal que marxis: quan el WordPress funciona, està actualitzat i hi ha algú que el manté, és una opció raonable i no us proposarem canviar-lo per gust.
+Si veniu de WordPress, no cal que marxeu: quan el WordPress funciona, està actualitzat i hi ha algú que el manté, és una opció raonable i no us proposarem canviar-lo per gust.
 
-En entitats, però, passa sovint el contrari: el web el va fer una persona que ja no hi és, ningú no gosa actualitzar-lo i cada versió nova és un risc. En aquest cas té sentit passar a una web estàtica, que no demana plugins ni actualitzacions de seguretat. Expliquem com ho fem a [migrar de WordPress a una web estàtica](/serveis/migracio-wordpress/) i, abans de decidir res, pots llegir [com sortir de WordPress sense perdre res](/guies/sortir-de-wordpress/). Si el dubte és quin sistema us convé, ho comparem a [Hugo o WordPress](/guies/hugo-vs-wordpress/).
+En entitats, però, passa sovint el contrari: el web el va fer una persona que ja no hi és, ningú no gosa actualitzar-lo i cada versió nova és un risc. En aquest cas té sentit passar a una web estàtica, que no demana plugins ni actualitzacions de seguretat. Expliquem com ho fem a [migrar de WordPress a una web estàtica](/serveis/migracio-wordpress/) i, abans de decidir res, podeu llegir [com sortir de WordPress sense perdre res](/guies/sortir-de-wordpress/). Si el dubte és quin sistema us convé, ho comparem a [Hugo o WordPress](/guies/hugo-vs-wordpress/).
 
 ---
 

@@ -39,7 +39,7 @@ app-positivador:
   - q: "Cal instal·lar res?"
     a: "No: funciona directament al navegador."
   - q: "Què necessita el laboratori fotogràfic?"
-    a: "El Positivador: la webapp que necessites al laboratori fotogràfic."
+    a: "El Positivador: la webapp que necessiteu al laboratori fotogràfic."
 awpcp:
   - q: "Com donar visibilitat a una comunitat internacional de fotografia?"
     a: "Web lleuger allotjat a GitHub Pages, sense base de dades."
@@ -146,7 +146,7 @@ LinuxBCN-Analytics-for-GoatCounter:
     a: "Plugin de codi obert que connecta GoatCounter amb el tauler de WordPress."
   - q: "Cal Google Analytics?"
     a: "No: no se'n depèn en cap moment."
-  - q: "Calen 2 GB al servidor per saber qui et visita?"
+  - q: "Calen 2 GB al servidor per saber qui us visita?"
     a: "Amb el sistema mastodòntic de Google, sí. Amb LinuxBCN Analytics for GoatCounter no: el WordPress va molt més lleuger i no s'usen les dades dels usuaris."
 linuxbcn-arquitectura-sistema-digital:
   - q: "Com construir el web d'una consultoria sense dependències?"
@@ -175,7 +175,7 @@ malditasmaquinas:
   - q: "Es poden cobrar pagaments de forma segura?"
     a: "Sí, amb Stripe."
   - q: "Què és MalditasMaquinas?"
-    a: "El teu servei tècnic telemàtic, que pots contractar per hores."
+    a: "El vostre servei tècnic telemàtic, que podeu contractar per hores."
 migracio-blogger-9barrisimatge:
   - q: "Com migrar 3.006 articles de Blogger sense errors?"
     a: "Migració a Taro Photo App amb zero errors i URLs conservades."

@@ -12,11 +12,11 @@ draft: false
 
 Quan uses eines lliures, el codi és públic.
 Algú ha revisat si fa el que diu que fa.
-Algú ha comprovat que no envia les teves dades a llocs que no has autoritzat.
+Algú ha comprovat que no envia les vostres dades a llocs que no heu autoritzat.
 
-Quan uses eines tancades, has de confiar.
-I la confiança és cara quan el que hi ha en joc és la relació amb el teu públic,
-les teves comunicacions internes o les dades dels teus clients.
+Quan useu eines tancades, heu de confiar.
+I la confiança és cara quan el que hi ha en joc és la relació amb el vostre públic,
+les vostres comunicacions internes o les dades dels vostres clients.
 
 Hem vist projectes culturals perdre anys de feina
 perquè una plataforma va canviar les condicions d'un dia per l'altre.
@@ -31,11 +31,11 @@ La sobirania digital no és un luxe. És higiene bàsica.
 
 Són de criteri.
 
-Tens un web que no actualitzes perquè depèn d'una agència que triga tres setmanes a respondre.
-El teu Instagram té 2.000 seguidors però el teu domini caduca el mes vinent.
-Fas servir eines de grans corporacions perquè tothom ho fa,
-però les teves comunicacions estan en servidors que no controles i no pots auditar.
-El teu formulari de contacte envia dades a un servidor americà que ni saps on és.
+Teniu un web que no actualitzeu perquè depèn d'una agència que triga tres setmanes a respondre.
+El vostre Instagram té 2.000 seguidors però el vostre domini caduca el mes vinent.
+Feu servir eines de grans corporacions perquè tothom ho fa,
+però les vostres comunicacions estan en servidors que no controleu i no podeu auditar.
+El vostre formulari de contacte envia dades a un servidor americà que ni sabeu on és.
 
-Sovint, el problema no és que et falti tecnologia.
-És que tens massa tecnologia que no entens, no controles i no podries canviar ni que volguessis.
+Sovint, el problema no és que us falti tecnologia.
+És que teniu massa tecnologia que no enteneu, no controleu i no podríeu canviar ni que volguéssiu.

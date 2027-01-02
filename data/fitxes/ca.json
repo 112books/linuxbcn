@@ -51,7 +51,7 @@
  },
  "ressona-mapa": {
   "qui": "Qui vol sortir, qui toca i qui programa",
-  "historia": "La música en viu de Catalunya és a mil agendes diferents. Volíem veure-la d’un cop d’ull: què sona a prop teu els propers mesos, sigui l’estil que sigui.",
+  "historia": "La música en viu de Catalunya és a mil agendes diferents. Volíem veure-la d’un cop d’ull: què sona a prop vostre els propers mesos, sigui l’estil que sigui.",
   "eines": [
    "Python",
    "Leaflet",
@@ -170,7 +170,7 @@
    "càmera del mòbil"
   ],
   "perque": "No cal instal·lar res. El preu és que el navegador no ho sap tot de la càmera, i per això la mesura encara no és fiable a tot arreu.",
-  "com": "Llegeix la llum, tries diafragma i pel·lícula, i dona el temps amb la reciprocitat corregida. En desenvolupament.",
+  "com": "Llegeix la llum, trieu diafragma i pel·lícula, i dona el temps amb la reciprocitat corregida. En desenvolupament.",
   "curt": "Calcular l’exposició d’una càmera estenopeica."
  },
  "app-positivador": {

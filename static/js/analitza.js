@@ -11,7 +11,7 @@
         xarxa: "The service is not available right now. Try again later.", pagines: " pages analysed.",
         be: "Nothing to fix was detected.", no: "Not evaluated." }
     : { espera: "Comprovant que no ets un robot…", corre: "Analitzant el web. Sol trigar menys d'un minut.",
-        buit: "Escriu l'adreça d'un web.", error: "No hem pogut analitzar aquest web. Revisa l'adreça i torna-ho a provar.",
+        buit: "Escriviu l'adreça d'un web.", error: "No hem pogut analitzar aquest web. Reviseu l'adreça i torneu-ho a provar.",
         xarxa: "Ara mateix el servei no està disponible. Torna-ho a provar més tard.", pagines: " pàgines analitzades.",
         be: "No s'hi ha detectat res a corregir.", no: "No avaluat." };
   var estat = document.getElementById("analitza-estat");

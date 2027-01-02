@@ -17,7 +17,7 @@ web: "https://ressona.eu/el-mapa/"
 image: "mapa-hd.jpg"
 ---
 
-**Quins concerts hi ha aquest mes a la teva comarca?** El mapa de Ressona ho respon en un sol lloc: concerts i actuacions dels propers mesos a Catalunya, els espais on es pot programar, botigues de discos i fires.
+**Quins concerts hi ha aquest mes a la vostra comarca?** El mapa de Ressona ho respon en un sol lloc: concerts i actuacions dels propers mesos a Catalunya, els espais on es pot programar, botigues de discos i fires.
 
 Neix dins de [Ressona](/projectes/ressona/), el nostre projecte d'identitat digital per a artistes, i té entitat pròpia: és un servei obert a tothom, també a qui no és client.
 
@@ -53,4 +53,4 @@ Hi ha molta més programació de Barcelona que de la resta, i una bona part dels
 
 {{< gallery "mapa-presentacio.png" "mapa-formulari.png" >}}
 
-→ [Obre el mapa](https://ressona.eu/mapa/) · [Com sortir-hi](https://ressona.eu/el-mapa/)
+→ [Obriu el mapa](https://ressona.eu/mapa/) · [Com sortir-hi](https://ressona.eu/el-mapa/)

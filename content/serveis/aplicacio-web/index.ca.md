@@ -2,7 +2,7 @@
 title: "Aplicacions web"
 seo_title: "Aplicacions web a mida per a col·lectius | LinuxBCN"
 subtitle: "Quan el web ha de fer coses, no només explicar-les"
-description: "Aplicacions web a mida per gestionar votacions, socis, hores o continguts. Programari lliure, dades a la teva infraestructura."
+description: "Aplicacions web a mida per gestionar votacions, socis, hores o continguts. Programari lliure, dades a la vostra infraestructura."
 weight: 3
 lastmod: "2026-11-18"
 casos: ["taro-photo-app", "votacio-public", "konsento", "cuida"]
@@ -10,17 +10,17 @@ faq:
   - q: "No n'hi ha prou amb un full de càlcul o una eina del núvol?"
     a: >-
       Sovint sí, i és el primer que mirem. Si un full de càlcul compartit, un formulari o una
-      eina existent resol el problema, no et venem una aplicació. Construïm quan l'eina no hi és,
-      quan les dades no han de sortir de la teva infraestructura o quan el procés és prou
+      eina existent resol el problema, no us venem una aplicació. Construïm quan l'eina no hi és,
+      quan les dades no han de sortir de la vostra infraestructura o quan el procés és prou
       específic perquè cap producte genèric l'encaixi.
   - q: "On viuen les dades?"
     a: >-
-      Al servidor que decidim amb tu. No passen per serveis de tercers que les puguin explotar
+      Al servidor que decidim amb vosaltres. No passen per serveis de tercers que les puguin explotar
       i no cal obrir cap compte extern per fer-la servir.
   - q: "Qui pot fer-la servir i qui la manté?"
     a: >-
-      Les persones que tu decideixis, amb permisos per rols si cal. El codi és lliure quan és
-      una eina pròpia, i la documentació queda a les teves mans.
+      Les persones que decidiu, amb permisos per rols si cal. El codi és lliure quan és
+      una eina pròpia, i la documentació queda a les vostres mans.
   - q: "Quant triga?"
     a: >-
       Depèn de si hi ha una sola funció o un sistema amb rols, historial i exportacions.
@@ -60,7 +60,7 @@ Si el procés existeix i viu en papers, en un full de càlcul que només entén 
 ## Quan no la fem
 
 - Si ja existeix una eina lliure que ho fa i es pot adaptar, la fem servir.
-- Si el problema és de comunicació, no de programari, t'ho diem.
+- Si el problema és de comunicació, no de programari, us ho diem.
 - Si la decisió és automatitzar un procés que ningú ha definit encara, primer el definim.
 
 ## Com ho fem
@@ -86,9 +86,9 @@ Al cap d'unes setmanes mirem què s'usa i què no. El que no s'usa s'elimina; el
 - **Sense comptes de tercers**: no cal registrar-se enlloc per fer servir l'aplicació.
 - **Dades minimitzades**: es recull només el que fa falta per a la funció. Si una votació pot ser anònima, ho és.
 - **Accessibilitat**: es pot fer servir amb teclat i amb lector de pantalla.
-- **Exportació**: les dades són teves i es poden treure en un format obert.
+- **Exportació**: les dades són vostres i es poden treure en un format obert.
 
-Si el que passa és que el WordPress se t'ha quedat gran, abans de programar res mira [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
+Si el que passa és que el WordPress se us ha quedat gran, abans de programar res mireu [com migrem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
 
 ## Un exemple
 
@@ -96,8 +96,8 @@ A **Taro Photo App**, una associació fotogràfica gestiona socis, concursos i p
 
 {{< faq >}}
 
-## Parlem del procés que vols resoldre
+## Parlem del procés que voleu resoldre
 
-Explica'ns com es fa la feina ara. Si amb una eina existent n'hi ha prou, t'ho direm abans de pressupostar res.
+Expliqueu-nos com es fa la feina ara. Si amb una eina existent n'hi ha prou, us ho direm abans de pressupostar res.
 
 → [Contacte](/contacte/) · [Com treballem](/com-treballem/)

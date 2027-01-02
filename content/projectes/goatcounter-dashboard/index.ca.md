@@ -19,8 +19,8 @@ image: "goatcounter-dashboard-kpis.png"
 
 ## Estadístiques clares per a webs estàtics
 
-Un dashboard d'analítica web que mostra exactament el que necessites saber
-sobre els teus visitants. Sense soroll. Sense cookies. Sense subscripcions.
+Un dashboard d'analítica web que mostra exactament el que necessiteu saber
+sobre els vostres visitants. Sense soroll. Sense cookies. Sense subscripcions.
 
 ---
 
@@ -62,8 +62,8 @@ sense dependències externes.
 
 ## El que revelen les dades
 
-Quan instal·les el dashboard a la web d'un restaurant,
-les dades confirmen el que intuïes — i t'ajuden a actuar:
+Quan instal·leu el dashboard a la web d'un restaurant,
+les dades confirmen el que intuïeu — i us ajuden a actuar:
 
 **El 60% dels visitants usa Safari. El 77% visita des d'un mòbil.**
 
@@ -78,7 +78,7 @@ Que la informació ha d'estar visible sense desplaçar.
 Que el telèfon del restaurant ha d'estar a un sol toc.
 
 Les dades no canvien la intuïció — la confirmen
-i et donen arguments per prendre decisions sense dubtar.
+i us donen arguments per prendre decisions sense dubtar.
 
 ---
 
@@ -113,13 +113,13 @@ qualsevol persona del negoci pugui llegir i entendre.
 
 Sense cookies no cal bàner de consentiment per a les estadístiques: no es desa res al dispositiu del visitant, cap identificador sobreviu d'una pàgina a la següent i cap dada personal s'escriu a una base de dades. El que veus és l'agregat: pàgines, procedències, navegadors i dispositius.
 
-També vol dir que les xifres són honestes sobre els seus límits. Sense cookies no hi ha recorregut individual ni remarketing, així que no et podem dir quin anunci ha portat una venda. Per a un restaurant, una escola o una associació això no és una pèrdua: és informació que no hauries fet servir, i estalvia un problema legal en lloc d'afegir-ne un.
+També vol dir que les xifres són honestes sobre els seus límits. Sense cookies no hi ha recorregut individual ni remarketing, així que no us podem dir quin anunci ha portat una venda. Per a un restaurant, una escola o una associació això no és una pèrdua: és informació que no hauríeu fet servir, i estalvia un problema legal en lloc d'afegir-ne un.
 
 ## Comparat amb Google Analytics
 
 Google Analytics és gratuït perquè les dades tenen valor per a Google. També és més pesant per al visitant, està bloquejat per un nombre creixent de navegadors i extensions i, en la majoria de casos, obliga a demanar consentiment.
 
-Una alternativa self-hosted i sense cookies dona menys mètriques i més fiables: menys visites perdudes per bloquejadors, cap bàner i cap tercer llegint el teu tràfic. Si necessites embuts, audiències o atribució publicitària, aquesta no és l'eina, i t'ho diem abans de contractar-nos.
+Una alternativa self-hosted i sense cookies dona menys mètriques i més fiables: menys visites perdudes per bloquejadors, cap bàner i cap tercer llegint el vostre tràfic. Si necessiteu embuts, audiències o atribució publicitària, aquesta no és l'eina, i us ho diem abans de contractar-nos.
 
 ## Agent d'intel·ligència setmanal
 

@@ -16,14 +16,14 @@
     <button type="submit">{{ cond $en "Check my website" "Analitza el meu web" }}</button>
   </form>
   <noscript><p>{{ cond $en "This tool needs JavaScript." "Aquesta eina necessita JavaScript." }}</p></noscript>
-  <p class="lbcn-analitza__nota">{{ if $en }}Free, up to 3 checks per visitor. We only look at public pages. We use your IP address, stored only as a hash for 30 days, to count those checks. <a href="{{ "/privacitat/" | relLangURL }}">Privacy</a>.{{ else }}Gratuït, fins a 3 anàlisis per visitant. Només mirem pàgines públiques. Fem servir la teva adreça IP, desada només com a resum durant 30 dies, per comptar aquestes anàlisis. <a href="{{ "/privacitat/" | relLangURL }}">Privacitat</a>.{{ end }}</p>
+  <p class="lbcn-analitza__nota">{{ if $en }}Free, up to 3 checks per visitor. We only look at public pages. We use your IP address, stored only as a hash for 30 days, to count those checks. <a href="{{ "/privacitat/" | relLangURL }}">Privacy</a>.{{ else }}Gratuït, fins a 3 anàlisis per visitant. Només mirem pàgines públiques. Fem servir la vostra adreça IP, desada només com a resum durant 30 dies, per comptar aquestes anàlisis. <a href="{{ "/privacitat/" | relLangURL }}">Privacitat</a>.{{ end }}</p>
 
   <p class="lbcn-analitza__estat" id="analitza-estat" role="status"></p>
 
   <div class="lbcn-cta" id="analitza-limit" hidden>
-    <h2>{{ cond $en "Would you like to go on?" "Vols continuar?" }}</h2>
-    <p>{{ cond $en "We can do the full analysis for you, or you can get far, our app for Mac and Linux." "Et podem fer l’anàlisi completa, o pots tenir far, la nostra aplicació per a Mac i Linux." }}</p>
-    <p class="cta-line"><a href="{{ "/contacte/" | relLangURL }}#auditoria">→ {{ cond $en "Request an analysis or a quote" "Demana l’anàlisi o un pressupost" }}</a></p>
+    <h2>{{ cond $en "Would you like to go on?" "Voleu continuar?" }}</h2>
+    <p>{{ cond $en "We can do the full analysis for you, or you can get far, our app for Mac and Linux." "Us podem fer l’anàlisi completa, o podeu tenir far, la nostra aplicació per a Mac i Linux." }}</p>
+    <p class="cta-line"><a href="{{ "/contacte/" | relLangURL }}#auditoria">→ {{ cond $en "Request an analysis or a quote" "Demaneu l’anàlisi o un pressupost" }}</a></p>
     <p class="cta-line"><a href="{{ "/projectes/far/" | relLangURL }}">→ {{ cond $en "Discover far" "Coneix far" }}</a></p>
   </div>
 
@@ -38,9 +38,9 @@
       <p>{{ if $en }}We have not checked accessibility, real speed, or what loads before the cookie banner is accepted. These are often the most important problems. The data protection score says what was detected; it does not certify legal compliance.{{ else }}No hem mirat l'accessibilitat, la velocitat real ni què es carrega abans d'acceptar el bàner de galetes. Són sovint els problemes més importants. La part de protecció de dades diu què s'ha detectat; no certifica el compliment legal.{{ end }}</p>
     </div>
     <div class="lbcn-cta">
-      <h2>{{ cond $en "Want the full audit?" "Vols l'anàlisi completa?" }}</h2>
-      <p>{{ if $en }}We do the whole audit and, if you wish, we fix it. Write to us and we will send you a written proposal.{{ else }}Et fem l'auditoria sencera i, si vols, ho arreglem. Escriu-nos i et passem una proposta per escrit.{{ end }}</p>
-      <p class="cta-line"><a id="analitza-demana" href="{{ "/contacte/" | relLangURL }}#auditoria">→ {{ cond $en "Request the full audit" "Demana l’auditoria completa" }}</a></p>
+      <h2>{{ cond $en "Want the full audit?" "Voleu l'anàlisi completa?" }}</h2>
+      <p>{{ if $en }}We do the whole audit and, if you wish, we fix it. Write to us and we will send you a written proposal.{{ else }}Us fem l'auditoria sencera i, si voleu, ho arreglem. Escriviu-nos i us passem una proposta per escrit.{{ end }}</p>
+      <p class="cta-line"><a id="analitza-demana" href="{{ "/contacte/" | relLangURL }}#auditoria">→ {{ cond $en "Request the full audit" "Demaneu l’auditoria completa" }}</a></p>
     </div>
   </section>
 </article>

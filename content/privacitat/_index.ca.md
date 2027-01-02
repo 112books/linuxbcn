@@ -21,14 +21,14 @@ No disposem de delegat de protecció de dades (DPO) perquè no hi estem obligats
 
 ### 1. Formulari de contacte
 - **Dades:** nom, adreça de correu electrònic, tipus de projecte, interessos, contingut del missatge i, si demanes una auditoria, l'adreça del web.
-- **Finalitat:** respondre la teva consulta i, si escau, valorar una possible col·laboració.
-- **Base legal:** el teu consentiment (article 6.1.a del RGPD), que pots retirar en qualsevol moment.
+- **Finalitat:** respondre la vostra consulta i, si escau, valorar una possible col·laboració.
+- **Base legal:** el vostre consentiment (article 6.1.a del RGPD), que podeu retirar en qualsevol moment.
 - **Conservació:** el temps necessari per atendre la consulta i, si no hi ha cap relació posterior, un màxim de **12 mesos**. Després s'elimina.
 - **Destinataris:** cap. Les dades arriben directament al nostre correu; no es cedeixen ni es venen a tercers.
 
 ### 2. Correu electrònic
-- **Dades:** les que ens facilitis quan ens escrius.
-- **Finalitat i base legal:** atendre la teva comunicació (consentiment i/o interès legítim a respondre).
+- **Dades:** les que ens faciliteu quan ens escriviu.
+- **Finalitat i base legal:** atendre la vostra comunicació (consentiment i/o interès legítim a respondre).
 - **Conservació:** 12 mesos, tret que hi hagi una relació contractual o una obligació legal que en requereixi la conservació durant més temps.
 
 ### 3. Analítica web
@@ -67,11 +67,11 @@ No disposem de delegat de protecció de dades (DPO) perquè no hi estem obligats
 
 ---
 
-## Els teus drets
+## Els vostres drets
 
-Pots exercir els drets d'**accés, rectificació, supressió, oposició, limitació del tractament i portabilitat**, així com **retirar el consentiment**, escrivint a <strong>{{< email >}}</strong>. Et respondrem en el termini màxim d'un mes.
+Podeu exercir els drets d'**accés, rectificació, supressió, oposició, limitació del tractament i portabilitat**, així com **retirar el consentiment**, escrivint a <strong>{{< email >}}</strong>. Us respondrem en el termini màxim d'un mes.
 
-Si consideres que no hem atès correctament els teus drets, pots presentar una reclamació davant l'**Agència Espanyola de Protecció de Dades (AEPD)**, a [www.aepd.es](https://www.aepd.es).
+Si considereu que no hem atès correctament els vostres drets, podeu presentar una reclamació davant l'**Agència Espanyola de Protecció de Dades (AEPD)**, a [www.aepd.es](https://www.aepd.es).
 
 ---
 

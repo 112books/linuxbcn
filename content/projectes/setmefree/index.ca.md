@@ -38,7 +38,7 @@ En fer-hi clic, s'obre un panell amb:
 - **Un botó per purgar** la memòria, que s'executa a l'instant, sense haver d'esperar cap anàlisi.
 - **Avisos** quan la memòria entra en pressió, i l'opció que l'app s'obri sola en iniciar sessió.
 
-Els processos sense finestra també surten amb un nom entenedor: en lloc d'un "node" genèric, veus quina eina és (per exemple, `node · @deepseek-ai/dsh`). Així saps de seguida que tens una sessió oberta a la terminal des de fa dies.
+Els processos sense finestra també surten amb un nom entenedor: en lloc d'un "node" genèric, veieu quina eina és (per exemple, `node · @deepseek-ai/dsh`). Així sabeu de seguida que teniu una sessió oberta a la terminal des de fa dies.
 
 ![El panell de Set Me Free amb la pressió, l'ús de memòria i els programes que més consumeixen](setmefree-panell.png)
 
@@ -49,13 +49,13 @@ Mentre la fèiem, vam aprendre una cosa important: **a macOS, veure la RAM plena
 Per això Set Me Free fa dues coses:
 
 1. **Purgar** (`purge`, l'eina d'Apple) buida la memòria cau de fitxers. Ajuda en els moments justos, i és el mateix que fan, en essència, els netejadors comercials.
-2. **Mostrar qui gasta** és la solució de veritat. Sovint descobreixes que tens tres sessions d'una eina obertes des de fa una setmana, o que la Música, que no estàs escoltant, ocupa 1 GB. Tancar-les allibera molta més memòria que qualsevol purga.
+2. **Mostrar qui gasta** és la solució de veritat. Sovint descobriu que teniu tres sessions d'una eina obertes des de fa una setmana, o que la Música, que no esteu escoltant, ocupa 1 GB. Tancar-les allibera molta més memòria que qualsevol purga.
 
 ## Segura per disseny
 
 La condició principal era que **no es pogués perdre mai cap feina**:
 
-- Tancar un programa des del panell és exactament el mateix que fer Cmd+Q, i sempre demana confirmació. Si hi ha documents sense desar, el programa et preguntarà si els vols desar, com sempre.
+- Tancar un programa des del panell és exactament el mateix que fer Cmd+Q, i sempre demana confirmació. Si hi ha documents sense desar, el programa us preguntarà si els voleu desar, com sempre.
 - No força mai el tancament de res i no permet tocar processos del sistema.
 - La purga només buida la memòria cau, que es pot tornar a llegir del disc.
 - No envia dades enlloc i no depèn de cap servei extern.
@@ -70,7 +70,7 @@ El codi és lliure (llicència MIT) i és a GitHub: **[github.com/112books/set-m
 brew install --cask 112books/tap/set-me-free
 ```
 
-Homebrew et preguntarà si vols confiar en aquesta cask (respondre «y»): des de la versió 6, les casks de taps de tercers no es carreguen sense permís explícit. Només autoritza aquesta cask, no la resta del tap.
+Homebrew us preguntarà si voleu confiar en aquesta cask (respondre «y»): des de la versió 6, les casks de taps de tercers no es carreguen sense permís explícit. Només autoritzeu aquesta cask, no la resta del tap.
 
 I per actualitzar-la quan surti una versió nova:
 
@@ -78,13 +78,13 @@ I per actualitzar-la quan surti una versió nova:
 brew upgrade --cask set-me-free
 ```
 
-El **nom complet** és important: `brew install --cask set-me-free` tot sol no la troba, perquè no és al catàleg central de Homebrew. Si prefereixes separar els passos (o ja tens el tap), l'equivalent és `brew tap 112books/tap`, `brew trust --cask 112books/tap/set-me-free` i `brew install --cask set-me-free`. El tap s'actualitza poques hores després de cada versió.
+El **nom complet** és important: `brew install --cask set-me-free` tot sol no la troba, perquè no és al catàleg central de Homebrew. Si preferiu separar els passos (o ja teniu el tap), l'equivalent és `brew tap 112books/tap`, `brew trust --cask 112books/tap/set-me-free` i `brew install --cask set-me-free`. El tap s'actualitza poques hores després de cada versió.
 
 Funciona a **macOS 14 o posterior amb Apple Silicon**; el binari publicat és arm64.
 
 **Si prefereixes no fer servir Homebrew:** descarrega la darrera versió (`SetMeFree-0.2.2.zip` o posterior) de la [pàgina de versions](https://github.com/112books/set-me-free/releases/latest), descomprimeix-la i mou `SetMeFree.app` a la carpeta Aplicacions. No facis servir el vell `SetMeFree-0.2.1.zip`: té un defecte d'empaquetat (fitxers AppleDouble) i en Apple Silicon pot no arrencar.
 
-**Des del codi:** si vas amb un Mac Intel o vols tocar el codi, compila-la tu. Necessites macOS 14 o posterior i les eines de línia d'ordres d'Apple (`xcode-select --install`); no cal Xcode.
+**Des del codi:** si aneu amb un Mac Intel o voleu tocar el codi, compileu-la vosaltres. Necessiteu macOS 14 o posterior i les eines de línia d'ordres d'Apple (`xcode-select --install`); no cal Xcode.
 
 ```bash
 git clone https://github.com/112books/set-me-free.git set-me-free
@@ -102,7 +102,7 @@ xattr -dr com.apple.quarantine /Applications/SetMeFree.app
 
 o bé amb **Configuració del Sistema → Privadesa i seguretat → Obrir igualment**.
 
-**Opcional:** per defecte, cada purga demana la contrasenya o Touch ID. Si vols purgar sense que te la demani, executa `./scripts/install-sudoers.sh`. Aquest script crea una regla que només permet executar `purge`.
+**Opcional:** per defecte, cada purga demana la contrasenya o Touch ID. Si voleu purgar sense que us la demani, executeu `./scripts/install-sudoers.sh`. Aquest script crea una regla que només permet executar `purge`.
 
 ## Com desinstal·lar-la
 
@@ -120,7 +120,7 @@ Si l'has compilada des del codi:
 ./scripts/uninstall.sh
 ```
 
-O bé a mà: clica la icona, tria **Surt** i esborra `/Applications/SetMeFree.app`. Si havies instal·lat la regla opcional, esborra-la amb `sudo rm /etc/sudoers.d/setmefree`. L'app no deixa cap altre fitxer al sistema.
+O bé a mà: cliqueu la icona, trieu **Surt** i esborreu `/Applications/SetMeFree.app`. Si havíeu instal·lat la regla opcional, esborreu-la amb `sudo rm /etc/sudoers.d/setmefree`. L'app no deixa cap altre fitxer al sistema.
 
 ## Com l'hem feta
 

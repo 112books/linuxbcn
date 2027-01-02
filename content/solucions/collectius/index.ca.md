@@ -80,13 +80,13 @@ Per a col·lectius, associacions i espais autogestionats a Barcelona i Catalunya
 
 ---
 
-## Si vens de WordPress
+## Si veniu de WordPress
 
-Moltes entitats arriben amb un WordPress que ja no pot mantenir ningú: un web que publica contingut però que demana actualitzacions, plugins i algú que hi entengui. Si és el teu cas, mira [com passem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
+Moltes entitats arriben amb un WordPress que ja no pot mantenir ningú: un web que publica contingut però que demana actualitzacions, plugins i algú que hi entengui. Si és el vostre cas, mireu [com passem un WordPress a una web estàtica](/serveis/migracio-wordpress/).
 
 ---
 
-## Si ets una associació de barri
+## Si sou una associació de barri
 
 Les associacions veïnals, les federacions i les entitats de base tenen una feina pròpia —sòcies, quotes, assemblees i transparència— que tractem a [associacions i entitats de barri](/solucions/associacions/).
 

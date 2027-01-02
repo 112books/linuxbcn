@@ -20,7 +20,7 @@ aliases:
 
 **Cuida** és una aplicació web gratuïta i de codi obert pensada per a famílies que cuiden d'un familiar malalt a casa. Centralitza tot el que cal saber: contactes mèdics, medicació, protocols d'urgències i horaris de cuidadors, accessible des del mòbil de tothom qui en forma part.
 
-Va néixer d'una necessitat real: coordinar una família de deu persones al voltant d'un avi amb afectació cardiorespiratòria, oxigen continu i morfina, assistit per l'equip PADES. Quan arribes a urgències a les tres de la matinada, no pots estar buscant qui és el metge de capçalera o quina morfina pren. Cuida ho té tot a un toc.
+Va néixer d'una necessitat real: coordinar una família de deu persones al voltant d'un avi amb afectació cardiorespiratòria, oxigen continu i morfina, assistit per l'equip PADES. Quan arribeu a urgències a les tres de la matinada, no podeu estar buscant qui és el metge de capçalera o quina morfina pren. Cuida ho té tot a un toc.
 
 ---
 
@@ -60,7 +60,7 @@ Cuida és de **codi obert** (llicència AGPL-3.0). Podeu adaptar-la a la vostra 
 
 → **La plantilla buida:** [demaneu-nos-la](/contacte/) i us la passem.
 
-Si vols ajuda per posar-la en marxa per a la teva família, [contacta amb LinuxBCN](/ca/contacte/). Ho fem de bon grat.
+Si voleu ajuda per posar-la en marxa per a la vostra família, [contacteu amb LinuxBCN](/ca/contacte/). Ho fem de bon grat.
 
 ---
 
@@ -106,7 +106,7 @@ El sistema comprova l'estat cada 15 minuts via GitHub Actions. No depèn que cap
 
 ## L'arquitectura en una frase
 
-Una PWA de HTML/CSS/JS vanilla, desplegada a Cloudflare Pages, que guarda les dades al teu propi repositori privat de GitHub via API, sense cap base de dades, sense cap servidor propi, i amb notificacions push que funcionen sense Firebase ni cap servei de pagament.
+Una PWA de HTML/CSS/JS vanilla, desplegada a Cloudflare Pages, que guarda les dades al vostre propi repositori privat de GitHub via API, sense cap base de dades, sense cap servidor propi, i amb notificacions push que funcionen sense Firebase ni cap servei de pagament.
 
 ---
 

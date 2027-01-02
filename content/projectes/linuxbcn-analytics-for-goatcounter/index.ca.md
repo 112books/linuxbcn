@@ -20,7 +20,7 @@ image: "goatcounter-wp-temporal.png"
 
 ## El problema amb Google Analytics
 
-La majoria de webs fan servir Google Analytics. És gratis, és potent, i fa anys que és el estàndard. Però té un cost ocult: requereix un banner de consentiment de cookies, transmet dades a servidors de Google, i posa el teu trànsit en mans d'una plataforma publicitària.
+La majoria de webs fan servir Google Analytics. És gratis, és potent, i fa anys que és el estàndard. Però té un cost ocult: requereix un banner de consentiment de cookies, transmet dades a servidors de Google, i posa el vostre trànsit en mans d'una plataforma publicitària.
 
 Per a molts projectes — blogs, webs d'artistes, editorials independents, petites empreses — Google Analytics és un excés. El que necessiten és saber quantes visites reben, quines pàgines funcionen millor, i d'on venen els visitants. Res més.
 
@@ -42,7 +42,7 @@ Vam construir el plugin des de zero.
 
 ## Tres pestanyes i un selector d'any
 
-El panell d'estadístiques s'organitza en tres vistes. Les captures són del **cas real de favb.cat** (més avall t'expliquem la migració):
+El panell d'estadístiques s'organitza en tres vistes. Les captures són del **cas real de favb.cat** (més avall us expliquem la migració):
 
 ![Pestanya Temporal amb les dades de favb.cat — selector d'any (2023–2026), gràfic mensual, resum de mètriques i distribució per dia de la setmana](goatcounter-wp-temporal.png)
 
@@ -93,7 +93,7 @@ Degradat vermell corporatiu, línies de guia horitzontals amb valors, i etiquete
 
 GoatCounter no fa servir cookies. No recull adreces IP ni cap altra dada personal. Per tant, **no cal cap banner de consentiment GDPR**.
 
-Les dades queden als servidors de GoatCounter (o als teus propis si el fas servir en mode self-hosted). Cap dada va a Google, Meta ni cap plataforma publicitària. A favb.cat es va traduir en una cosa molt concreta: el web ja no carrega cap script de Google i no necessita cap banner.
+Les dades queden als servidors de GoatCounter (o als vostres propis si el feu servir en mode self-hosted). Cap dada va a Google, Meta ni cap plataforma publicitària. A favb.cat es va traduir en una cosa molt concreta: el web ja no carrega cap script de Google i no necessita cap banner.
 
 ---
 
@@ -102,7 +102,7 @@ Les dades queden als servidors de GoatCounter (o als teus propis si el fas servi
 ![Pàgina de configuració — codi de lloc i token API](goatcounter-wp-config.png)
 
 1. Crea un compte gratuït a [goatcounter.com](https://www.goatcounter.com). Confirma el correu electrònic (revisa el SPAM — el correu de confirmació hi pot acabar). **Fins que no confirmes el correu, la secció de tokens API no apareix.**
-2. A **Analytics → Configuració** del teu WordPress, introdueix el codi de lloc (el subdomini del teu dashboard de GoatCounter) i el token API.
+2. A **Analytics → Configuració** del vostre WordPress, introduïu el codi de lloc (el subdomini del vostre dashboard de GoatCounter) i el token API.
 3. Fet. L'script de seguiment s'injecta automàticament al footer.
 
 ---
@@ -125,7 +125,7 @@ El plugin és **GPL-2.0**, aprovat i publicat per [linuxbcn](https://profiles.wo
 
 → [wordpress.org/plugins/linuxbcn-analytics-for-goatcounter](https://wordpress.org/plugins/linuxbcn-analytics-for-goatcounter/)
 
-Pots instal·lar-lo directament des del teu WordPress: **Plugins → Afegir nou** → cerca "LinuxBCN Analytics".
+Podeu instal·lar-lo directament des del vostre WordPress: **Plugins → Afegir nou** → cerqueu "LinuxBCN Analytics".
 
 El codi font és també accessible a GitHub:
 
