@@ -1,16 +1,22 @@
 {{ $t := index hugo.Data.nova .Lang }}
-<footer class="nc-peu nc-w">
-  <a class="nc-logo" href="{{ "" | relLangURL }}">Linux<b>BCN</b></a>
-  <p class="nc-peu-lema">{{ partial "nc/t.html" $t.peu }}</p>
-  <nav class="nc-peu-enllacos" aria-label="{{ cond (eq .Lang "ca") "Peu de pàgina" "Footer" }}">
-    <a href="{{ "el-que-pensem/" | relLangURL }}">{{ $t.pensem }}</a>
-    <a href="{{ "guies/" | relLangURL }}">{{ $t.guies }}</a>
-    <a href="{{ "solucions/" | relLangURL }}">{{ $t.solucions }}</a>
-    <a href="{{ "avis-legal/" | relLangURL }}">{{ $t.legal }}</a>
-    <a href="{{ "privacitat/" | relLangURL }}">{{ $t.priv }}</a>
-    <a href="{{ "cookies/" | relLangURL }}">{{ $t.galetes }}</a>
-    <a href="{{ "llicencies/" | relLangURL }}">{{ $t.llic }}</a>
-  </nav>
-  <a class="nc-insta" href="https://www.instagram.com/linuxbcn_oficial/" target="_blank" rel="noopener noreferrer">@linuxbcn_oficial</a>
-  <div class="nc-signatura"><span class="nc-mots"><span>Consultancy</span><span>Development</span><span>Hosting</span><span>Design</span></span><a href="{{ "powered-by-linuxbcn/" | relLangURL }}">Powered by <b>LinuxBCN</b></a></div>
+<footer class="nc-peu nc-peu2 nc-w">
+  <div class="nc-peu-esq">
+    <a class="nc-logo" href="{{ "" | relLangURL }}">Linux<b>BCN</b></a>
+    <p>Barcelona {{ now.Year }}<br>{{ $t.peu }}</p>
+    <a href="https://www.instagram.com/linuxbcn_oficial/" target="_blank" rel="noopener noreferrer">@linuxbcn_oficial</a>
+  </div>
+  <div class="nc-peu-dreta">
+    <nav aria-label="{{ cond (eq .Lang "ca") "Continguts" "Content" }}">
+      <a href="{{ "el-que-pensem/" | relLangURL }}">{{ $t.pensem }}</a>
+      <a href="{{ "guies/" | relLangURL }}">{{ $t.guies }}</a>
+      <a href="{{ "solucions/" | relLangURL }}">{{ $t.solucions }}</a>
+    </nav>
+    <nav aria-label="{{ $t.legal }}">
+      <a href="{{ "avis-legal/" | relLangURL }}">{{ $t.legal }}</a>
+      <a href="{{ "privacitat/" | relLangURL }}">{{ $t.priv }}</a>
+      <a href="{{ "cookies/" | relLangURL }}">{{ $t.galetes }}</a>
+      <a href="{{ "llicencies/" | relLangURL }}">{{ $t.llic }}</a>
+    </nav>
+    <div class="nc-signatura"><span class="nc-mots"><span>Consultancy</span><span>Development</span><span>Hosting</span><span>Design</span></span><a href="{{ "powered-by-linuxbcn/" | relLangURL }}">Powered by <b>LinuxBCN</b></a></div>
+  </div>
 </footer>

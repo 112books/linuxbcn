@@ -12,6 +12,5 @@
   </div>
   <nav id="nc-nav" class="nc-nav" aria-label="{{ cond (eq .Lang "ca") "Menú principal" "Main menu" }}">
     {{ range .Site.Menus.main }}{{ $u := .URL | relLangURL }}<a href="{{ $u }}"{{ if strings.HasPrefix $rel $u }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
-    <a class="nc-nomes-mobil" href="{{ "contacte/" | relLangURL }}">{{ $t.cta }}</a>
   </nav>
 </header>

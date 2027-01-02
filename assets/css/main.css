@@ -3396,3 +3396,19 @@ main .nc-pista { color: var(--nc-dim); margin-top: -8px; }
 .nc-boto.clar:hover { background: var(--ink); color: var(--nc-bg); }
 .contacte-form button:disabled { opacity: .4; cursor: default; }
 .contacte-form .form-actions { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; }
+
+/* ── Peu en dues columnes ── */
+footer.nc-peu.nc-peu2 { grid-template-columns: 1fr auto; grid-template-areas: "esq dreta"; align-items: start; gap: 24px 40px; }
+.nc-peu-esq { grid-area: esq; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.nc-peu-esq p { margin: 0; font: 12px/20px var(--mono); color: var(--nc-dim); }
+.nc-peu-dreta { grid-area: dreta; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+.nc-peu-dreta nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 22px; }
+.nc-peu-dreta nav a { line-height: 20px; }
+.nc-peu-dreta nav:first-child a { color: var(--ink); }
+.nc-peu2 .nc-signatura { margin-top: 12px; }
+@media (max-width: 900px) {
+  footer.nc-peu.nc-peu2 { grid-template-columns: 1fr; grid-template-areas: "esq" "dreta"; }
+  .nc-peu-dreta { align-items: flex-start; }
+  .nc-peu-dreta nav { justify-content: flex-start; }
+  .nc-peu-dreta nav a { line-height: 32px; }
+}

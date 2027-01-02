@@ -44,6 +44,11 @@ defaultContentLanguageInSubdir = true
       url = "qui-som/"
       weight = 7
 
+    [[languages.ca.menu.main]]
+      name = "Contacte"
+      url = "contacte/"
+      weight = 8
+
   [languages.en]
     label = "English"
     weight = 2
@@ -82,6 +87,11 @@ defaultContentLanguageInSubdir = true
       name = "About"
       url = "qui-som/"
       weight = 7
+
+    [[languages.en.menu.main]]
+      name = "Contact"
+      url = "contacte/"
+      weight = 8
 
 
 [params]
