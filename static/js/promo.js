@@ -3,7 +3,7 @@
 (function () {
   var caixa = document.getElementById("promo-far"), pestanya = document.getElementById("promo-far-pestanya");
   if (!caixa || !pestanya || /\/(analitza|contacte|projectes\/far)\//.test(location.pathname)) return;
-  var TANCAT = "promo-far-tancat", PLEGAT = "promo-far-plegat", ARRIBA = 8000, ESTADA = 10000, rellotge = null, aMa = false;
+  var TANCAT = "promo-far-tancat", PLEGAT = "promo-far-plegat", ARRIBA = 3000, ESTADA = 6000, rellotge = null, aMa = false;
   try { if (Date.now() - Number(localStorage.getItem(TANCAT)) < 30 * 864e5) return; } catch (e) {}
   function desa(magatzem, clau, valor) { try { magatzem.setItem(clau, valor); } catch (e) {} }
   function plega() {
