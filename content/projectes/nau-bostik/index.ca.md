@@ -1,6 +1,6 @@
 ---
 title: "Nau Bostik"
-seo_title: "Nau Bostik: web optimitzat i gestió d'esdeveniments | LinuxBCN"
+seo_title: "Nau Bostik: web i gestió d’actes | LinuxBCN"
 slug: "nau-bostik"
 weight: 2
 featured: true

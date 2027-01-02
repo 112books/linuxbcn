@@ -15,6 +15,7 @@ draft: false
 serveis: ["analitica-i-rgpd", "cas-propi"]
 slides: ["demo-web.png", "demo-tauler.png"]
 card_image: "demo-tauler.png"
+seo_title: "far: how are your websites doing? | LinuxBCN"
 ---
 
 **far checks your websites, scores them and tells you where to start.** For people who look after a few and want

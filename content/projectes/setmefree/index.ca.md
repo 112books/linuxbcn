@@ -1,7 +1,7 @@
 ---
 llicencia: "MIT"
 title: "Set Me Free — Allibera'm!"
-seo_title: "Set Me Free: allibera la memòria RAM del Mac des de la barra de menús | LinuxBCN"
+seo_title: "Set Me Free: allibera memòria al Mac | LinuxBCN"
 slug: "setmefree"
 weight: 5
 year: 2026

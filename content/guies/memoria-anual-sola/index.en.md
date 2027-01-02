@@ -1,6 +1,6 @@
 ---
 title: "The annual report almost writes itself when the programme is in order"
-seo_title: "A cultural centre's annual report without the pain | LinuxBCN"
+seo_title: "A cultural centre’s annual report | LinuxBCN"
 subtitle: "Opinion from a geek with thirty years at the keyboard"
 description: "How a venue that programmes activities can have its annual report and grant justification ready, and bring order to tasks, people and incidents along the way."
 weight: 6

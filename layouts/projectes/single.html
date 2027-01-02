@@ -69,7 +69,7 @@
 
   {{ $t := index hugo.Data.nova .Lang }}{{ $f := index hugo.Data.fitxes .Lang (path.Base (path.Dir .File.Path)) }}
   {{ with $f }}
-    <dl class="nc-dades"><div><dt>{{ $t.qui }}</dt><dd>{{ partial "nc/t.html" .qui }}</dd></div>{{ with $.Params.llicencia }}<div><dt>{{ $t.llic1 }}</dt><dd>{{ . }}</dd></div>{{ end }}</dl>
+    <dl class="nc-dades"><div><dt>{{ $t.qui }}</dt><dd>{{ partial "nc/t.html" .qui }}</dd></div>{{ $slug := path.Base (path.Dir $.File.Path) }}{{ range $k, $l := hugo.Data.llistes.families }}{{ if in $l $slug }}{{ range $t.portes }}{{ if eq .k $k }}<div><dt>{{ cond (eq $.Lang "ca") "Família" "Family" }}</dt><dd><a class="family-link" href="{{ .url | relLangURL }}">{{ .t }}</a></dd></div>{{ end }}{{ end }}{{ end }}{{ end }}{{ with $.Params.llicencia }}<div><dt>{{ $t.llic1 }}</dt><dd>{{ . }}</dd></div>{{ end }}</dl>
     <section class="nc-capitol"><h2 class="nc-h2">{{ $t.historia }}</h2><p class="nc-historia">{{ partial "nc/t.html" .historia }}</p></section>
     <section class="nc-capitol"><h2 class="nc-h2">{{ $t.comfet }}</h2><ul class="nc-eines-llista">{{ range .eines }}<li>{{ . }}</li>{{ end }}</ul>
       <div class="nc-perque"><div><h3>{{ $t.perqueh }}</h3><p>{{ partial "nc/t.html" .perque }}</p></div><div><h3>{{ $t.com }}</h3><p>{{ partial "nc/t.html" .com }}</p></div></div></section>

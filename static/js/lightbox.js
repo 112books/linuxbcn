@@ -12,7 +12,7 @@
 
   var triggers = Array.prototype.slice.call(
     document.querySelectorAll('.project-content img, .lightbox-trigger')
-  );
+  ).filter(function (img) { return img.getAttribute('alt') !== '' && !img.closest('a'); });
   var currentIndex = -1;
 
   if (triggers.length > 1) {

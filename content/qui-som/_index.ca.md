@@ -1,6 +1,6 @@
 ---
 title: "Qui som"
-seo_title: "Qui som: Joan Linux, consultor digital a Barcelona | LinuxBCN"
+seo_title: "Qui som: l’equip de LinuxBCN a Barcelona"
 slug: "qui-som"
 description: "Assessoria tecnològica a Barcelona des del 1999: webs, aplicacions a mida i infraestructura amb programari lliure per a artistes, col·lectius i empreses."
 lastmod: "2027-01-02"

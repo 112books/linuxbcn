@@ -133,7 +133,7 @@ El tema del blog s'ha extret i **publicat com a projecte de programari lliure** 
 
 ### Optimització d'imatges — estalvi real
 
-| | Fitxers | Pes |
+| Què | Fitxers | Pes |
 |---|---|---|
 | Originals | 19.516 | 3.131 MB |
 | WebP (display 2500px + miniatures 800px) | 25.948 | 1.813 MB |

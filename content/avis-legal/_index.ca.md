@@ -2,6 +2,7 @@
 title: "Avís legal"
 slug: "avis-legal"
 draft: false
+description: "Avís legal de linuxbcn.com: titular del web, condicions d’ús i propietat intel·lectual."
 ---
 
 ## Titular del web

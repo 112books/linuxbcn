@@ -2,6 +2,7 @@
 title: "Política de privacitat"
 slug: "privacitat"
 draft: false
+description: "Privacitat a linuxbcn.com: quines dades es recullen, per a què, quant temps i com exercir els vostres drets."
 ---
 
 ## Responsable del tractament

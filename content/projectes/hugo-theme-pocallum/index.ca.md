@@ -1,7 +1,7 @@
 ---
 llicencia: "MIT"
 title: "hugo-theme-pocallum — el tema del blog de Pocallum, en obert"
-seo_title: "hugo-theme-pocallum: tema Hugo per a blog fotogràfic (MIT) | LinuxBCN"
+seo_title: "Tema Hugo per a blogs de fotografia | LinuxBCN"
 slug: "hugo-theme-pocallum"
 weight: 4
 year: 2026

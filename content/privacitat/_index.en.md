@@ -2,6 +2,7 @@
 title: "Privacy policy"
 slug: "privacitat"
 draft: false
+description: "Privacy on linuxbcn.com: what data is collected, why, for how long and how to exercise your rights."
 ---
 
 ## Data controller

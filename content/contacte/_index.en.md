@@ -2,7 +2,7 @@
 title: "Let's talk"
 seo_title: "Contact: let's talk about your digital project | LinuxBCN"
 subtitle: "Tell us where you are and where you would like to get"
-description: "Get in touch with LinuxBCN to talk about your digital project. Digital identity consultancy in Barcelona. Reply within 24 hours."
+description: "Tell us your challenge: digital identity, website or software. We reply in writing, from Barcelona, within one working day."
 lastmod: "2026-11-19"
 draft: false
 ---

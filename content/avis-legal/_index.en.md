@@ -2,6 +2,7 @@
 title: "Legal notice"
 slug: "avis-legal"
 draft: false
+description: "Legal notice of linuxbcn.com: site owner, terms of use and intellectual property."
 ---
 
 ## Website owner

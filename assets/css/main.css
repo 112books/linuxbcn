@@ -3420,3 +3420,12 @@ footer.nc-peu.nc-peu2 { grid-template-columns: 1fr auto; grid-template-areas: "e
 /* Títols i titolets: línies equilibrades */
 h1, h2, h3, h4, blockquote, .subtitle, .nc-historia, .nc-llegenda, summary { text-wrap: balance; }
 main .nc-peca h2 { font-family: var(--sans); font-weight: 400; letter-spacing: -.01em; border-bottom-color: var(--nc-line); }
+
+/* Accessibilitat: contrast i mida mínima dels objectius */
+.moduls-envelat li a, .moduls-envelat li a:hover { color: var(--ink); opacity: 1; }
+.nc-cerca { padding-inline: 4px; }
+.nc-detall > summary { padding: 6px 0; }
+.nc-peu2 a { display: inline-block; min-height: 24px; line-height: 24px; }
+.family-link { border-bottom: 1px solid var(--accent); }
+/* Text de les portes: a la mateixa columna que el títol */
+.nc-porta-text > * { margin-left: 0; }

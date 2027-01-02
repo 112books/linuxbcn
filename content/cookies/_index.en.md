@@ -2,6 +2,7 @@
 title: "Cookies"
 slug: "cookies"
 draft: false
+description: "Cookies on linuxbcn.com: none for tracking. What is stored in your browser and how to delete it."
 ---
 
 ## This website and cookies

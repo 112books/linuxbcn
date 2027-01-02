@@ -2,6 +2,7 @@
 title: "Envelat Memòries: terms of sale"
 slug: "condicions-envelat"
 draft: false
+description: "Terms for Envelat Memòries: licence, updates, support, payment and cancellation."
 ---
 
 Version of 29 December 2026.

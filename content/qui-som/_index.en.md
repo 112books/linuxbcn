@@ -1,6 +1,6 @@
 ---
 title: "Who we are"
-seo_title: "About: Joan Linux, digital consultant in Barcelona | LinuxBCN"
+seo_title: "About: the LinuxBCN team in Barcelona"
 slug: "qui-som"
 description: "Technology consultancy in Barcelona since 1999: websites, custom applications and infrastructure with free software for artists, collectives and businesses."
 lastmod: "2027-01-02"

@@ -1,6 +1,6 @@
 ---
 title: "Barcelona Architecture and Urbanism Guides"
-seo_title: "Barcelona architecture guides: WordPress to Hugo Server | LinuxBCN"
+seo_title: "Barcelona architecture guides | LinuxBCN"
 slug: "guies-barcelona"
 weight: 1
 featured: true
@@ -9,7 +9,7 @@ date: 2026-12-24
 client: "El Globus Vermell"
 sector: "culture"
 perfils: ["collectius", "microempreses", "associacions"]
-description: "Website for El Globus Vermell's architecture guides, migrated from WordPress to Hugo Server: 653 places on a map, filters, architect pages and 13 printed guides."
+description: "El Globus Vermell’s Barcelona architecture guides, moved from WordPress to Hugo Server: maps, filters and a records editor."
 lastmod: "2026-12-24"
 draft: false
 serveis: ["web-a-mida", "migracio-wordpress"]

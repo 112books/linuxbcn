@@ -96,14 +96,14 @@ defaultContentLanguageInSubdir = true
 
 [params]
   tagline = "Solucions digitals a mida. Programari lliure, sense complicacions."
-  description = "Consultoria d'identitat digital a Barcelona per a artistes, col·lectius culturals i microempreses. Programari lliure, privacitat i sobirania de dades."
+  description = "Identitat digital, webs i programari a mida a Barcelona, amb programari lliure i les dades sota control. Per a cultura, entitats i petits negocis."
   og_image = "img/og-linuxbcn.png"
 
 [languages.ca.params]
-  description = "Consultoria d'identitat digital a Barcelona per a artistes, col·lectius culturals i microempreses. Programari lliure, privacitat i sobirania de dades."
+  description = "Identitat digital, webs i programari a mida a Barcelona, amb programari lliure i les dades sota control. Per a cultura, entitats i petits negocis."
 
 [languages.en.params]
-  description = "Digital identity consultancy for artists, cultural collectives and values-driven micro-businesses. Free software, privacy and data sovereignty."
+  description = "Digital identity, websites and custom software in Barcelona, with free software and your data under control. For culture, groups and small firms."
 
 # Etiquetes dels projectes (navegació per tecnologia). Les pàgines són noindex i fora del
 # sitemap. sector i serveis continuen sent paràmetres simples.

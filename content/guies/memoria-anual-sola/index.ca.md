@@ -1,6 +1,6 @@
 ---
 title: "La memòria anual es fa quasi sola quan la programació està en ordre"
-seo_title: "La memòria anual d'un centre cultural, sense patir | LinuxBCN"
+seo_title: "Memòria anual d’un centre cultural | LinuxBCN"
 subtitle: "Opinió d'un friqui amb trenta anys de teclat"
 description: "Com un centre que programa activitats pot tenir la memòria i la justificació a punt, i de passada posar ordre a tasques, persones i incidències."
 weight: 6

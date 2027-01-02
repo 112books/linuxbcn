@@ -1,7 +1,7 @@
 ---
 llicencia: "GPL-3.0"
 title: "Favàritx Firewall"
-seo_title: "Favàritx: free DNS firewall and privacy layer for macOS | LinuxBCN"
+seo_title: "Favàritx: free DNS firewall for macOS | LinuxBCN"
 slug: "favaritx"
 weight: 5
 year: 2026

@@ -1,7 +1,7 @@
 ---
 llicencia: "MIT"
 title: "Darkroom Timer"
-seo_title: "Darkroom Timer: a red safelight timer for darkrooms | LinuxBCN"
+seo_title: "Darkroom timer with red safelight | LinuxBCN"
 slug: "rellotge-laboratori"
 weight: 4
 year: 2026

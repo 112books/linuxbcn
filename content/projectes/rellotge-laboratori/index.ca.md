@@ -1,14 +1,14 @@
 ---
 llicencia: "MIT"
 title: "Rellotge de laboratori"
-seo_title: "Rellotge de laboratori: rellotge de cambra fosca amb llum vermella | LinuxBCN"
+seo_title: "Rellotge de cambra fosca, llum vermella | LinuxBCN"
 slug: "rellotge-laboratori"
 weight: 4
 year: 2026
 date: 2026-12-22
 client: "projecte propi"
 sector: "fotografia"
-description: "Rellotge de cambra fosca amb llum vermella per al revelat de paper fotogràfic. Funciona sense internet i en qualsevol aparell amb navegador web. Programari lliure."
+description: "Rellotge de cambra fosca amb llum vermella per revelar paper: temps preparats, cicles i alarma. Funciona sense internet. Programari lliure."
 lastmod: "2026-12-22"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]

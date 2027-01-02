@@ -1,7 +1,7 @@
 ---
 llicencia: "MIT"
 title: "Forçats"
-seo_title: "Forçats: quadern de revelats de negatiu amb cronòmetre i sons | LinuxBCN"
+seo_title: "Forçats: quadern de revelats | LinuxBCN"
 slug: "forcats"
 weight: 5
 year: 2026

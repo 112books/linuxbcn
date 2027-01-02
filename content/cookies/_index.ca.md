@@ -2,6 +2,7 @@
 title: "Cookies"
 slug: "cookies"
 draft: false
+description: "Galetes a linuxbcn.com: no n’hi ha de seguiment. Què es desa al navegador i com esborrar-ho."
 ---
 
 ## Aquest web i les cookies

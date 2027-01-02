@@ -1,6 +1,6 @@
 ---
 title: "Carrer.cat ad banners"
-seo_title: "Ad banners: self-managed advertising at Carrer.cat | LinuxBCN"
+seo_title: "Ad banners at Carrer.cat | LinuxBCN"
 slug: "banderoles-carrer"
 weight: 16
 year: 2026

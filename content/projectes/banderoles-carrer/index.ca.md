@@ -1,6 +1,6 @@
 ---
 title: "Banderoles a Carrer.cat"
-seo_title: "Banderoles: publicitat autogestionada a Carrer.cat | LinuxBCN"
+seo_title: "Banderoles: publicitat a Carrer.cat | LinuxBCN"
 slug: "banderoles-carrer"
 weight: 16
 year: 2026

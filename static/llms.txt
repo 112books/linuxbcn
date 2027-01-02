@@ -1,7 +1,7 @@
 # LinuxBCN
 # Contingut complet en prosa: https://linuxbcn.com/llms-full.txt
 
-> Consultoria d'identitat digital a Barcelona per a artistes, col·lectius, associacions, mitjans i microempreses amb valors. Especialitzats en programari lliure, privacitat i sobirania de dades.
+> Identitat digital, webs, programari a mida i mòduls per a WordPress a Barcelona, amb programari lliure i les dades sota control. Per a artistes, col·lectius, associacions, mitjans i microempreses amb valors.
 
 Responsable: Joan Martínez Serres (Joan Linux) — https://linuxbcn.com/ca/contacte/
 Web: https://linuxbcn.com
@@ -12,7 +12,7 @@ Idiomes: Català (principal), Anglès
 
 ## Sobre LinuxBCN
 
-- [Qui som](https://linuxbcn.com/ca/qui-som/) — [EN](https://linuxbcn.com/en/qui-som/): Joan Martínez Serres (Joan Linux), consultor d'identitat digital des del 1999. Més de 25 anys treballant amb projectes culturals, artístics i socials a Barcelona. Seu a la Nau Bostik, La Sagrera.
+- [Qui som](https://linuxbcn.com/ca/qui-som/) — [EN](https://linuxbcn.com/en/qui-som/): Joan Martínez Serres (Joan Linux), consultor d'identitat digital i programari des del 1999. Més de 25 anys treballant amb projectes culturals, artístics i socials a Barcelona. Seu a la Nau Bostik, La Sagrera.
 - [Com treballem](https://linuxbcn.com/ca/com-treballem/) — [EN](https://linuxbcn.com/en/com-treballem/): Metodologia basada en paquets d'hores, transparència i tecnologia lliure. Sense complicacions ni dependències de tercers.
 - [Preguntes freqüents](https://linuxbcn.com/ca/) — [EN](https://linuxbcn.com/en/): A la portada. Què fem, per a qui, per què programari lliure, edició pròpia dels continguts, durada dels projectes, manteniment i on s'allotgen les dades.
 - [Llocs amb la signatura Powered by LinuxBCN](https://linuxbcn.com/ca/powered-by-linuxbcn/) — [EN](https://linuxbcn.com/en/powered-by-linuxbcn/): Llista dels webs que porten la signatura "Powered by LinuxBCN" i d'altres projectes amb qui hem treballat.

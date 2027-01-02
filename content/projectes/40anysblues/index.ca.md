@@ -1,6 +1,6 @@
 ---
 title: "40 anys de blues a Barcelona"
-seo_title: "40 anys de blues a Barcelona: arxiu web en tres idiomes | LinuxBCN"
+seo_title: "40 anys de blues: l’arxiu web | LinuxBCN"
 slug: "40anysblues"
 weight: 10
 year: 2026

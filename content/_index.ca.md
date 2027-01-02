@@ -1,9 +1,9 @@
 ---
 title: "Identitat digital amb criteri"
-seo_title: "LinuxBCN — Webs i programari a mida a Barcelona"
+seo_title: "LinuxBCN — Identitat digital, webs i programari a Barcelona"
 heading: "Identitat digital<br>amb criteri"
 subtitle: "Desenvolupament web, aplicacions a mida i infraestructura digital. Programari lliure, sense complicacions."
-description: "LinuxBCN — assessoria tecnològica a Barcelona per a artistes, col·lectius culturals i microempreses. Programari lliure i sobirania de dades."
+description: "Identitat digital, webs i programari a mida a Barcelona, amb programari lliure i les dades sota control. Per a cultura, entitats i petits negocis."
 lastmod: "2027-01-02"
 draft: false
 ---

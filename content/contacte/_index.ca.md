@@ -2,7 +2,7 @@
 title: "Parlem"
 seo_title: "Contacte: parlem del vostre projecte digital | LinuxBCN"
 subtitle: "Expliqueu-nos on sou i on voldríeu arribar"
-description: "Contacteu amb LinuxBCN per parlar del vostre projecte digital. Consultoria d'identitat digital a Barcelona. Resposta en 24 hores."
+description: "Expliqueu-nos el vostre repte d’identitat digital, web o programari. Us responem per escrit, des de Barcelona, en menys de 24 hores laborables."
 lastmod: "2026-11-19"
 draft: false
 ---

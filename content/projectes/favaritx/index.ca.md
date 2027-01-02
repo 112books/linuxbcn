@@ -1,7 +1,7 @@
 ---
 llicencia: "GPL-3.0"
 title: "Favàritx Tallafoc"
-seo_title: "Favàritx: tallafoc de DNS i privacitat per a macOS, lliure i en català | LinuxBCN"
+seo_title: "Favàritx: tallafoc de DNS per a macOS | LinuxBCN"
 slug: "favaritx"
 weight: 5
 year: 2026

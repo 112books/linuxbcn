@@ -1,7 +1,7 @@
 ---
 llicencia: "MIT"
 title: "Set Me Free"
-seo_title: "Set Me Free: free up your Mac's RAM from the menu bar | LinuxBCN"
+seo_title: "Set Me Free: free up Mac memory | LinuxBCN"
 slug: "setmefree"
 weight: 5
 year: 2026

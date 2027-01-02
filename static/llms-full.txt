@@ -205,3 +205,15 @@ Formulari de contacte i diagnosi inicial: https://linuxbcn.com/ca/contacte/
 
 Llicència de contingut: CC BY-SA 4.0
 Updated: 2026-11-27
+
+## Les dues portes: identitat digital i programari
+
+LinuxBCN acompanya la presència digital (identitat, web, correu, dades) i construeix programari a mida. Es pot entrar per qualsevol de les dues.
+
+Webs estàtics (https://linuxbcn.com/ca/webs/): per a webs que publiquen informació. Sense base de dades, amb editor visual, i migració des de WordPress conservant les adreces.
+
+Programari (https://linuxbcn.com/ca/programari/): aplicacions web i d'escriptori per a macOS i Linux, pròpies i a mida, gairebé totes lliures.
+
+Mòduls per a WordPress (https://linuxbcn.com/ca/wordpress/): connectors i temes a mida quan el WordPress que hi ha funciona i només hi falta una peça.
+
+Principis (https://linuxbcn.com/ca/principis/): programari lliure, sobirania digital i dades sota control.

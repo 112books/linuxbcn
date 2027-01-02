@@ -1,9 +1,9 @@
 ---
 title: "Digital identity with criteria"
-seo_title: "LinuxBCN — Custom websites and software in Barcelona"
+seo_title: "LinuxBCN — Digital identity, web and software in Barcelona"
 heading: "Digital identity<br>with criteria"
 subtitle: "Web development, custom applications and digital infrastructure. Free software, no complications."
-description: "LinuxBCN — technology consultancy in Barcelona for artists, cultural collectives and small businesses. Free software, data sovereignty, 25 years of experience."
+description: "Digital identity, websites and custom software in Barcelona, with free software and your data under control. For culture, groups and small firms."
 lastmod: "2027-01-02"
 draft: false
 ---

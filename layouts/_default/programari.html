@@ -7,5 +7,8 @@
 <section class="nc-w"><h2 class="nc-h2">{{ $g.mac }}</h2><p class="nc-intro">{{ $g.maci }}</p>{{ partial "nc/targetes.html" (slice "far" "favaritx" "setmefree") }}</section>
 <section class="nc-w"><h2 class="nc-h2">{{ $g.geek }}</h2>{{ partial "nc/targetes.html" (slice "gestor-hores") }}</section>
 <section class="nc-w"><h2 class="nc-h2">{{ $g.mida }}</h2><p class="nc-historia">{{ partial "nc/t.html" $g.midat }}</p><h3 class="nc-grup">{{ $g.fet }}</h3>{{ partial "nc/targetes.html" (slice "malditasmaquinas" "9-barris-acull" "banderoles-carrer") }}<p class="nc-mes"><a href="{{ "serveis/aplicacio-web/" | relLangURL }}">{{ $g.mes }}</a></p></section>
+<div class="nc-w nc-text nc-porta-text content">{{ partial "content.html" . }}</div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":{{ .Title }},"description":{{ .Description }},"url":{{ .Permalink }},"provider":{"@id":"https://linuxbcn.com/#business","@type":"ProfessionalService","name":"LinuxBCN"},"areaServed":{"@type":"AdministrativeArea","name":"Catalunya"}}</script>
 {{ partial "nc/crida.html" (dict "page" . "text" $g.crida) }}
 {{ end }}

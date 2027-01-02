@@ -1,6 +1,6 @@
 ---
 title: "Blog de Pocallum — From Blogger to WordPress, from WordPress to Hugo"
-seo_title: "Blog de Pocallum: from Blogger to Hugo, 2,353 posts | LinuxBCN"
+seo_title: "Blog de Pocallum: from Blogger to Hugo | LinuxBCN"
 slug: "blog-pocallum"
 weight: 3
 year: 2026
@@ -133,7 +133,7 @@ It's the same philosophy as always, taken to the detail: if we've built a good t
 
 ### Image optimisation — real savings
 
-| | Files | Size |
+| Item | Files | Size |
 |---|---|---|
 | Originals | 19,516 | 3,131 MB |
 | WebP (2,500px display + 800px thumbnails) | 25,948 | 1,813 MB |

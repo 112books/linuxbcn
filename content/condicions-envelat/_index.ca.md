@@ -2,6 +2,7 @@
 title: "Condicions de venda d'Envelat Memòries"
 slug: "condicions-envelat"
 draft: false
+description: "Condicions de contractació d’Envelat Memòries: llicència, actualitzacions, suport, pagament i baixa."
 ---
 
 Versió del 29 de desembre de 2026.

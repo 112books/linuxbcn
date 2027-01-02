@@ -8,4 +8,12 @@ layout: "programari"
 slug: "programari"
 lastmod: "2027-01-02"
 draft: false
+faq:
+  - q: "When is a custom application worth it?"
+    a: "When no existing tool covers the job, when data must stay with you or when the process is too much your own for a generic product. If a tool already works, we will tell you."
+  - q: "Is your software free?"
+    a: "Almost all of it. Each project page states the licence; far is commercial and some tools have a Pro part."
+  - q: "Where is the data kept?"
+    a: "On the server we decide with you or on your own computer, depending on the tool."
 ---
+{{< faq >}}
