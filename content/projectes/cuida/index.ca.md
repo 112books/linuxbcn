@@ -13,7 +13,6 @@ sector: "eines"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 etiquetes: ["WebApp", "ProgramariLliure"]
-repo: "https://github.com/112books/cuida"
 image: "cures-01.png"
 aliases:
   - /cuida/
@@ -57,9 +56,9 @@ Un familiar de referència pot editar-ho tot des de l'app, amb contrasenya. La r
 
 ## Codi obert, lliure d'adaptar
 
-Cuida és de **codi obert** (llicència AGPL-3.0). Pots descarregar-te la plantilla buida, adaptar-la per a la teva situació i desplegar-la en minuts. Sense subscripcions, sense publicitat, sense tracking.
+Cuida és de **codi obert** (llicència AGPL-3.0). Podeu adaptar-la a la vostra situació. Sense subscripcions, sense publicitat, sense tracking.
 
-→ **Repositori públic:** [github.com/112books/cuida](https://github.com/112books/cuida)
+→ **La plantilla buida:** [demaneu-nos-la](/contacte/) i us la passem.
 
 Si vols ajuda per posar-la en marxa per a la teva família, [contacta amb LinuxBCN](/ca/contacte/). Ho fem de bon grat.
 

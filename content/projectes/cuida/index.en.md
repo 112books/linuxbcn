@@ -13,7 +13,6 @@ sector: "tools"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]
 tags: ["WebApp", "FreeSoftware"]
-repo: "https://github.com/112books/cuida"
 image: "cures-01.png"
 aliases:
   - /cuida/
@@ -57,9 +56,9 @@ A designated family member can edit everything from the app, with a password. Ev
 
 ## Open source, free to adapt
 
-Cuida is **open source** (AGPL-3.0 licence). You can download the blank template, adapt it to your situation and deploy it in minutes. No subscriptions, no advertising, no tracking.
+Cuida is **open source** (AGPL-3.0 licence). You can adapt it to your situation. No subscriptions, no advertising, no tracking.
 
-→ **Public repository:** [github.com/112books/cuida](https://github.com/112books/cuida)
+→ **The blank template:** [ask us](/contacte/) and we will send it to you.
 
 If you'd like help setting it up for your family, [contact LinuxBCN](/en/contacte/). We're happy to help.
 
