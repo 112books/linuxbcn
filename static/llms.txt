@@ -108,4 +108,4 @@ Llicència de contingut: CC BY-SA 4.0
 - [Webs estàtics](https://linuxbcn.com/ca/webs/): webs ràpids i segurs amb programari lliure, també migracions des de WordPress.
 - [Programari](https://linuxbcn.com/ca/programari/): aplicacions web i d'escriptori (macOS i Linux), eines de fotografia i programari a mida.
 - [Mòduls per a WordPress](https://linuxbcn.com/ca/wordpress/): connectors i temes a mida.
-- [El que pensem](https://linuxbcn.com/ca/el-que-pensem/): programari lliure, sobirania digital i guies.
+- [Principis](https://linuxbcn.com/ca/principis/): programari lliure, sobirania digital i guies.

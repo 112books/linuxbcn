@@ -23,7 +23,7 @@
 <section class="nc-w"><h2 class="nc-h2">{{ $t.dades }}</h2><p class="nc-historia nc-apareix">{{ partial "nc/t.html" $t.dadeslema }}</p>
   <div class="nc-tres">{{ range $t.tresdades }}<div class="nc-apareix"><b>{{ .t }}</b><p>{{ partial "nc/t.html" .d }}{{ if .u }} <a href="{{ .u | relLangURL }}">{{ .l }}</a>.{{ end }}</p></div>{{ end }}</div>
 </section>
-<section class="nc-w nc-cita nc-apareix"><blockquote>{{ range $t.cita }}<span>{{ . }}</span> {{ end }}</blockquote><p class="nc-mes"><a href="{{ "el-que-pensem/" | relLangURL }}">{{ $t.perque }}</a></p></section>
+<section class="nc-w nc-cita nc-apareix"><blockquote>{{ range $t.cita }}<span>{{ . }}</span> {{ end }}</blockquote><p class="nc-mes"><a href="{{ "principis/" | relLangURL }}">{{ $t.perque }}</a></p></section>
 <section class="nc-w"><h2 class="nc-h2">{{ $t.comtreballem }}</h2>{{ partial "nc/passos.html" . }}<p class="nc-mes"><a href="{{ "com-treballem/" | relLangURL }}">{{ $t.proces }}</a></p></section>
 <div class="nc-w nc-text">{{ partial "content.html" . }}</div>
 {{ partial "nc/crida.html" (dict "page" .) }}

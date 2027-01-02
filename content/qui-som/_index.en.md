@@ -49,4 +49,4 @@ We work from [Nau Bostik](https://naubostik.com/), in La Sagrera, a self-managed
 
 We share the road with associations, organisations, cooperatives and artists from many disciplines. It is politics, and it is synergies.
 
-[What we think about free software and sovereignty](/el-que-pensem/)
+[Our principles on free software and sovereignty](/principis/)

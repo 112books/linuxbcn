@@ -49,4 +49,4 @@ Treballem des de la [Nau Bostik](https://naubostik.com/), a La Sagrera, un espai
 
 Compartim camí amb associacions, entitats, cooperatives i artistes de moltes disciplines. És política, i són sinergies.
 
-[El que pensem sobre programari lliure i sobirania](/el-que-pensem/)
+[Els nostres principis sobre programari lliure i sobirania](/principis/)

@@ -1,9 +1,9 @@
 ---
-title: "What we think"
-seo_title: "What we think: free software and digital sovereignty | LinuxBCN"
-description: "What we think about free software, digital sovereignty and technology judgement, and our guides."
+title: "Principles"
+seo_title: "Principles: free software and digital sovereignty | LinuxBCN"
+description: "Our principles: free software, digital sovereignty and technology judgement, with our guides."
 layout: "pensem"
-slug: "el-que-pensem"
+slug: "principis"
 lastmod: "2027-01-02"
 draft: false
 ---

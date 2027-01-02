@@ -1,9 +1,9 @@
 ---
-title: "El que pensem"
-seo_title: "El que pensem: programari lliure i sobirania digital | LinuxBCN"
-description: "El que pensem sobre programari lliure, sobirania digital i criteri tecnològic, i les nostres guies."
+title: "Principis"
+seo_title: "Principis: programari lliure i sobirania digital | LinuxBCN"
+description: "Els nostres principis: programari lliure, sobirania digital i criteri tecnològic, amb les nostres guies."
 layout: "pensem"
-slug: "el-que-pensem"
+slug: "principis"
 lastmod: "2027-01-02"
 draft: false
 ---
