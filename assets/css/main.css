@@ -591,7 +591,7 @@ pre code {
 }
 
 /* =====================
-   LINKS CTA (→)
+   LINKS D'ACCIÓ
    ===================== */
 
 /* Els paràgrafs de CTA es marquen al build (layouts/partials/content.html):
@@ -611,7 +611,22 @@ li:has(> a:only-child) a {
   padding-bottom: 1px;
 }
 
-p.cta-line a:hover,
+/* Quadret d'accent, com a les llistes; el subratllat només apareix en passar-hi */
+p.cta-line a { border-bottom-color: transparent; }
+p.cta-line a:hover, p.cta-line a:focus-visible { border-bottom-color: currentColor; }
+p.cta-line a::before,
+p.cta-text::before,
+.card-arrow::before,
+.project-access a::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 0.7em;
+  vertical-align: 1px;
+  background: var(--accent);
+}
+
 li:has(> a:only-child) a:hover {
   opacity: 0.7;
 }
@@ -1086,11 +1101,6 @@ li:has(> a:only-child) a:hover {
   text-decoration: none;
   overflow-wrap: anywhere;
   transition: color 0.2s ease;
-}
-
-.project-access a::before {
-  content: "→ ";
-  color: var(--accent-text);
 }
 
 .project-access__label {

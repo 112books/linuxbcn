@@ -23,8 +23,8 @@
   <div class="lbcn-cta" id="analitza-limit" hidden>
     <h2>{{ cond $en "Would you like to go on?" "Voleu continuar?" }}</h2>
     <p>{{ cond $en "We can do the full analysis for you, or you can get far, our app for Mac and Linux." "Us podem fer l’anàlisi completa, o podeu tenir far, la nostra aplicació per a Mac i Linux." }}</p>
-    <p class="cta-line"><a href="{{ "/contacte/" | relLangURL }}#auditoria">→ {{ cond $en "Request an analysis or a quote" "Demaneu l’anàlisi o un pressupost" }}</a></p>
-    <p class="cta-line"><a href="{{ "/projectes/far/" | relLangURL }}">→ {{ cond $en "Discover far" "Coneix far" }}</a></p>
+    <p class="cta-line"><a href="{{ "/contacte/" | relLangURL }}#auditoria">{{ cond $en "Request an analysis or a quote" "Demaneu l’anàlisi o un pressupost" }}</a></p>
+    <p class="cta-line"><a href="{{ "/projectes/far/" | relLangURL }}">{{ cond $en "Discover far" "Coneix far" }}</a></p>
   </div>
 
   <section class="lbcn-analitza__resultat" id="analitza-resultat" hidden>
@@ -40,7 +40,7 @@
     <div class="lbcn-cta">
       <h2>{{ cond $en "Want the full audit?" "Voleu l'anàlisi completa?" }}</h2>
       <p>{{ if $en }}We do the whole audit and, if you wish, we fix it. Write to us and we will send you a written proposal.{{ else }}Us fem l'auditoria sencera i, si voleu, ho arreglem. Escriviu-nos i us passem una proposta per escrit.{{ end }}</p>
-      <p class="cta-line"><a id="analitza-demana" href="{{ "/contacte/" | relLangURL }}#auditoria">→ {{ cond $en "Request the full audit" "Demaneu l’auditoria completa" }}</a></p>
+      <p class="cta-line"><a id="analitza-demana" href="{{ "/contacte/" | relLangURL }}#auditoria">{{ cond $en "Request the full audit" "Demaneu l’auditoria completa" }}</a></p>
     </div>
   </section>
 </article>

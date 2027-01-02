@@ -34,6 +34,6 @@
         {{ with .Params.client }}{{ . }}{{ end }}
         {{ with .Params.year }} · {{ . }}{{ end }}
       </div>
-      <div class="card-arrow">→ {{ with .Params.card_cta }}{{ . }}{{ else }}{{ i18n "see_project" | default "Veure projecte" }}{{ end }}</div>
+      <div class="card-arrow">{{ with .Params.card_cta }}{{ . }}{{ else }}{{ i18n "see_project" | default "Veure projecte" }}{{ end }}</div>
     </div>
   </a>
