@@ -1,0 +1,511 @@
+{
+ "envelat": {
+  "qui": "Cultural centres, civic centres, theatres and organisations that programme events",
+  "historia": "Behind every agenda there is a team juggling rooms, proposals, tasks and timetables, often across scattered spreadsheets. Envelat puts that work in one place, and shows the public only what they need to see.",
+  "eines": [
+   "WordPress",
+   "PHP",
+   "subscribable calendar"
+  ],
+  "perque": "Many organisations already publish with WordPress. Rather than making them switch, we bring the programming into it and the data stays on their own site.",
+  "com": "A set of plugins: the public agenda, with no cookies, and internal management with proposals, room bookings and tasks. In development.",
+  "curt": "The agenda and programming of cultural centres and theatres."
+ },
+ "far": {
+  "qui": "People who look after several websites: organisations, small businesses and professionals",
+  "historia": "Knowing how a website is doing means opening many tools and understanding what each one says. We wanted a light that summed it up: it looks, it scores and it tells you where to start.",
+  "eines": [
+   "Local application",
+   "GoatCounter",
+   "Google Search Console"
+  ],
+  "perque": "A website’s data belongs to whoever runs it. That is why far runs on their computer and sends nothing to LinuxBCN.",
+  "com": "It checks search engines, AI, accessibility, security, data protection and speed, orders what needs doing and keeps the history.",
+  "curt": "Know how your websites are doing and where to start."
+ },
+ "konsento": {
+  "qui": "Collectives, cooperatives and self-managed spaces",
+  "historia": "At Nau Bostik, assemblies lived across chats, emails and loose documents. Decisions got lost and memory left with each change of people. Konsento was born to keep it.",
+  "eines": [
+   "Python",
+   "Django",
+   "MariaDB",
+   "HTML and CSS"
+  ],
+  "perque": "An assembly tool must be auditable and hosted wherever the collective decides: free software and no data outside its own server.",
+  "com": "It follows the cycle of calling, attending, gathering, agreeing and publishing, with committees, minutes and agreements in one place.",
+  "curt": "Decide in assembly, transparently."
+ },
+ "cuida": {
+  "qui": "Families caring for someone at home",
+  "historia": "Ten people in one family around a grandfather on continuous oxygen and morphine. At the emergency room, before dawn, there is no time to look for the doctor’s name. Cuida keeps it one tap away.",
+  "eines": [
+   "PWA",
+   "Web Push",
+   "GitHub",
+   "Cloudflare"
+  ],
+  "perque": "A family should not have to pay or install anything from a store, and their health data should not feed anyone.",
+  "com": "An installable web app that works offline, with contacts, medication, protocols and shifts, and reminders on time.",
+  "curt": "Coordinate the family when someone needs care."
+ },
+ "ressona-mapa": {
+  "qui": "Anyone who wants to go out, plays or programmes",
+  "historia": "Live music in Catalonia is spread across a thousand agendas. We wanted to see it at a glance: what is on near you in the coming months, whatever the style.",
+  "eines": [
+   "Python",
+   "Leaflet",
+   "OpenStreetMap",
+   "open data"
+  ],
+  "perque": "A map that maintains itself: no database, open sources and the origin of every piece of data in plain sight.",
+  "com": "Every morning our server collects the agendas, merges them and publishes a single page.",
+  "curt": "What is on in Catalonia in the coming months."
+ },
+ "taro-photo-app": {
+  "qui": "Photography collectives",
+  "historia": "9 Barris Imatge has been documenting Nou Barris since 2002, with people who do photography, not computing. Publishing had to be as simple as choosing a photo. The name honours Gerda Taro.",
+  "eines": [
+   "Hugo",
+   "Sveltia CMS",
+   "Python",
+   "SQLite"
+  ],
+  "perque": "The collective must own its archive and its tools, and another group must be able to install them.",
+  "com": "A static site, a content manager on the same site and small modules for voting and forms.",
+  "curt": "Website and voting for photography collectives."
+ },
+ "votacio-public": {
+  "qui": "Exhibitions and in-person contests",
+  "historia": "A paper ballot box is hard to count and an online form lets people vote from home as often as they like. The audience in the room deserves a vote that counts.",
+  "eines": [
+   "Python",
+   "SQLite",
+   "QR code",
+   "HTTPS"
+  ],
+  "perque": "Voting with no sign-up and no personal data, with a verifiable count, calls for a small tool of its own.",
+  "com": "The phone reads the QR code, checks it is in the room and allows one vote per work.",
+  "curt": "Vote from your phone, only if you are in the room."
+ },
+ "goatcounter-dashboard": {
+  "qui": "Local businesses, schools and associations",
+  "historia": "You do not need to follow anyone to know how many visits a website gets. We wanted figures you can understand without a course.",
+  "eines": [
+   "GoatCounter",
+   "PHP",
+   "GitHub Actions",
+   "Chart.js"
+  ],
+  "perque": "With no cookies there is no banner, and with no database there is nothing else to maintain.",
+  "com": "A periodic query saves the data to a file and the dashboard loads instantly.",
+  "curt": "An analytics dashboard on your own server."
+ },
+ "linuxbcn-analytics-for-goatcounter": {
+  "qui": "WordPress sites that want to leave Google Analytics",
+  "historia": "Many organisations put up a cookie banner just to know whether anyone reads them. You can know without asking visitors anything.",
+  "eines": [
+   "WordPress",
+   "PHP",
+   "SVG",
+   "GoatCounter"
+  ],
+  "perque": "Measurement should live where the publisher already works, and the Google Analytics history should not be lost.",
+  "com": "It adds the counter by itself, shows visits in the dashboard and imports past years with their original dates.",
+  "curt": "Cookie-free visits inside WordPress."
+ },
+ "gestor-hores": {
+  "qui": "People who work on projects with coding assistants",
+  "historia": "Time tracking fails because you have to remember to start it. We turned it around: let the work note itself.",
+  "eines": [
+   "Markdown",
+   "Git",
+   "Claude Code"
+  ],
+  "perque": "Text files you can read with anything, with no subscriptions or external services.",
+  "com": "When a session opens and closes it records time per project and produces reports.",
+  "curt": "Know where a project’s time goes."
+ },
+ "setmefree": {
+  "qui": "People working on a Mac with little memory",
+  "historia": "A computer that stalls breaks your concentration. Freeing memory had to be one click, not a five-minute scan.",
+  "eines": [
+   "macOS",
+   "menu bar",
+   "Homebrew"
+  ],
+  "perque": "A small open app that does one thing and can be reviewed.",
+  "com": "It shows memory pressure and who is using it, and lets you close it from the same panel.",
+  "curt": "Free up your Mac’s memory in one click."
+ },
+ "favaritx": {
+  "qui": "People who want a Mac with less tracking",
+  "historia": "Every program asks for addresses on your behalf. We wanted a doorkeeper that encrypted the question and shut out advertising, without asking for passwords every day.",
+  "eines": [
+   "macOS",
+   "DNS over HTTPS",
+   "pf",
+   "Homebrew"
+  ],
+  "perque": "Filtering at DNS level protects every application at once. It has a limit, and we say so: it cannot block per application.",
+  "com": "A menu bar app with block lists and the name server you choose.",
+  "curt": "Encrypted queries and less advertising on your Mac."
+ },
+ "forcats": {
+  "qui": "People who develop negatives at home",
+  "historia": "Every darkroom has its tried recipes. If they are not written down, they are lost with the next roll.",
+  "eines": [
+   "Installable web app",
+   "private GitHub repository"
+  ],
+  "perque": "The recipes belong to whoever tested them, and darkrooms often have no signal.",
+  "com": "Each record is saved to the person’s private repository, with a local copy.",
+  "curt": "Your development recipes, at hand."
+ },
+ "app-estenop": {
+  "qui": "Photographers with pinhole cameras",
+  "historia": "The camera has no lens, only a hole, and that hole does not forgive calculation errors.",
+  "eines": [
+   "Web application",
+   "phone camera"
+  ],
+  "perque": "Nothing to install. The price is that the browser does not know everything about the camera, so metering is not yet reliable everywhere.",
+  "com": "It reads the light, you choose aperture and film, and it gives the time with reciprocity corrected. In development.",
+  "curt": "Exposure for a pinhole camera."
+ },
+ "app-positivador": {
+  "qui": "Students, workshops and darkrooms",
+  "historia": "Working with negatives means imagining the positive. This tool shows it instantly, and nothing else.",
+  "eines": [
+   "PWA",
+   "device camera"
+  ],
+  "perque": "A single-purpose tool should just open.",
+  "com": "It inverts the image in real time, in black and white or red light. Born for Llumàtics.",
+  "curt": "See a negative as a positive, instantly."
+ },
+ "rellotge-laboratori": {
+  "qui": "People printing on photographic paper",
+  "historia": "In the darkroom, a white phone screen fogs the paper. This timer uses only black and red.",
+  "eines": [
+   "Offline web app",
+   "HTML and JavaScript"
+  ],
+  "perque": "It has to work on any device, with wet hands and no internet.",
+  "com": "Preset development times, chained cycles and an alarm, with large buttons.",
+  "curt": "Development times without fogging your paper."
+ },
+ "hugo-theme-pocallum": {
+  "qui": "Photography blogs with years of archive",
+  "historia": "Sixteen years of concerts, cameras and streets do not fit behind an “older posts” button. The theme we needed did not exist, so we wrote it.",
+  "eines": [
+   "Hugo",
+   "Pagefind",
+   "self-hosted fonts"
+  ],
+  "perque": "What solves one blog can solve others: that is why we publish it openly, with none of our content.",
+  "com": "Archive by year and month, pages per camera and lens, static search and optimised images.",
+  "curt": "The theme of the Pocallum blog, open to all."
+ },
+ "112books-theme": {
+  "qui": "112Books, a photobook publisher",
+  "historia": "Visitors could not tell whether it was a printer, a gallery or a bookshop. The problem was not the looks: it was the order.",
+  "eines": [
+   "WordPress",
+   "FSE blocks",
+   "WooCommerce"
+  ],
+  "perque": "The team already published with WordPress. It needed a new theme from the first line, with no inherited layers.",
+  "com": "Three clear sections, a catalogue with the same identity and small pieces made to measure, without extra plugins.",
+  "curt": "A made-to-measure theme for a publisher."
+ },
+ "112books": {
+  "qui": "Photobook authors",
+  "historia": "112Books accompanies a work from the idea to the finished book. It is our own project, so we try there what we later recommend.",
+  "eines": [
+   "WordPress",
+   "own theme",
+   "WooCommerce"
+  ],
+  "perque": "Catalogue, shop and service description have to speak with one voice.",
+  "com": "The home page says what the publisher does and leads to the two things that matter: publish or buy a book.",
+  "curt": "Photobooks, from the idea to the book."
+ },
+ "family-art-tattoo": {
+  "qui": "A tattoo studio in Barcelona",
+  "historia": "They accompany each person from the first doubt to aftercare. The website had to do the same before the appointment.",
+  "eines": [
+   "WordPress",
+   "custom theme"
+  ],
+  "perque": "No bought template: the design had to come from their way of working.",
+  "com": "A dark, expressive theme, content on the whole process, SEO and Instagram. We no longer work on it, but they still use our theme.",
+  "curt": "A studio website with its own theme."
+ },
+ "banderoles-carrer": {
+  "qui": "The newsroom of Carrer, the neighbourhood magazine",
+  "historia": "Changing an advert meant touching code, and only one person knew how. Everyone else had to ask and wait.",
+  "eines": [
+   "WordPress",
+   "AdRotate",
+   "PHP"
+  ],
+  "perque": "We reuse a free advertising engine and add only what was missing on top.",
+  "com": "Calendars, groups and an advertising label from the website, with a cookie-free counter.",
+  "curt": "Publish adverts from the website, no code."
+ },
+ "nau-bostik": {
+  "qui": "A self-managed cultural space in La Sagrera",
+  "historia": "Lots of activity, many organisations and an agenda that never stops. The website stopped working and had to be brought back, and then looked after.",
+  "eines": [
+   "WordPress",
+   "own event tools"
+  ],
+  "perque": "The site will stay on WordPress for a while: first it had to work well, lighter and safer.",
+  "com": "Recovery, tune-up (the home page went from 6.35 to 2.35 MB) and a tool to follow each event.",
+  "curt": "A cultural space gets its website and agenda back."
+ },
+ "guies-barcelona": {
+  "qui": "El Globus Vermell and anyone who goes out to look at the city",
+  "historia": "The architecture guides were on paper. They had to become a tool for walking the streets and discovering what you did not know was there.",
+  "eines": [
+   "Hugo Server",
+   "Sveltia CMS",
+   "Leaflet",
+   "OpenStreetMap"
+  ],
+  "perque": "Content that grows and changes, with an editor for the team and free maps, without depending on Google.",
+  "com": "Each building is a record, with map, filters by neighbourhood and period, and geolocation.",
+  "curt": "A publisher’s architecture guides, with a map."
+ },
+ "barcelona-big-blues-band": {
+  "qui": "A big band, its audience and those who want to book it",
+  "historia": "Fifteen musicians at the Jamboree and two audiences at once: those looking for the next concert and those looking for a band for their own.",
+  "eines": [
+   "Hugo",
+   "Decap CMS",
+   "Bandsintown",
+   "PWA"
+  ],
+  "perque": "If updating is hard, the website goes stale and stops selling concerts.",
+  "com": "An up-to-date agenda, discography, repertoire and press kit, in three languages.",
+  "curt": "A big band with its own site and a live agenda."
+ },
+ "ivan-kovacevic": {
+  "qui": "A double bass player with many projects",
+  "historia": "Many groups, many stages and more than fifty records. The challenge was keeping the website from becoming a junk drawer.",
+  "eines": [
+   "Hugo",
+   "iCal calendars",
+   "YouTube",
+   "PWA"
+  ],
+  "perque": "Instead of asking him to write everything again, the website gathers what already exists.",
+  "com": "The calendars of his projects merge into a single agenda, in four languages.",
+  "curt": "A double bass player, four languages, all his projects."
+ },
+ "blog-pocallum": {
+  "qui": "A chronicle of concerts and neighbourhood since 2010",
+  "historia": "From Blogger to WordPress and now home. Thousands of entries that had to arrive complete and at the same address.",
+  "eines": [
+   "Hugo",
+   "own server",
+   "Sveltia CMS"
+  ],
+  "perque": "With no database there are no plugins to update and no door to force.",
+  "com": "2,353 entries migrated with the same addresses.",
+  "curt": "A long-running blog, now without a database."
+ },
+ "bratia": {
+  "qui": "A Balkan gypsy jazz band",
+  "historia": "A touring band has no time to be a webmaster. The website had to update with what they already do.",
+  "eines": [
+   "Hugo",
+   "Google Calendar",
+   "YouTube",
+   "Google Photos"
+  ],
+  "perque": "No new work: the tools the band already uses feed the website.",
+  "com": "Concerts, videos and photos come in by themselves, in several languages, mobile first.",
+  "curt": "A band with a light, multilingual site."
+ },
+ "machiroku": {
+  "qui": "A small Japanese restaurant in the centre",
+  "historia": "Menu, opening hours and notices change often, and people visit the site standing in the street, on their phones.",
+  "eines": [
+   "Hugo",
+   "GitHub"
+  ],
+  "perque": "A restaurant does not need a complex panel: it needs to change the menu.",
+  "com": "Mobile first, in three languages and editable directly.",
+  "curt": "A Japanese restaurant in the centre."
+ },
+ "carrer": {
+  "qui": "The neighbourhood movement’s magazine",
+  "historia": "For decades it has explained the city from its neighbourhoods. It needed its own home online without ceasing to be itself.",
+  "eines": [
+   "WordPress",
+   "own hosting"
+  ],
+  "perque": "There is a team publishing often: here the content manager does the job.",
+  "com": "Designed from the paper magazine, separate from the federation’s site, with the archive in PDF.",
+  "curt": "The publication of the neighbourhood movement."
+ },
+ "favb": {
+  "qui": "Barcelona’s federation of residents’ associations",
+  "historia": "An organisation’s website is not judged on launch day, but five years later.",
+  "eines": [
+   "WordPress",
+   "own hosting",
+   "backups"
+  ],
+  "perque": "Not everything has to be migrated. If the problem is order, we tidy and maintain.",
+  "com": "Years of administration, a redesign and the separation of Carrer magazine.",
+  "curt": "Years keeping a federation’s website."
+ },
+ "9-barris-acull": {
+  "qui": "A reception organisation in Nou Barris",
+  "historia": "Hundreds of cases a year and people starting over. The organisation had to close, and we keep its website as a testimony.",
+  "eines": [
+   "Drupal",
+   "role-based access"
+  ],
+  "perque": "People’s files require order, permissions and a trace of every operation.",
+  "com": "An application to handle cases in line with data protection, with social statistics.",
+  "curt": "Case management for a reception organisation."
+ },
+ "migracio-blogger-9barrisimatge": {
+  "qui": "A collective archive of 19 years",
+  "historia": "3,006 articles by neighbours who do photography. Not one could be lost.",
+  "eines": [
+   "Python",
+   "Hugo",
+   "Sveltia CMS"
+  ],
+  "perque": "Blogger had become too small and every limit turned into manual work.",
+  "com": "Our own migration scripts, keeping addresses, into Taro Photo App.",
+  "curt": "From Blogger to Taro, without losing a single article."
+ },
+ "terra-i-foc": {
+  "qui": "A ceramics workshop in the Penedès",
+  "historia": "More than fifty years of clay, fire and hands, and five generations. It needed a place to tell it.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages",
+   "GoatCounter"
+  ],
+  "perque": "A memory has to last: flat pages, with nothing to expire or patch.",
+  "com": "A bilingual site with biography, workshop, collaborations and a glossary of over sixty terms.",
+  "curt": "Half a century of ceramics, told online."
+ },
+ "awpcp": {
+  "qui": "The pinhole photography community",
+  "historia": "On the last Sunday of April, cameras all over the world shoot at once. Barcelona has been there since 2011.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages"
+  ],
+  "perque": "Fourteen years of content with no server to maintain.",
+  "com": "229 pages migrated from WordPress, in three languages.",
+  "curt": "Worldwide Pinhole Day in Barcelona."
+ },
+ "112revelats": {
+  "qui": "Emerging photography",
+  "historia": "Publishing a first book alone is hard. Together, twice a year, it is possible.",
+  "eines": [
+   "Hugo",
+   "GitHub Actions",
+   "Formspree"
+  ],
+  "perque": "A website the publisher can maintain at no cost and with no server.",
+  "com": "Each call is a page with its own form, in three languages.",
+  "curt": "Collective photobooks for new voices."
+ },
+ "40anysblues": {
+  "qui": "People who love Barcelona’s blues",
+  "historia": "A photography book and 148 musicians who deserve not to stay locked on paper.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages",
+   "QR code"
+  ],
+  "perque": "An archive that has to grow and last, with no content manager and nothing to expire.",
+  "com": "531 line-ups and 296 photographs linked to each other, in three languages.",
+  "curt": "The living archive behind the book."
+ },
+ "linuxbcn": {
+  "qui": "Ourselves",
+  "historia": "If we recommend a way of working, the least we can do is apply it at home.",
+  "eines": [
+   "Hugo",
+   "own theme",
+   "GoatCounter"
+  ],
+  "perque": "We wanted a light site, with no scripts we had not read and the data within reach.",
+  "com": "A theme made from scratch, our own fonts and controlled publishing to our server.",
+  "curt": "Our own site, built the way we recommend."
+ },
+ "llumatics": {
+  "qui": "A school of analogue photography",
+  "historia": "Workshops, students and darkroom. The site had to order a learning path, not a list of courses.",
+  "eines": [
+   "Hugo",
+   "own search"
+  ],
+  "perque": "The generic manager had become too small and a structure designed for a school was needed.",
+  "com": "A path of workshops, agenda and blog with search, with nothing from third parties.",
+  "curt": "A photography school with an ordered path."
+ },
+ "malditasmaquinas": {
+  "qui": "Artists, freelancers and small businesses",
+  "historia": "Sometimes you just need to ask someone who knows, without hiring anything for ever. Making that possible took more than a website: how hours are bought and spent had to be programmed.",
+  "eines": [
+   "Custom programming",
+   "Cloudflare Workers",
+   "D1",
+   "R2",
+   "Stripe",
+   "Telegram"
+  ],
+  "perque": "No sales platform fitted hour packages with written queries. Made to measure, with no passwords: you sign in with a link sent by email.",
+  "com": "A website with the program behind it: buying packages, online payment, queries with attachments, live hour balance and notifications.",
+  "curt": "Website and custom program to sell support hours."
+ },
+ "pocallum": {
+  "qui": "Music, theatre and dance in Barcelona",
+  "historia": "Someone looking for a photographer for a concert has to understand in ten seconds whose eye is behind it.",
+  "eines": [
+   "Hugo",
+   "Pagefind",
+   "GoatCounter"
+  ],
+  "perque": "The photographs are what is being sold: the website must not get in their way.",
+  "com": "First reorder and redesign, then move to static.",
+  "curt": "Photography of the performing arts."
+ },
+ "pocallum-estatic": {
+  "qui": "Pocallum’s cultural photography website",
+  "historia": "Fifteen years of stages that had to load instantly.",
+  "eines": [
+   "Hugo",
+   "own CSS and JavaScript",
+   "Pagefind",
+   "GitHub Actions"
+  ],
+  "perque": "Without WordPress there is nothing to patch and hosting costs nothing per month.",
+  "com": "152 photographs and 27 festivals migrated, with search and automatic deployment.",
+  "curt": "From WordPress to an instant-loading portfolio."
+ },
+ "ressona": {
+  "qui": "Artists who want a presence of their own",
+  "historia": "To resonate is to vibrate and echo. A digital identity must amplify what the artist already is.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages",
+   "GoatCounter"
+  ],
+  "perque": "An artist should not have to pay for infrastructure every month to exist online.",
+  "com": "Identity, press kit, website and promotion, with Pocallum’s eye and LinuxBCN’s technique.",
+  "curt": "Digital identity for artists."
+ }
+}

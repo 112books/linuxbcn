@@ -1,0 +1,3 @@
+{{- /* Les paraules curtes no queden penjades a final de línia */ -}}
+{{- $re := `(^| |\x{00a0})([aAiIoO]|[dD]e|[lL]a|[eE]l|[eE]n|amb|per|que|un|una|els|les|si|[uU]s|no|to|of|the|and|an) ` -}}
+{{- return (replaceRE $re "${1}${2}\u00a0" (replaceRE $re "${1}${2}\u00a0" .)) -}}

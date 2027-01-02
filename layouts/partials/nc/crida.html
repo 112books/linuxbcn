@@ -1,0 +1,1 @@
+{{ $t := index hugo.Data.nova .page.Lang }}<div class="nc-w nc-crida"><p>{{ partial "nc/t.html" (.text | default $t.crida) }}</p><a class="nc-boto" href="{{ "contacte/" | relLangURL }}">{{ $t.cta }}</a></div>

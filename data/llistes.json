@@ -1,0 +1,44 @@
+{
+ "destacats": {
+  "web": [
+   "guies-barcelona",
+   "barcelona-big-blues-band",
+   "ivan-kovacevic",
+   "blog-pocallum",
+   "bratia",
+   "machiroku"
+  ],
+  "soft": [
+   "konsento",
+   "cuida",
+   "taro-photo-app",
+   "ressona-mapa",
+   "far"
+  ],
+  "wp": [
+   "envelat",
+   "linuxbcn-analytics-for-goatcounter",
+   "ressona",
+   "banderoles-carrer",
+   "nau-bostik"
+  ]
+ },
+ "portada_rel": [
+  [
+   "envelat",
+   "ressona-mapa"
+  ],
+  [
+   "konsento",
+   "nau-bostik"
+  ],
+  [
+   "112books",
+   "40anysblues"
+  ],
+  [
+   "taro-photo-app",
+   "votacio-public"
+  ]
+ ]
+}

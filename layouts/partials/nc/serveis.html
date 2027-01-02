@@ -1,0 +1,6 @@
+{{ $t := index hugo.Data.nova .Lang }}{{ $lang := .Lang }}
+<ul class="nc-serveis">{{ range $t.serveis }}{{ $s := . }}
+  <li class="nc-apareix">{{ index hugo.Data.icones.serveis (int .i) | safeHTML }}
+    <b>{{ with .u }}<a href="{{ printf "/%s/%s" $lang . }}">{{ end }}{{ .t }}{{ with .u }}</a>{{ end }}</b>
+    <p>{{ partial "nc/t.html" .d }}{{ with .l }} <a href="{{ printf "/%s/%s" $lang $s.lu }}">{{ . }}</a>.{{ end }}</p></li>{{ end }}
+</ul>

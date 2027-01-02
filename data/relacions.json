@@ -1,0 +1,128 @@
+[
+ {
+  "a": "envelat",
+  "b": "ressona-mapa",
+  "ca": "Les agendes d’Envelat poden alimentar el mapa.",
+  "en": "Envelat agendas can feed the map."
+ },
+ {
+  "a": "ressona",
+  "b": "ressona-mapa",
+  "ca": "El mapa és el servei públic de Ressona.",
+  "en": "The map is Ressona’s public service."
+ },
+ {
+  "a": "pocallum",
+  "b": "ressona",
+  "ca": "Ressona neix de la trobada de Pocallum i LinuxBCN.",
+  "en": "Ressona was born from Pocallum and LinuxBCN."
+ },
+ {
+  "a": "pocallum",
+  "b": "blog-pocallum",
+  "ca": "La fotografia i la seva crònica.",
+  "en": "The photography and its chronicle."
+ },
+ {
+  "a": "blog-pocallum",
+  "b": "hugo-theme-pocallum",
+  "ca": "El tema del blog, publicat en obert.",
+  "en": "The blog’s theme, openly published."
+ },
+ {
+  "a": "112books",
+  "b": "112books-theme",
+  "ca": "El tema és fet per a l’editorial.",
+  "en": "The theme was made for the publisher."
+ },
+ {
+  "a": "112books",
+  "b": "112revelats",
+  "ca": "Un projecte de la mateixa editorial.",
+  "en": "A project by the same publisher."
+ },
+ {
+  "a": "112books",
+  "b": "40anysblues",
+  "ca": "L’arxiu que acompanya el llibre.",
+  "en": "The archive behind the book."
+ },
+ {
+  "a": "taro-photo-app",
+  "b": "migracio-blogger-9barrisimatge",
+  "ca": "L’arxiu de 9 Barris Imatge va passar a Taro.",
+  "en": "The 9 Barris Imatge archive moved to Taro."
+ },
+ {
+  "a": "taro-photo-app",
+  "b": "votacio-public",
+  "ca": "La votació és un mòdul de Taro.",
+  "en": "Voting is a Taro module."
+ },
+ {
+  "a": "konsento",
+  "b": "nau-bostik",
+  "ca": "Konsento neix d’una necessitat de la Nau Bostik.",
+  "en": "Konsento was born from a Nau Bostik need."
+ },
+ {
+  "a": "goatcounter-dashboard",
+  "b": "linuxbcn-analytics-for-goatcounter",
+  "ca": "La mateixa analítica sense galetes.",
+  "en": "The same cookie-free analytics."
+ },
+ {
+  "a": "carrer",
+  "b": "banderoles-carrer",
+  "ca": "Els anuncis de la revista.",
+  "en": "The magazine’s adverts."
+ },
+ {
+  "a": "favb",
+  "b": "carrer",
+  "ca": "La revista de la federació.",
+  "en": "The federation’s magazine."
+ },
+ {
+  "a": "barcelona-big-blues-band",
+  "b": "ivan-kovacevic",
+  "ca": "La banda i qui la dirigeix.",
+  "en": "The band and its leader."
+ },
+ {
+  "a": "ivan-kovacevic",
+  "b": "bratia",
+  "ca": "Músics que comparteixen escenari.",
+  "en": "Musicians who share a stage."
+ },
+ {
+  "a": "app-positivador",
+  "b": "llumatics",
+  "ca": "Nascuda de les necessitats de l’escola.",
+  "en": "Born from the school’s needs."
+ },
+ {
+  "a": "app-estenop",
+  "b": "llumatics",
+  "ca": "Nascuda de les necessitats de l’escola.",
+  "en": "Born from the school’s needs."
+ },
+ {
+  "a": "forcats",
+  "b": "llumatics",
+  "ca": "Nascuda de les necessitats de l’escola.",
+  "en": "Born from the school’s needs."
+ },
+ {
+  "a": "rellotge-laboratori",
+  "b": "llumatics",
+  "ca": "Nascuda de les necessitats de l’escola.",
+  "en": "Born from the school’s needs."
+ },
+ {
+  "a": "app-estenop",
+  "b": "awpcp",
+  "ca": "La fotografia estenopeica.",
+  "en": "Pinhole photography."
+ }
+]

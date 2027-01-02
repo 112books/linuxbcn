@@ -1,0 +1,106 @@
+{
+ "ca": {
+  "h": "La feina que no es veu i que ho aguanta tot",
+  "p": [
+   [
+    "dominis",
+    2,
+    "Dominis i correu",
+    "El nom i la bústia són vostres. Semblen un detall fins que un dia no arriben els correus.",
+    [
+     "Tria, registre i renovació del domini, a nom vostre.",
+     "Correu amb el vostre domini, sense que ningú en llegeixi els missatges per vendre res.",
+     "Configuració perquè els correus arribin i no vagin a la brossa.",
+     "Certificats i redireccions al dia."
+    ]
+   ],
+   [
+    "servidors",
+    3,
+    "Servidors i allotjament",
+    "Un web no s’acaba el dia que es publica. La resta és vigilar i tenir còpia.",
+    [
+     "Servidors a proveïdors europeus, preferentment catalans.",
+     "Còpies diàries, fora del servidor i amb rotació.",
+     "Vigilància del certificat, del domini i de la disponibilitat.",
+     "Actualitzacions planificades, provades abans."
+    ]
+   ],
+   [
+    "estadistiques",
+    6,
+    "Estadístiques verídiques i interpretació intel·ligent",
+    "Saber què passa al web sense espiar ningú, i entendre què cal fer amb això.",
+    [
+     "Visites, pàgines i procedències, sense identificar persones ni posar galetes.",
+     "Un tauler que s’entén sense ser analista.",
+     "Avisos que assenyalen què convé mirar, amb la dada d’on surt."
+    ]
+   ],
+   [
+    "rgpd",
+    7,
+    "Auditoria i compliment RGPD",
+    "El compliment és documentació, no una casella marcada.",
+    [
+     "Quines dades recull el web de debò: les del codi, no les del text legal.",
+     "Qui les rep, quant temps es guarden i amb quina base legal.",
+     "Textos legals ajustats, formularis que demanen menys i registre de tractaments.",
+     "Accessibilitat: contrast, teclat, formularis i estructura."
+    ]
+   ]
+  ]
+ },
+ "en": {
+  "h": "The work you don’t see, which holds everything up",
+  "p": [
+   [
+    "dominis",
+    2,
+    "Domains and email",
+    "The name and the mailbox are yours. They seem a detail until one day the emails stop arriving.",
+    [
+     "Choosing, registering and renewing the domain, in your name.",
+     "Email on your own domain, with nobody reading the messages to sell things.",
+     "Set up so that emails arrive and do not end up in spam.",
+     "Certificates and redirects up to date."
+    ]
+   ],
+   [
+    "servidors",
+    3,
+    "Servers and hosting",
+    "A website is not finished the day it is published. The rest is watching over it and having a copy.",
+    [
+     "Servers with European providers, preferably Catalan.",
+     "Daily backups, off the server and rotated.",
+     "Monitoring of certificate, domain and availability.",
+     "Planned updates, tested first."
+    ]
+   ],
+   [
+    "estadistiques",
+    6,
+    "Truthful statistics and intelligent interpretation",
+    "Knowing what happens on your site without spying on anyone, and understanding what to do with it.",
+    [
+     "Visits, pages and sources, without identifying people or setting cookies.",
+     "A dashboard you understand without being an analyst.",
+     "Alerts that point to what is worth checking, with the data behind them."
+    ]
+   ],
+   [
+    "rgpd",
+    7,
+    "Audit and GDPR compliance",
+    "Compliance is documentation, not a ticked box.",
+    [
+     "What data the site really collects: what the code does, not what the legal text says.",
+     "Who receives it, how long it is kept and on what legal basis.",
+     "Legal texts that match, forms that ask for less and a record of processing.",
+     "Accessibility: contrast, keyboard, forms and structure."
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,511 @@
+{
+ "envelat": {
+  "qui": "Ateneus, centres cívics, teatres i entitats que programen",
+  "historia": "Darrere de cada agenda hi ha un equip que quadra sales, propostes, tasques i horaris, sovint amb fulls repartits. Envelat vol que aquesta feina sigui en un sol lloc i que el públic vegi només el que ha de veure.",
+  "eines": [
+   "WordPress",
+   "PHP",
+   "calendari subscrivible"
+  ],
+  "perque": "Moltes entitats ja publiquen amb WordPress. En lloc de fer-les canviar, hi portem la programació i les dades es queden al seu web.",
+  "com": "Un conjunt de connectors: l’agenda pública, sense galetes, i la gestió interna amb propostes, ocupació de sales i tasques. En desenvolupament.",
+  "curt": "L’agenda i la programació d’ateneus i teatres."
+ },
+ "far": {
+  "qui": "Qui porta uns quants webs: entitats, petites empreses i professionals",
+  "historia": "Saber com està un web demana obrir moltes eines i entendre què diu cadascuna. Volíem una llum que ho resumís: mira, posa nota i diu per on començar.",
+  "eines": [
+   "Aplicació local",
+   "GoatCounter",
+   "Google Search Console"
+  ],
+  "perque": "Les dades d’un web són de qui el porta. Per això far funciona al seu ordinador i no envia res a LinuxBCN.",
+  "com": "Revisa cercadors, intel·ligència artificial, accessibilitat, seguretat, protecció de dades i velocitat, ordena què cal fer i en guarda l’historial.",
+  "curt": "Saber com estan els vostres webs i per on començar."
+ },
+ "konsento": {
+  "qui": "Col·lectius, cooperatives i espais autogestionats",
+  "historia": "A la Nau Bostik les assemblees vivien entre missatges, correus i documents solts. Les decisions es perdien i la memòria marxava amb cada relleu. Konsento neix per guardar-la.",
+  "eines": [
+   "Python",
+   "Django",
+   "MariaDB",
+   "HTML i CSS"
+  ],
+  "perque": "Una eina d’assemblea ha de poder auditar-se i allotjar-se on decideixi el col·lectiu: programari lliure i cap dada fora del seu servidor.",
+  "com": "Segueix el cicle convocar, assistir, recollir, acordar i publicar, amb comissions, actes i acords en un sol lloc.",
+  "curt": "Decidir en assemblea, amb transparència."
+ },
+ "cuida": {
+  "qui": "Famílies que cuiden algú a casa",
+  "historia": "Deu persones d’una família al voltant d’un avi amb oxigen continu i morfina. A urgències, de matinada, no es pot anar a buscar el nom del metge. Cuida ho té tot a un toc.",
+  "eines": [
+   "PWA",
+   "Web Push",
+   "GitHub",
+   "Cloudflare"
+  ],
+  "perque": "Una família no ha de pagar ni instal·lar res d’una botiga, i les seves dades de salut no han d’alimentar ningú.",
+  "com": "Web instal·lable al mòbil, que funciona sense connexió, amb contactes, medicació, protocols i torns, i avisos a l’hora exacta.",
+  "curt": "Coordinar la família quan cal cuidar algú."
+ },
+ "ressona-mapa": {
+  "qui": "Qui vol sortir, qui toca i qui programa",
+  "historia": "La música en viu de Catalunya és a mil agendes diferents. Volíem veure-la d’un cop d’ull: què sona a prop teu els propers mesos, sigui l’estil que sigui.",
+  "eines": [
+   "Python",
+   "Leaflet",
+   "OpenStreetMap",
+   "dades obertes"
+  ],
+  "perque": "Un mapa que es pugui mantenir sol: sense base de dades, amb fonts obertes i la procedència de cada dada a la vista.",
+  "com": "Cada matinada el nostre servidor recull les agendes, les uneix i publica una sola pàgina.",
+  "curt": "Què sona a Catalunya els propers mesos."
+ },
+ "taro-photo-app": {
+  "qui": "Col·lectius fotogràfics",
+  "historia": "9 Barris Imatge documenta Nou Barris des del 2002, amb gent que fa fotografia, no informàtica. Calia que publicar fos tan senzill com triar una foto. El nom és un homenatge a Gerda Taro.",
+  "eines": [
+   "Hugo",
+   "Sveltia CMS",
+   "Python",
+   "SQLite"
+  ],
+  "perque": "El col·lectiu ha de ser amo del seu arxiu i de les seves eines, i un altre grup ha de poder instal·lar-les.",
+  "com": "Web estàtic, gestor de continguts al mateix web i mòduls petits per a la votació i els formularis.",
+  "curt": "Web i votacions per a col·lectius fotogràfics."
+ },
+ "votacio-public": {
+  "qui": "Exposicions i concursos presencials",
+  "historia": "Una urna de paper costa de comptar i un formulari en línia deixa votar des de casa tantes vegades com es vulgui. El públic de la sala mereix que el seu vot compti.",
+  "eines": [
+   "Python",
+   "SQLite",
+   "codi QR",
+   "HTTPS"
+  ],
+  "perque": "Votar sense registre ni dades personals, i amb un recompte que es pugui verificar, demana una peça petita i pròpia.",
+  "com": "El mòbil llegeix el QR, comprova que és a la sala i deixa un vot per obra.",
+  "curt": "Vot des del mòbil, només per a qui és a la sala."
+ },
+ "goatcounter-dashboard": {
+  "qui": "Negocis locals, escoles i associacions",
+  "historia": "Per saber quantes visites té un web no cal seguir ningú. Volíem unes xifres que s’entenguessin sense un curs.",
+  "eines": [
+   "GoatCounter",
+   "PHP",
+   "GitHub Actions",
+   "Chart.js"
+  ],
+  "perque": "Sense galetes no hi ha bàner, i sense base de dades no hi ha res més a mantenir.",
+  "com": "Una consulta periòdica desa les dades en un fitxer i el tauler carrega a l’instant.",
+  "curt": "Un tauler d’analítica al vostre servidor."
+ },
+ "linuxbcn-analytics-for-goatcounter": {
+  "qui": "Webs amb WordPress que volen deixar Google Analytics",
+  "historia": "Moltes entitats posen un bàner de galetes només per saber si algú les llegeix. Es pot saber sense demanar res al visitant.",
+  "eines": [
+   "WordPress",
+   "PHP",
+   "SVG",
+   "GoatCounter"
+  ],
+  "perque": "La mesura ha de viure on ja treballa qui publica, i l’històric de Google Analytics no s’ha de perdre.",
+  "com": "Afegeix el comptador tot sol, ensenya les visites al tauler i importa anys anteriors amb la data original.",
+  "curt": "Visites sense galetes, dins de WordPress."
+ },
+ "gestor-hores": {
+  "qui": "Qui treballa per projectes amb assistents de codi",
+  "historia": "El registre de temps falla perquè cal recordar-se d’engegar-lo. El vam girar: que la feina s’apunti sola.",
+  "eines": [
+   "Markdown",
+   "Git",
+   "Claude Code"
+  ],
+  "perque": "Fitxers de text que es llegeixen amb qualsevol cosa, sense subscripcions ni serveis externs.",
+  "com": "En obrir i tancar sessió anota el temps per projecte i en treu informes.",
+  "curt": "Saber on se’n va el temps d’un projecte."
+ },
+ "setmefree": {
+  "qui": "Qui treballa amb un Mac de poca memòria",
+  "historia": "Un ordinador que s’encalla trenca la concentració. Alliberar memòria havia de ser un clic, no una anàlisi de cinc minuts.",
+  "eines": [
+   "macOS",
+   "barra de menús",
+   "Homebrew"
+  ],
+  "perque": "Una app petita i oberta, que faci una cosa i es pugui revisar.",
+  "com": "Mostra la pressió de memòria, qui en gasta més i permet tancar-ho des del mateix panell.",
+  "curt": "Alliberar memòria del Mac amb un clic."
+ },
+ "favaritx": {
+  "qui": "Qui vol un Mac amb menys rastreig",
+  "historia": "Cada programa pregunta adreces per tu. Volíem un porter que xifrés la pregunta i tanqués la porta a la publicitat, sense demanar contrasenyes cada dia.",
+  "eines": [
+   "macOS",
+   "DNS sobre HTTPS",
+   "pf",
+   "Homebrew"
+  ],
+  "perque": "Filtrar al DNS protegeix totes les aplicacions alhora. Té un límit, i el diem: no pot bloquejar per aplicació.",
+  "com": "Una app de barra de menús amb llistes de bloqueig i el servidor de noms que triïs.",
+  "curt": "Consultes xifrades i menys publicitat al Mac."
+ },
+ "forcats": {
+  "qui": "Qui revela negatius a casa",
+  "historia": "Cada cambra fosca té les seves receptes provades. Si no s’apunten, es perden amb el següent rodet.",
+  "eines": [
+   "Web instal·lable",
+   "repositori privat de GitHub"
+  ],
+  "perque": "Les receptes són de qui les ha provat, i a la cambra fosca sovint no hi ha cobertura.",
+  "com": "Desa cada fitxa al repositori privat de la persona i en guarda una còpia local.",
+  "curt": "Les vostres receptes de revelat, a mà."
+ },
+ "app-estenop": {
+  "qui": "Fotògrafes i fotògrafs amb càmera estenopeica",
+  "historia": "La càmera no té lent, només un forat, i aquest forat no perdona els errors de càlcul.",
+  "eines": [
+   "Aplicació web",
+   "càmera del mòbil"
+  ],
+  "perque": "No cal instal·lar res. El preu és que el navegador no ho sap tot de la càmera, i per això la mesura encara no és fiable a tot arreu.",
+  "com": "Llegeix la llum, tries diafragma i pel·lícula, i dona el temps amb la reciprocitat corregida. En desenvolupament.",
+  "curt": "Calcular l’exposició d’una càmera estenopeica."
+ },
+ "app-positivador": {
+  "qui": "Alumnat, tallers i cambres fosques",
+  "historia": "Treballar amb negatius demana imaginar el positiu. Aquesta eina l’ensenya a l’instant, sense res més.",
+  "eines": [
+   "PWA",
+   "càmera del dispositiu"
+  ],
+  "perque": "Una eina d’una sola funció ha d’obrir-se i prou.",
+  "com": "Inverteix la imatge en temps real, en blanc i negre o amb llum vermella. Nascuda per a Llumàtics.",
+  "curt": "Veure un negatiu en positiu, a l’instant."
+ },
+ "rellotge-laboratori": {
+  "qui": "Qui positiva paper fotogràfic",
+  "historia": "A la cambra fosca la pantalla blanca del mòbil vetlla el paper. Aquest rellotge només fa servir negre i vermell.",
+  "eines": [
+   "Web sense connexió",
+   "HTML i JavaScript"
+  ],
+  "perque": "Ha de funcionar en qualsevol aparell, amb les mans molles i sense internet.",
+  "com": "Temps de revelat preparats, cicles encadenats i alarma, amb botons grossos.",
+  "curt": "Temps de revelat sense enlluernar el paper."
+ },
+ "hugo-theme-pocallum": {
+  "qui": "Blogs fotogràfics amb molts anys d’arxiu",
+  "historia": "Setze anys de concerts, càmeres i carrers no caben en un botó d’«entrades anteriors». El tema que calia no existia, i el vam escriure.",
+  "eines": [
+   "Hugo",
+   "Pagefind",
+   "tipografies autoallotjades"
+  ],
+  "perque": "El que resol un blog pot resoldre’n d’altres: per això el publiquem en obert, sense cap contingut propi.",
+  "com": "Arxiu per anys i mesos, pàgines per càmera i òptica, cerca estàtica i imatges optimitzades.",
+  "curt": "Setze anys de concerts, càmeres i carrers no caben en un botó d’«entrades anteriors»."
+ },
+ "112books-theme": {
+  "qui": "112Books, editorial de fotollibres",
+  "historia": "Qui arribava al web no sabia si era una impremta, una galeria o una llibreria. El problema no era l’estètica: era l’ordre.",
+  "eines": [
+   "WordPress",
+   "blocs FSE",
+   "WooCommerce"
+  ],
+  "perque": "L’equip ja publicava amb WordPress. Calia un tema nou des del primer full, sense capes heretades.",
+  "com": "Tres seccions clares, catàleg amb la mateixa identitat i les peces petites fetes a mida, sense connectors de més.",
+  "curt": "Un tema a mida per a una editorial."
+ },
+ "112books": {
+  "qui": "Autores i autors de fotollibres",
+  "historia": "112Books acompanya una obra des de la idea fins al llibre acabat. És un projecte nostre, i per això hi provem el que després recomanem.",
+  "eines": [
+   "WordPress",
+   "tema propi",
+   "WooCommerce"
+  ],
+  "perque": "Catàleg, botiga i explicació del servei han de parlar amb una sola veu.",
+  "com": "La portada diu què fa l’editorial i porta a les dues coses que importen: publicar o comprar un llibre.",
+  "curt": "112Books acompanya una obra des de la idea fins al llibre acabat."
+ },
+ "family-art-tattoo": {
+  "qui": "Un estudi de tatuatge de Barcelona",
+  "historia": "Acompanyen cada persona del primer dubte fins a les cures. El web havia de fer el mateix abans de la cita.",
+  "eines": [
+   "WordPress",
+   "tema a mida"
+  ],
+  "perque": "Cap plantilla comprada: el disseny havia de sortir de la seva manera de treballar.",
+  "com": "Tema fosc i expressiu, continguts sobre tot el procés, posicionament i Instagram. Ja no hi treballem, però continuen fent servir el nostre tema.",
+  "curt": "Acompanyen cada persona del primer dubte fins a les cures."
+ },
+ "banderoles-carrer": {
+  "qui": "La redacció de Carrer, la revista veïnal",
+  "historia": "Per canviar un anunci calia tocar codi, i només ho sabia fer una persona. La resta havia de demanar-ho i esperar.",
+  "eines": [
+   "WordPress",
+   "AdRotate",
+   "PHP"
+  ],
+  "perque": "Aprofitem un motor d’anuncis lliure i hi posem a sobre només el que faltava.",
+  "com": "Calendaris, grups i etiqueta de publicitat des del web, amb un comptador sense galetes.",
+  "curt": "Publicar anuncis des del web, sense codi."
+ },
+ "nau-bostik": {
+  "qui": "Un espai sociocultural autogestionat de la Sagrera",
+  "historia": "Molta activitat, moltes entitats i una agenda que no s’atura. El web va deixar de funcionar i calia tornar-lo a aixecar, i després cuidar-lo.",
+  "eines": [
+   "WordPress",
+   "eines pròpies d’esdeveniments"
+  ],
+  "perque": "El web seguirà un temps en WordPress: primer havia d’anar bé, més lleuger i més segur.",
+  "com": "Recuperació, posada a punt (la portada passa de 6,35 a 2,35 MB) i una eina per acompanyar cada acte.",
+  "curt": "Un espai cultural que recupera el seu web i la seva agenda."
+ },
+ "guies-barcelona": {
+  "qui": "El Globus Vermell i qui surt a mirar la ciutat",
+  "historia": "Les guies d’arquitectura eren de paper. Calia que fossin una eina per sortir al carrer i descobrir el que no sabies que hi era.",
+  "eines": [
+   "Hugo Server",
+   "Sveltia CMS",
+   "Leaflet",
+   "OpenStreetMap"
+  ],
+  "perque": "Contingut que creix i canvia, amb un editor per a l’equip i mapes lliures, sense dependre de Google.",
+  "com": "Cada edifici és una fitxa, amb mapa, filtres per barri i època i geolocalització.",
+  "curt": "Les guies d’arquitectura d’una editorial, amb mapa."
+ },
+ "barcelona-big-blues-band": {
+  "qui": "Una big band, el seu públic i qui la vol contractar",
+  "historia": "Quinze músics al Jamboree i dos públics alhora: qui busca el proper concert i qui busca una banda per al seu.",
+  "eines": [
+   "Hugo",
+   "Decap CMS",
+   "Bandsintown",
+   "PWA"
+  ],
+  "perque": "Si actualitzar costa, el web es queda antic i deixa de vendre concerts.",
+  "com": "Agenda al dia, discografia, repertori i dossier, en tres idiomes.",
+  "curt": "Una big band amb web propi i agenda al dia."
+ },
+ "ivan-kovacevic": {
+  "qui": "Un contrabaixista amb molts projectes",
+  "historia": "Molts grups, molts escenaris i més de cinquanta discos. El repte era que el web no fos un calaix.",
+  "eines": [
+   "Hugo",
+   "calendaris iCal",
+   "YouTube",
+   "PWA"
+  ],
+  "perque": "En lloc de demanar-li que ho torni a escriure tot, el web recull el que ja existeix.",
+  "com": "Els calendaris dels seus projectes s’ajunten en una sola agenda, en quatre idiomes.",
+  "curt": "Un contrabaixista, quatre idiomes i tots els seus projectes."
+ },
+ "blog-pocallum": {
+  "qui": "Una crònica de concerts i barri des del 2010",
+  "historia": "De Blogger a WordPress i, ara, a casa. Milers d’entrades que havien d’arribar senceres i a la mateixa adreça.",
+  "eines": [
+   "Hugo",
+   "servidor propi",
+   "Sveltia CMS"
+  ],
+  "perque": "Sense base de dades no hi ha connectors per actualitzar ni porta per forçar.",
+  "com": "2.353 entrades migrades amb les mateixes adreces.",
+  "curt": "Un blog llarg, ara sense base de dades."
+ },
+ "bratia": {
+  "qui": "Una banda de jazz gitano balcànic",
+  "historia": "Una banda de gira no té temps de fer de webmàster. El web s’havia d’actualitzar amb el que ja fan.",
+  "eines": [
+   "Hugo",
+   "Google Calendar",
+   "YouTube",
+   "Google Fotos"
+  ],
+  "perque": "Cap feina nova: les eines que la banda ja usa alimenten el web.",
+  "com": "Concerts, vídeos i fotos entren sols, en diversos idiomes i pensat per al mòbil.",
+  "curt": "Una banda amb un web lleuger i multilingüe."
+ },
+ "machiroku": {
+  "qui": "Un petit restaurant japonès del centre",
+  "historia": "Carta, horaris i avisos canvien sovint, i qui entra al web ho fa dret al carrer, amb el mòbil.",
+  "eines": [
+   "Hugo",
+   "GitHub"
+  ],
+  "perque": "Un restaurant no necessita un panell complex: necessita canviar la carta.",
+  "com": "Primer el mòbil, en tres idiomes i editable directament.",
+  "curt": "Un restaurant japonès del centre."
+ },
+ "carrer": {
+  "qui": "La revista del moviment veïnal",
+  "historia": "Fa dècades que explica la ciutat des dels barris. Havia de tenir casa pròpia a internet sense deixar de ser ella.",
+  "eines": [
+   "WordPress",
+   "allotjament propi"
+  ],
+  "perque": "Hi ha un equip que publica sovint: aquí el gestor de continguts fa la feina.",
+  "com": "Disseny fet des de la revista en paper, separat del web de la federació, amb l’arxiu en PDF.",
+  "curt": "La publicació del moviment veïnal."
+ },
+ "favb": {
+  "qui": "La federació veïnal de Barcelona",
+  "historia": "Un web d’entitat no es jutja el dia de l’estrena, sinó al cap de cinc anys.",
+  "eines": [
+   "WordPress",
+   "allotjament propi",
+   "còpies"
+  ],
+  "perque": "No tot s’ha de migrar. Si el problema és d’ordre, endrecem i mantenim.",
+  "com": "Anys d’administració, un redisseny i la separació de la revista Carrer.",
+  "curt": "Un web d’entitat no es jutja el dia de l’estrena, sinó al cap de cinc anys."
+ },
+ "9-barris-acull": {
+  "qui": "Una entitat d’acollida de Nou Barris",
+  "historia": "Centenars de casos cada any i persones que començaven de nou. L’entitat va haver de tancar, i en mantenim el web com a testimoni.",
+  "eines": [
+   "Drupal",
+   "control d’accés per rols"
+  ],
+  "perque": "Expedients de persones demanen ordre, permisos i rastre de cada operació.",
+  "com": "Aplicació per gestionar tràmits complint la protecció de dades, amb estadístiques socials.",
+  "curt": "Gestió d’expedients d’una entitat d’acollida."
+ },
+ "migracio-blogger-9barrisimatge": {
+  "qui": "Un arxiu col·lectiu de 19 anys",
+  "historia": "3.006 articles fets per veïnes i veïns que fan fotografia. No es podia perdre ni un.",
+  "eines": [
+   "Python",
+   "Hugo",
+   "Sveltia CMS"
+  ],
+  "perque": "Blogger s’havia quedat petit i cada límit es convertia en feina manual.",
+  "com": "Scripts propis de migració conservant les adreces, cap a Taro Photo App.",
+  "curt": "3.006 articles fets per veïnes i veïns que fan fotografia."
+ },
+ "terra-i-foc": {
+  "qui": "Un obrador de ceràmica del Penedès",
+  "historia": "Més de cinquanta anys de fang, foc i mans, i cinc generacions. Calia un lloc on explicar-ho.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages",
+   "GoatCounter"
+  ],
+  "perque": "Una memòria ha de durar: pàgines planes, sense res que caduqui o s’hagi d’apedaçar.",
+  "com": "Web bilingüe amb biografia, taller, col·laboracions i un glossari de més de seixanta termes.",
+  "curt": "Més de cinquanta anys de fang, foc i mans, i cinc generacions."
+ },
+ "awpcp": {
+  "qui": "La comunitat de fotografia estenopeica",
+  "historia": "Cada últim diumenge d’abril, càmeres de tot el món disparen alhora. Barcelona hi és des del 2011.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages"
+  ],
+  "perque": "Catorze anys de contingut sense haver de mantenir cap servidor.",
+  "com": "229 pàgines migrades de WordPress, en tres idiomes.",
+  "curt": "Cada últim diumenge d’abril, càmeres de tot el món disparen alhora."
+ },
+ "112revelats": {
+  "qui": "Fotografia emergent",
+  "historia": "Publicar un primer llibre sol costa. En col·lectiu, dues vegades l’any, és possible.",
+  "eines": [
+   "Hugo",
+   "GitHub Actions",
+   "Formspree"
+  ],
+  "perque": "Un web que l’editorial pugui mantenir sense cost ni servidor.",
+  "com": "Cada convocatòria és una pàgina amb el seu formulari, en tres idiomes.",
+  "curt": "Publicar un primer llibre sol costa."
+ },
+ "40anysblues": {
+  "qui": "Qui estima el blues de Barcelona",
+  "historia": "Un llibre fotogràfic i 148 músics que mereixen no quedar-se tancats al paper.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages",
+   "codi QR"
+  ],
+  "perque": "Un arxiu que ha de créixer i durar, sense gestor de continguts ni peces que caduquin.",
+  "com": "531 formacions i 296 fotografies enllaçades entre elles, en tres idiomes.",
+  "curt": "Un llibre fotogràfic i 148 músics que mereixen no quedar-se tancats al paper."
+ },
+ "linuxbcn": {
+  "qui": "Nosaltres",
+  "historia": "Si recomanem una manera de treballar, el mínim és aplicar-la a casa.",
+  "eines": [
+   "Hugo",
+   "tema propi",
+   "GoatCounter"
+  ],
+  "perque": "Volíem un web lleuger, sense scripts que no haguéssim llegit i amb les dades al nostre abast.",
+  "com": "Tema fet des de zero, tipografies pròpies i publicació controlada al nostre servidor.",
+  "curt": "Si recomanem una manera de treballar, el mínim és aplicar-la a casa."
+ },
+ "llumatics": {
+  "qui": "Una escola de fotografia analògica",
+  "historia": "Tallers, alumnes i cambra fosca. El web havia d’ordenar un camí d’aprenentatge, no una llista de cursos.",
+  "eines": [
+   "Hugo",
+   "cerca pròpia"
+  ],
+  "perque": "El gestor genèric s’havia quedat petit i calia una estructura pensada per a una escola.",
+  "com": "Recorregut de tallers, agenda i blog amb cerca, sense res de tercers.",
+  "curt": "Tallers, alumnes i cambra fosca."
+ },
+ "malditasmaquinas": {
+  "qui": "Artistes, autònoms i petites empreses",
+  "historia": "A vegades només cal preguntar a algú que en sap, sense contractar res per sempre. Per fer-ho possible no n’hi havia prou amb un web: calia programar com es compren i es gasten les hores.",
+  "eines": [
+   "Programació a mida",
+   "Cloudflare Workers",
+   "D1",
+   "R2",
+   "Stripe",
+   "Telegram"
+  ],
+  "perque": "Cap plataforma de venda encaixava amb paquets d’hores i consultes per escrit. Fet a mida, sense contrasenyes: s’entra amb un enllaç que arriba al correu.",
+  "com": "Un web i, al darrere, el programa: compra de paquets, pagament en línia, consultes amb adjunts, saldo d’hores al moment i avisos.",
+  "curt": "Web i programa a mida per vendre paquets d’hores de suport."
+ },
+ "pocallum": {
+  "qui": "Músiques, teatre i dansa de Barcelona",
+  "historia": "Qui busca un fotògraf per a un concert ha d’entendre en deu segons quina mirada hi ha darrere.",
+  "eines": [
+   "Hugo",
+   "Pagefind",
+   "GoatCounter"
+  ],
+  "perque": "Les fotografies són el que es ven: el web no els ha de fer nosa.",
+  "com": "Primer ordenar i redissenyar, després passar a estàtic.",
+  "curt": "Qui busca un fotògraf per a un concert ha d’entendre en deu segons quina mirada hi ha darrere."
+ },
+ "pocallum-estatic": {
+  "qui": "El web de fotografia cultural de Pocallum",
+  "historia": "Quinze anys d’escenaris que havien de carregar a l’instant.",
+  "eines": [
+   "Hugo",
+   "CSS i JavaScript propis",
+   "Pagefind",
+   "GitHub Actions"
+  ],
+  "perque": "Sense WordPress no hi ha res a apedaçar i allotjar-lo no costa res al mes.",
+  "com": "152 fotografies i 27 festivals migrats, amb cerca i desplegament automàtic.",
+  "curt": "Quinze anys d’escenaris que havien de carregar a l’instant."
+ },
+ "ressona": {
+  "qui": "Artistes que volen una presència pròpia",
+  "historia": "Ressonar és vibrar i fer eco. Una identitat digital ha d’amplificar el que l’artista ja és.",
+  "eines": [
+   "Hugo",
+   "GitHub Pages",
+   "GoatCounter"
+  ],
+  "perque": "Un artista no hauria de pagar infraestructura cada mes per existir a internet.",
+  "com": "Identitat, dossier, web i difusió, amb la mirada de Pocallum i la tècnica de LinuxBCN.",
+  "curt": "Ressonar és vibrar i fer eco."
+ }
+}

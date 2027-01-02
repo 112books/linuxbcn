@@ -1,0 +1,7 @@
+{{ $p := . }}{{ $slug := path.Base (path.Dir $p.File.Path) }}
+{{ $f := index hugo.Data.fitxes $p.Lang $slug }}
+<a class="nc-card nc-apareix" href="{{ $p.RelPermalink }}">
+  <span class="nc-foto">{{ $n := or $p.Params.card_image $p.Params.image }}{{ with $n }}{{ with $p.Resources.GetMatch . }}{{ $i := .Fit "640x640 webp" }}<img src="{{ $i.RelPermalink }}" alt="" width="{{ $i.Width }}" height="{{ $i.Height }}" loading="lazy">{{ end }}{{ end }}</span>
+  <strong>{{ index hugo.Data.noms $slug | default $p.LinkTitle }}</strong>
+  {{ with $f }}<span>{{ partial "nc/t.html" (.curt | default .qui) }}</span>{{ end }}
+</a>

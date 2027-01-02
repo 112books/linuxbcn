@@ -1,0 +1,141 @@
+{
+ "cta": "Tell us your challenge",
+ "menu": "Menu",
+ "cerca": "Search",
+ "des": "Barcelona, since 1999",
+ "hero": "We advise you on solving challenges with the most suitable technology",
+ "sub": "Websites, custom software and WordPress modules.",
+ "quefem": "What we do",
+ "portes": [
+  {
+   "k": "web",
+   "url": "webs/",
+   "t": "Static websites",
+   "s": "Robust, secure and light, built with free software."
+  },
+  {
+   "k": "soft",
+   "url": "programari/",
+   "t": "Software",
+   "s": "Web and desktop applications: our own and custom-made ones."
+  },
+  {
+   "k": "wp",
+   "url": "wordpress/",
+   "t": "WordPress modules",
+   "s": "We add to your site what it lacks, without rebuilding it."
+  }
+ ],
+ "feina": "The work you don’t see",
+ "serveis": [
+  {
+   "i": 7,
+   "t": "Audit and GDPR compliance",
+   "d": "We review how data protection law applies to your digital project and help you meet the current legal requirements.",
+   "u": "serveis/#rgpd",
+   "l": "Try the free check of your website",
+   "lu": "serveis/analitza/"
+  },
+  {
+   "i": 2,
+   "t": "Domains and email",
+   "d": "Your own, well configured and under your control, with no middlemen who can change the terms overnight.",
+   "u": "serveis/#dominis"
+  },
+  {
+   "i": 3,
+   "t": "Servers and hosting",
+   "d": "With European providers, preferably Catalan: your data stays on our continent.",
+   "u": "serveis/#servidors"
+  },
+  {
+   "i": 6,
+   "t": "Truthful statistics and intelligent interpretation",
+   "d": "Real data with GoatCounter, without compromising your visitors’ anonymity.",
+   "u": "serveis/#estadistiques"
+  },
+  {
+   "i": 4,
+   "t": "Communication tools",
+   "d": "Forms, newsletters and analytics, without Google, without Meta and without hidden trackers."
+  },
+  {
+   "i": 5,
+   "t": "Training and support",
+   "d": "So you can keep the system running without us: it is part of the service."
+  }
+ ],
+ "relaciona": "Everything connects",
+ "relintro": "The tools we build for ourselves and for others hand work to each other.",
+ "dades": "Your data is yours",
+ "dadeslema": "With artificial intelligence, knowing where data lives, who reads it and why is no longer a technical detail. It is deciding who is in charge.",
+ "tresdades": [
+  {
+   "t": "Sovereignty",
+   "d": "Free software, data where you decide and the freedom to take it with you whenever you want."
+  },
+  {
+   "t": "AI with judgement",
+   "d": "We use it, and we say when and what for. It helps to think; you decide, and what it says must be checked."
+  },
+  {
+   "t": "Envelat’s IAia",
+   "d": "In the making: it will advise programmers with the venue’s own figures at hand, saying where each thing comes from.",
+   "u": "projectes/envelat/",
+   "l": "Meet Envelat"
+  }
+ ],
+ "cita": [
+  "Digital sovereignty is not a luxury.",
+  "It is basic hygiene."
+ ],
+ "perque": "Why we think so",
+ "comtreballem": "How we work",
+ "passos": [
+  [
+   "We listen",
+   "First, what your challenge is and how you work today."
+  ],
+  [
+   "No fads",
+   "We choose technology for what it solves, not because it is in fashion."
+  ],
+  [
+   "Made to measure",
+   "Adapted to your needs, with nothing oversized."
+  ]
+ ],
+ "proces": "The whole process",
+ "crida": "Have a challenge and don’t know which tool you need? Let’s start here.",
+ "lemes": [
+  "The most suitable technology, not the fashionable one",
+  "Custom digital solutions",
+  "Free software without complications",
+  "Digital sovereignty: you control your data",
+  "Technology designed for people",
+  "Less noise, more tools",
+  "First we listen",
+  "We open things up to understand them",
+  "Between bits and ink",
+  "Made to measure, no excess weight",
+  "Artificial intelligence, with common sense",
+  "AI helps; you decide",
+  "AI yes, with your data under control"
+ ],
+ "historia": "The story",
+ "comfet": "How it’s built",
+ "perqueh": "Why",
+ "com": "How",
+ "qui": "Who it’s for",
+ "detall": "All the details",
+ "peu": "Barcelona. Free software, and your data stays yours.",
+ "pensem": "What we think",
+ "guies": "Guides",
+ "solucions": "Solutions",
+ "legal": "Legal notice",
+ "priv": "Privacy",
+ "galetes": "Cookies",
+ "llic": "Licences",
+ "conviccions": "Convictions we don’t negotiate",
+ "llic1": "Licence"
+}

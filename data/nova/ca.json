@@ -1,0 +1,141 @@
+{
+ "cta": "Expliqueu-nos el repte",
+ "menu": "Menú",
+ "cerca": "Cerca",
+ "des": "Barcelona, des del 1999",
+ "hero": "Us assessorem per resoldre reptes amb la tecnologia més adequada",
+ "sub": "Webs, programari a mida i mòduls per a WordPress.",
+ "quefem": "Què fem",
+ "portes": [
+  {
+   "k": "web",
+   "url": "webs/",
+   "t": "Webs estàtics",
+   "s": "Robustos, segurs i lleugers, fets amb programari lliure."
+  },
+  {
+   "k": "soft",
+   "url": "programari/",
+   "t": "Programari",
+   "s": "Aplicacions web i d’escriptori: les nostres i les que fem a mida."
+  },
+  {
+   "k": "wp",
+   "url": "wordpress/",
+   "t": "Mòduls per a WordPress",
+   "s": "Afegim al vostre web el que li falta, sense refer-lo."
+  }
+ ],
+ "feina": "La feina que no es veu",
+ "serveis": [
+  {
+   "i": 7,
+   "t": "Auditoria i compliment RGPD",
+   "d": "Revisem com s’apliquen les lleis de protecció de dades al vostre projecte digital i us ajudem a complir els requeriments legals vigents.",
+   "u": "serveis/#rgpd",
+   "l": "Feu el tast gratuït del vostre web",
+   "lu": "serveis/analitza/"
+  },
+  {
+   "i": 2,
+   "t": "Dominis i correu",
+   "d": "Propis, ben configurats i sota el vostre control, sense intermediaris que puguin canviar les condicions d’un dia per l’altre.",
+   "u": "serveis/#dominis"
+  },
+  {
+   "i": 3,
+   "t": "Servidors i allotjament",
+   "d": "A proveïdors europeus, preferentment catalans: les dades, al nostre continent.",
+   "u": "serveis/#servidors"
+  },
+  {
+   "i": 6,
+   "t": "Estadístiques verídiques i interpretació intel·ligent",
+   "d": "Dades reals amb GoatCounter, sense comprometre l’anonimat de qui us visita.",
+   "u": "serveis/#estadistiques"
+  },
+  {
+   "i": 4,
+   "t": "Eines de comunicació",
+   "d": "Formularis, butlletins i analítica, sense Google, sense Meta i sense rastrejadors amagats."
+  },
+  {
+   "i": 5,
+   "t": "Formació i acompanyament",
+   "d": "Perquè pugueu mantenir el sistema sense nosaltres: és part del servei."
+  }
+ ],
+ "relaciona": "Tot es relaciona",
+ "relintro": "Les eines que fem per a nosaltres i per a altres es passen feina entre elles.",
+ "dades": "Les dades són vostres",
+ "dadeslema": "Amb la intel·ligència artificial, saber on són les dades, qui les llegeix i per a què ja no és un detall tècnic. És decidir qui mana.",
+ "tresdades": [
+  {
+   "t": "Sobirania",
+   "d": "Programari lliure, dades on vosaltres decidiu i la llibertat d’endur-vos-les quan vulgueu."
+  },
+  {
+   "t": "IA amb criteri",
+   "d": "La fem servir, i diem quan i per a què. Ajuda a pensar; qui decideix sou vosaltres, i cal comprovar el que diu."
+  },
+  {
+   "t": "La IAia d’Envelat",
+   "d": "En preparació: aconsellarà qui programa amb les xifres del mateix espai al davant, dient d’on surt cada cosa.",
+   "u": "projectes/envelat/",
+   "l": "Coneixeu Envelat"
+  }
+ ],
+ "cita": [
+  "La sobirania digital no és un luxe.",
+  "És higiene bàsica."
+ ],
+ "perque": "Per què ho pensem",
+ "comtreballem": "Com treballem",
+ "passos": [
+  [
+   "Escoltem",
+   "Primer, quin repte teniu i com hi treballeu avui."
+  ],
+  [
+   "Sense modes",
+   "Triem la tecnologia pel que resol, no perquè es porti."
+  ],
+  [
+   "A la mida",
+   "Adaptat a les vostres necessitats, sense sobredimensionar res."
+  ]
+ ],
+ "proces": "El procés sencer",
+ "crida": "Teniu un repte i no sabeu quina eina necessiteu? Comencem per aquí.",
+ "lemes": [
+  "La tecnologia més adequada, no la de moda",
+  "Solucions digitals a mida",
+  "Programari lliure sense complicacions",
+  "Sobirania digital: les vostres dades les controleu vosaltres",
+  "Tecnologia pensada per a persones",
+  "Menys soroll, més eines",
+  "Primer escoltem",
+  "Obrim les coses per entendre-les",
+  "Entre bits i tinta",
+  "A mida, sense sobrepès",
+  "Intel·ligència artificial, amb seny",
+  "La IA ajuda; qui decideix sou vosaltres",
+  "IA sí, amb les vostres dades sota control"
+ ],
+ "historia": "La història",
+ "comfet": "Com està fet",
+ "perqueh": "Per què",
+ "com": "Com",
+ "qui": "Per a qui",
+ "detall": "Tot el detall",
+ "peu": "Barcelona. Programari lliure i les dades, vostres.",
+ "pensem": "El que pensem",
+ "guies": "Guies",
+ "solucions": "Solucions",
+ "legal": "Avís legal",
+ "priv": "Privacitat",
+ "galetes": "Galetes",
+ "llic": "Llicències",
+ "conviccions": "Conviccions que no negociem",
+ "llic1": "Llicència"
+}

@@ -4,7 +4,7 @@
   {{ partial "head.html" . }}
 </head>
 
-<body>
+<body class="{{ if or .IsHome (in (slice "porta" "programari" "pensem") .Layout) }}nc-ample{{ end }}{{ if .IsHome }} nc-parades{{ end }}">
   <div id="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">{{ i18n "skip_to_content" }}</a>
   {{ partial "header.html" . }}
@@ -22,7 +22,8 @@
       <text class="btt-arrow" x="22" y="27">↑</text>
     </svg>
   </button>
-  <script src="{{ "js/header.js" | relURL }}" defer></script>
+  {{ $novaV := readFile "static/js/nova.js" | sha256 | truncate 8 "" }}
+  <script src="{{ "js/nova.js" | relURL }}?v={{ $novaV }}" defer></script>
   <script src="{{ "js/scroll-progress.js" | relURL }}" defer></script>
   <script src="{{ "js/email.js" | relURL }}" defer></script>
 </body>

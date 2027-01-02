@@ -102,3 +102,10 @@ Cada projecte té versió en anglès sota /en/projectes/ amb el mateix slug.
 
 Updated: 2026-11-27
 Llicència de contingut: CC BY-SA 4.0
+
+## Per famílies
+
+- [Webs estàtics](https://linuxbcn.com/ca/webs/): webs ràpids i segurs amb programari lliure, també migracions des de WordPress.
+- [Programari](https://linuxbcn.com/ca/programari/): aplicacions web i d'escriptori (macOS i Linux), eines de fotografia i programari a mida.
+- [Mòduls per a WordPress](https://linuxbcn.com/ca/wordpress/): connectors i temes a mida.
+- [El que pensem](https://linuxbcn.com/ca/el-que-pensem/): programari lliure, sobirania digital i guies.

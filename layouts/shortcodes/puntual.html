@@ -1,0 +1,7 @@
+{{ $ca := eq .Page.Lang "ca" }}
+<aside class="nc-puntual">
+  <a href="https://malditasmaquinas.com/"><img src="{{ "img/malditas.gif" | relURL }}" alt="MalditasMaquinas.com" width="152" height="152" loading="lazy"></a>
+  <div><p class="nc-h2">{{ if $ca }}Un dubte puntual?{{ else }}A one-off question?{{ end }}</p>
+  <p>{{ if $ca }}Treballem per escrit. És asíncron, en queda registre i ens permet respondre amb criteri. No donem telèfon.{{ else }}We work in writing. It is asynchronous, it leaves a record and lets us answer with care. We do not give out a phone number.{{ end }}</p>
+  <p>{{ if $ca }}Si teniu un problema tècnic puntual o no sabeu per on començar, us recomanem <a href="https://malditasmaquinas.com/">MalditasMaquinas.com</a>, amb paquets d’hores i sense compromisos.{{ else }}For a one-off technical problem, or if you do not know where to start, we recommend <a href="https://malditasmaquinas.com/">MalditasMaquinas.com</a>, with hour packs and no commitment.{{ end }}</p></div>
+</aside>

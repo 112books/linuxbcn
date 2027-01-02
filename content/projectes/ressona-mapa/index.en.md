@@ -14,8 +14,7 @@ draft: false
 serveis: ["web-a-mida", "cas-propi"]
 tags: ["Python", "OpenData", "OpenStreetMap"]
 web: "https://ressona.eu/en/the-map/"
-image: "mapa-portada.png"
-card_image: "mapa-card.png"
+image: "mapa-hd.jpg"
 ---
 
 **Which concerts are on in your county this month?** The Ressona map answers in one place: upcoming concerts and shows in Catalonia, spaces where events can be programmed, record shops and record fairs. The map itself is currently in Catalan.

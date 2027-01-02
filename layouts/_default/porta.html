@@ -1,0 +1,6 @@
+{{ define "main" }}
+<section class="nc-w nc-cap"><p class="nc-h2">{{ .Title }}</p><h1>{{ partial "nc/t.html" .Params.lema }}</h1><p class="nc-lead">{{ partial "nc/t.html" .Params.cos }}</p>
+<ul class="nc-punts">{{ range .Params.punts }}<li>{{ partial "nc/t.html" . }}</li>{{ end }}</ul><p class="nc-mes"><a href="{{ .Params.mes_url | relLangURL }}">{{ .Params.mes }}</a></p></section>
+<section class="nc-w">{{ partial "nc/targetes.html" .Params.projectes }}</section>
+{{ partial "nc/crida.html" (dict "page" .) }}
+{{ end }}

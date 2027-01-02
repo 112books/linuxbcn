@@ -84,3 +84,5 @@ probablement no som el que busqueu.
 
 → [Veure solucions](/solucions/)
 → [Parlem](/contacte/)
+
+{{< puntual >}}

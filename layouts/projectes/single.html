@@ -67,15 +67,19 @@
     {{ end }}
   </header>
 
-  {{ with .Params.description }}
-    <section class="project-intro">
-      <p>{{ . }}</p>
-    </section>
+  {{ $t := index hugo.Data.nova .Lang }}{{ $f := index hugo.Data.fitxes .Lang (path.Base (path.Dir .File.Path)) }}
+  {{ with $f }}
+    <dl class="nc-dades"><div><dt>{{ $t.qui }}</dt><dd>{{ partial "nc/t.html" .qui }}</dd></div>{{ with $.Params.llicencia }}<div><dt>{{ $t.llic1 }}</dt><dd>{{ . }}</dd></div>{{ end }}</dl>
+    <section class="nc-capitol"><h2 class="nc-h2">{{ $t.historia }}</h2><p class="nc-historia">{{ partial "nc/t.html" .historia }}</p></section>
+    <section class="nc-capitol"><h2 class="nc-h2">{{ $t.comfet }}</h2><ul class="nc-eines-llista">{{ range .eines }}<li>{{ . }}</li>{{ end }}</ul>
+      <div class="nc-perque"><div><h3>{{ $t.perqueh }}</h3><p>{{ partial "nc/t.html" .perque }}</p></div><div><h3>{{ $t.com }}</h3><p>{{ partial "nc/t.html" .com }}</p></div></div></section>
   {{ end }}
 
+  <details class="nc-detall"><summary>{{ $t.detall }}</summary>
   <section class="project-content">
     {{ partial "content.html" . }}
   </section>
+  </details>
 
   {{ $lang := .Site.Language.Lang }}
   {{ $slug := .Params.slug }}

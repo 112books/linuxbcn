@@ -1,0 +1,1 @@
+{{ $t := index hugo.Data.nova .Lang }}<div class="nc-tres">{{ range $t.passos }}<div class="nc-apareix"><b>{{ index . 0 }}</b><p>{{ partial "nc/t.html" (index . 1) }}</p></div>{{ end }}</div>

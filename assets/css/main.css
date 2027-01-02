@@ -3129,3 +3129,200 @@ a.lbcn-servei-title:focus-visible {
 .lbcn-promo p.lbcn-promo__far { margin: .8rem 0 0; font-size: .85rem; color: #555; }
 @media (max-width: 768px) { .lbcn-promo { bottom: 5.75rem; } }
 .lbcn-cta[hidden] { display: none; }
+
+
+/* =====================================================
+   Cara nova (gener 2027). Classes amb prefix nc-.
+   ===================================================== */
+:root { --nc-bg:#fdf6f0; --nc-card:#fffaf6; --nc-line:#e6d9cc; --nc-dim:#6d675f; }
+html { background: var(--nc-bg); }
+main.nc-qualsevol { max-width: none; }
+body.nc-ample main { max-width: none; padding: 0; }
+.nc-w { width: 100%; max-width: 1120px; margin-inline: auto; padding-inline: clamp(22px, 6vw, 72px); }
+.nc-ample main > section, .nc-ample main > div > section { padding-block: clamp(44px, 8vw, 96px) 0; }
+main [class*="nc-"] a, header.nc-header a, footer.nc-peu a, a.nc-card, a.nc-porta { text-decoration: none; }
+.nc-ample main h1, .nc-cap h1 { font: 400 clamp(30px, 4.4vw, 54px)/1.26 var(--sans); letter-spacing: -.012em; margin: 0; max-width: 19ch; color: var(--ink); text-wrap: balance; text-transform: none; border: 0; }
+.nc-h2, main h2.nc-h2, .nc-cap p.nc-h2 { font: 400 13px/1.5 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: var(--nc-dim); margin: 0 0 32px; border: 0; padding: 0; }
+.nc-lead, .nc-intro { max-width: 38rem; font-size: 1rem; }
+.nc-lead { margin-top: 26px; }
+.nc-intro { margin: -14px 0 30px; color: var(--nc-dim); }
+.nc-historia { max-width: 46rem; font-size: clamp(21px, 2.4vw, 28px); line-height: 1.55; margin: 0 0 40px; text-wrap: balance; }
+.nc-mes { margin: 28px 0 0; font: 13px var(--mono); }
+.nc-mes a { display: inline-block; padding: 8px 0; border-bottom: 1px solid var(--accent); }
+.nc-grup { font: 500 15px var(--mono); margin: 36px 0 16px; }
+
+/* Capçalera */
+.nc-header { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; padding-top: 22px; padding-bottom: 6px; background: none; border: 0; position: static; }
+.nc-marca { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.nc-logo { font: 700 1.7rem/1 var(--display); letter-spacing: -.025em; color: var(--ink); text-decoration: none; }
+.nc-logo b { color: var(--accent); }
+.nc-lema { font: 11px/1.4 var(--mono); color: var(--nc-dim); }
+.nc-eines { display: flex; align-items: center; gap: 16px; font: 13px var(--mono); }
+.nc-cerca { display: inline-flex; padding: 10px 2px; }
+.nc-dalt { border: 1px solid var(--ink); padding: 8px 16px; transition: background .3s, color .3s; }
+.nc-dalt:hover { background: var(--ink); color: var(--nc-bg); }
+.nc-menu { display: none; font: 13px var(--mono); background: none; border: 1px solid var(--nc-line); color: var(--ink); padding: 10px 16px; cursor: pointer; }
+.nc-nav { width: 100%; display: flex; flex-wrap: wrap; gap: 4px clamp(18px, 3vw, 40px); border-top: 1px solid var(--nc-line); padding-top: 8px; font: 13px var(--mono); }
+.nc-nav a { position: relative; padding: 10px 0; color: var(--nc-dim); }
+.nc-nav a::after { content: ""; position: absolute; left: 0; bottom: 2px; width: 7px; height: 7px; background: var(--accent); opacity: 0; transition: opacity .35s; }
+.nc-nav a:hover::after, .nc-nav a[aria-current]::after { opacity: 1; }
+.nc-nav a[aria-current] { color: var(--ink); }
+.nc-nomes-mobil { display: none; }
+
+/* Portada */
+.nc-ample main > section.nc-hero { min-height: 66vh; display: flex; flex-direction: column; justify-content: flex-end; padding-block: 10vh 6vh; }
+.nc-hero h1 i { display: inline-block; width: .34em; height: .34em; background: var(--accent); margin-left: .14em; animation: nc-parpelleig 1.4s steps(1) 4; }
+@keyframes nc-parpelleig { 50% { opacity: 0; } }
+.nc-sub { color: var(--nc-dim); margin-top: 26px; }
+.nc-des { font: 12px var(--mono); letter-spacing: .3em; text-transform: uppercase; color: var(--nc-dim); margin-top: 30px; }
+.nc-portes { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 4vw, 56px); align-items: start; }
+.nc-porta { position: relative; border-top: 1px solid var(--nc-line); padding-top: 22px; }
+.nc-porta:nth-child(2) { margin-top: 44px; }
+.nc-porta:nth-child(3) { margin-top: 88px; }
+.nc-porta::before, .nc-card::before { content: ""; position: absolute; top: -1px; left: 0; height: 1px; width: 0; background: var(--accent); transition: width .5s; }
+.nc-porta:hover::before, .nc-card:hover::before, .nc-porta:focus-visible::before, .nc-card:focus-visible::before { width: 100%; }
+.nc-porta strong { display: block; font: 500 21px/1.35 var(--mono); margin-bottom: 10px; }
+.nc-porta > span { display: block; color: var(--nc-dim); font-size: .8rem; }
+.nc-porta ul { list-style: none; margin: 22px 0 0; padding: 0; font: 14px/2.1 var(--mono); }
+.nc-porta li { margin: 0; }
+.nc-porta > span.nc-foto, .nc-foto { display: block; aspect-ratio: 16/10; overflow: hidden; border: 1px solid var(--nc-line); background: #fff; margin-bottom: 16px; }
+.nc-foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; margin: 0; border: 0; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+.nc-foto img.nc-sencer { object-fit: contain; object-position: center; padding: 10px; }
+a:hover > .nc-foto img { transform: scale(1.035); }
+
+/* Targetes */
+.nc-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 18px; }
+.nc-card { position: relative; display: flex; flex-direction: column; gap: 8px; background: var(--nc-card); border: 1px solid var(--nc-line); padding: 14px 14px 20px; }
+.nc-card strong { font: 500 16px/1.4 var(--mono); padding-inline: 6px; }
+.nc-card > span:not(.nc-foto) { color: var(--nc-dim); font-size: .8rem; line-height: 1.55; padding-inline: 6px; }
+
+/* Serveis amb icones */
+.nc-serveis { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px clamp(20px, 4vw, 56px); }
+.nc-serveis li { margin: 0; }
+.nc-serveis svg { color: var(--ink); transition: color .35s, transform .35s; }
+.nc-serveis li:hover svg { color: var(--accent); transform: translateY(-3px); }
+.nc-serveis b { display: block; font: 500 16px/1.4 var(--mono); margin: 12px 0 6px; }
+.nc-serveis p, .nc-tres p { color: var(--nc-dim); font-size: .8rem; margin: 0; }
+.nc-serveis p a { border-bottom: 1px solid var(--accent); color: var(--ink); }
+.nc-tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 4vw, 56px); }
+.nc-tres b { display: block; font: 500 19px var(--mono); margin-bottom: 8px; }
+
+/* Relacions i cita */
+.nc-xarxa { list-style: none; margin: 0; padding: 0; }
+.nc-xarxa li { display: grid; grid-template-columns: minmax(0, 13rem) 60px minmax(0, 13rem) 1fr; gap: 16px; align-items: center; margin: 0; padding: 18px 0; border-bottom: 1px solid var(--nc-line); font: 15px var(--mono); }
+.nc-xarxa p { margin: 0; font: 300 .8rem var(--sans); color: var(--nc-dim); }
+.nc-fil { height: 1px; background: var(--accent); transform-origin: left; transition: transform .9s .2s; }
+.nc-xarxa li.nc-espera:not(.nc-vist) .nc-fil { transform: scaleX(0); }
+.nc-cita blockquote { margin: 0; border: 0; border-left: 7px solid var(--accent); padding: 0 0 0 clamp(18px, 3vw, 36px); font: 400 clamp(26px, 3.6vw, 44px)/1.35 var(--sans); font-style: normal; color: var(--ink); }
+.nc-cita blockquote span { display: block; text-wrap: balance; }
+
+/* Text llarg heretat i crida */
+.nc-text { max-width: 780px; margin-top: clamp(44px, 8vw, 96px); }
+.nc-crida { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; margin-top: clamp(56px, 9vw, 120px); margin-bottom: 40px; padding-block: 44px; border-top: 1px solid var(--nc-line); }
+.nc-crida p { margin: 0; max-width: 32rem; font-size: 1.1rem; text-wrap: balance; }
+.nc-boto { display: inline-block; border: 1px solid var(--ink); background: var(--ink); color: var(--nc-bg); padding: 12px 24px; font: 14px var(--mono); transition: background .3s; }
+.nc-boto:hover { background: var(--accent-text); border-color: var(--accent-text); color: #fff; }
+
+/* Pàgines de família, programari i opinió */
+.nc-punts { list-style: none; margin: 28px 0 0; padding: 0; }
+.nc-punts li { position: relative; margin: 0; padding: 6px 0 6px 22px; }
+.nc-punts li::before { content: ""; position: absolute; left: 0; top: 18px; width: 7px; height: 7px; background: var(--accent); }
+.nc-terminal { background: #f6ece2; border-block: 1px solid var(--nc-line); padding-bottom: clamp(40px, 5vw, 64px); }
+.nc-terminal pre { display: inline-block; max-width: 100%; margin: 32px 0 0; padding: 12px 18px; border: 0; background: #2e2b27; color: #f3e9df; font: 13px var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.nc-terminal pre span { color: #e08a4e; }
+.nc-peca { max-width: 780px; margin-top: 40px; }
+.nc-guies { list-style: none; margin: 0; padding: 0; }
+.nc-guies li { margin: 0; }
+.nc-guies a { display: block; padding: 18px 0; border-bottom: 1px solid var(--nc-line); }
+.nc-guies b { display: block; font: 500 16px var(--mono); }
+.nc-guies span { display: block; color: var(--nc-dim); font-size: .8rem; }
+
+/* Fitxa de projecte */
+.nc-dades { display: flex; flex-wrap: wrap; gap: 12px 56px; margin: 30px 0 0; padding-top: 20px; border-top: 1px solid var(--nc-line); }
+.nc-dades dt { font: 400 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--nc-dim); }
+.nc-dades dd { margin: 4px 0 0; font-size: .8rem; max-width: 24rem; }
+.nc-capitol { margin-top: 56px; border-top: 1px solid var(--nc-line); padding-top: 24px; }
+.nc-capitol .nc-historia { margin: 0; font-size: clamp(20px, 2.2vw, 24px); }
+.nc-eines-llista { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; }
+.nc-eines-llista li { margin: 0; font: 13px var(--mono); border: 1px solid var(--nc-line); background: var(--nc-card); padding: 5px 12px; }
+.nc-perque { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.nc-perque h3 { position: relative; margin: 0 0 8px; padding-left: 18px; font: 500 15px var(--mono); }
+.nc-perque h3::before { content: ""; position: absolute; left: 0; top: 7px; width: 7px; height: 7px; background: var(--accent); }
+.nc-perque p { color: var(--nc-dim); font-size: .85rem; margin: 0; }
+.nc-detall { margin-top: 56px; border-block: 1px solid var(--nc-line); padding: 16px 0; }
+.nc-detall > summary { cursor: pointer; font: 500 15px var(--mono); }
+
+/* Serveis i dubtes puntuals */
+.nc-blocs { margin-bottom: 56px; }
+.nc-bloc { margin-top: 48px; border-top: 1px solid var(--nc-line); padding-top: 24px; scroll-margin-top: 20px; }
+.nc-bloc h2 { margin: 12px 0 8px; }
+.nc-puntual { display: flex; gap: clamp(20px, 4vw, 40px); align-items: center; margin-top: 56px; border-top: 1px solid var(--nc-line); padding-top: 32px; }
+.nc-puntual > a { flex: none; }
+.nc-puntual img { display: block; margin: 0; mix-blend-mode: multiply; transition: transform .4s; }
+.nc-puntual a:hover img { transform: rotate(-4deg); }
+
+/* Peu */
+footer.nc-peu { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "logo logo" "lema enllacos" "insta signatura"; align-items: baseline; gap: 14px 40px; margin-top: 60px; padding-top: 40px; padding-bottom: 48px; background: none; border-top: 1px solid var(--nc-line); font: 12px var(--mono); color: var(--nc-dim); }
+.nc-peu .nc-logo { grid-area: logo; justify-self: start; font-size: 18px; color: var(--ink); }
+.nc-peu-lema { grid-area: lema; margin: 0; font: 12px/20px var(--mono); }
+.nc-peu-enllacos { grid-area: enllacos; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 22px; }
+.nc-peu-enllacos a { line-height: 20px; }
+.nc-insta { grid-area: insta; justify-self: start; margin-top: 18px; }
+.nc-signatura { grid-area: signatura; justify-self: end; position: relative; margin-top: 18px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.nc-signatura a { white-space: nowrap; order: 2; }
+.nc-signatura a b { color: var(--accent-text); font-weight: 400; }
+.nc-mots { display: flex; order: 1; }
+.nc-mots span { white-space: nowrap; max-width: 0; opacity: 0; overflow: hidden; transition: max-width .5s, opacity .4s; }
+.nc-mots span::after { content: "|"; margin: 0 9px; color: var(--accent); }
+.nc-signatura:hover .nc-mots span, .nc-signatura:focus-within .nc-mots span { max-width: 12em; opacity: 1; }
+
+/* Entrades suaus: només amb JavaScript i només el que encara és sota la pantalla */
+.nc-espera { opacity: 0; transform: translateY(12px); transition: opacity .7s, transform .7s; }
+.nc-espera.nc-vist { opacity: 1; transform: none; }
+
+@media (min-width: 901px) { .nc-mots { position: absolute; right: 100%; top: 0; margin-right: 6px; } }
+@media (hover: none) { .nc-mots span { max-width: 12em; opacity: 1; } }
+@media (max-width: 900px) {
+  footer.nc-peu { grid-template-columns: 1fr; grid-template-areas: "logo" "lema" "enllacos" "insta" "signatura"; }
+  .nc-peu-enllacos { justify-content: flex-start; }
+  .nc-peu-enllacos a { line-height: 32px; }
+  .nc-signatura { justify-self: start; }
+  .nc-signatura a { order: 0; width: 100%; }
+  .nc-mots { flex-wrap: wrap; }
+}
+@media (max-width: 820px) {
+  .nc-portes, .nc-tres, .nc-serveis, .nc-perque { grid-template-columns: 1fr; }
+  .nc-porta:nth-child(n) { margin-top: 0; }
+  .nc-xarxa li { grid-template-columns: 1fr; gap: 2px; }
+  .nc-fil { width: 40px; margin: 4px 0; }
+  .nc-dalt { display: none; }
+  .nc-menu { display: block; }
+  .nc-menu[aria-expanded="true"] { border-color: var(--ink); }
+  .nc-nav { display: none; flex-direction: column; gap: 0; border-top: 0; font-size: 15px; }
+  .nc-menu[aria-expanded="true"] ~ .nc-nav { display: flex; }
+  .nc-eines:has(.nc-menu[aria-expanded="true"]) ~ .nc-nav { display: flex; }
+  .nc-nav a { border-bottom: 1px solid var(--nc-line); padding: 13px 0; }
+  .nc-nav a::after { display: none; }
+  .nc-nav a.nc-nomes-mobil { display: block; color: var(--ink); }
+  .nc-puntual { flex-direction: column; align-items: flex-start; }
+}
+@media (min-width: 561px) and (max-width: 820px) { .nc-serveis { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 821px) and (min-height: 640px) {
+  html:has(body.nc-parades) { scroll-snap-type: y proximity; }
+  .nc-parades header, .nc-parades main > section:not(.nc-hero), .nc-parades footer { scroll-snap-align: start; }
+  .nc-ample.nc-parades main > section { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 6vh; }
+  .nc-ample.nc-parades main > section.nc-hero { justify-content: flex-end; padding-block: 10vh 8vh; min-height: calc(100svh - 142px); }
+  .nc-parades footer { scroll-snap-align: end; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(body.nc-parades) { scroll-snap-type: none; }
+  [class*="nc-"] { animation: none !important; transition: none !important; }
+  .nc-espera { opacity: 1; transform: none; }
+}
+
+/* Text de les pàgines noves: pes normal i més contrast */
+.nc-ample main, .nc-capitol, .nc-dades, .nc-blocs, .nc-puntual, footer.nc-peu { font-weight: 400; }
+.nc-ample main p, .nc-ample main li { color: var(--ink); }
+.nc-ample main .nc-sub, .nc-ample main .nc-intro, .nc-ample main .nc-des, .nc-ample main .nc-tres p, .nc-ample main .nc-serveis p, .nc-ample main .nc-xarxa p { color: var(--nc-dim); }
+.project-content, .nc-detall { overflow-wrap: anywhere; }
+.project-hero h1, .page-header h1 { overflow-wrap: anywhere; }

@@ -1,0 +1,11 @@
+{{ define "main" }}{{ $g := index hugo.Data.programari .Lang }}
+<div class="nc-terminal"><section class="nc-w nc-cap"><p class="nc-h2">{{ .Title }}</p><h1>{{ partial "nc/t.html" .Params.lema }}</h1><p class="nc-lead">{{ partial "nc/t.html" .Params.cos }}</p><pre><span aria-hidden="true">$ </span>brew install --cask 112books/tap/set-me-free</pre></section></div>
+<section class="nc-w"><h2 class="nc-h2">{{ $g.web }}</h2><p class="nc-intro">{{ $g.webi }}</p>{{ partial "nc/targetes.html" (slice "konsento" "cuida" "ressona-mapa" "goatcounter-dashboard") }}</section>
+<section class="nc-w"><h2 class="nc-h2">{{ $g.foto }}</h2><p class="nc-intro">{{ partial "nc/t.html" $g.fotoi }}</p>
+<h3 class="nc-grup">{{ $g.ll }}</h3>{{ partial "nc/targetes.html" (slice "app-estenop" "app-positivador" "forcats" "rellotge-laboratori") }}
+<h3 class="nc-grup">{{ $g.nb }}</h3>{{ partial "nc/targetes.html" (slice "taro-photo-app" "votacio-public") }}</section>
+<section class="nc-w"><h2 class="nc-h2">{{ $g.mac }}</h2><p class="nc-intro">{{ $g.maci }}</p>{{ partial "nc/targetes.html" (slice "far" "favaritx" "setmefree") }}</section>
+<section class="nc-w"><h2 class="nc-h2">{{ $g.geek }}</h2>{{ partial "nc/targetes.html" (slice "gestor-hores") }}</section>
+<section class="nc-w"><h2 class="nc-h2">{{ $g.mida }}</h2><p class="nc-historia">{{ partial "nc/t.html" $g.midat }}</p><h3 class="nc-grup">{{ $g.fet }}</h3>{{ partial "nc/targetes.html" (slice "malditasmaquinas" "9-barris-acull" "banderoles-carrer") }}<p class="nc-mes"><a href="{{ "serveis/aplicacio-web/" | relLangURL }}">{{ $g.mes }}</a></p></section>
+{{ partial "nc/crida.html" (dict "page" . "text" $g.crida) }}
+{{ end }}

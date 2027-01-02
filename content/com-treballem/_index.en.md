@@ -71,3 +71,5 @@ we're probably not what you're looking for.
 
 → [See solutions](/solucions/)
 → [Let's talk](/contacte/)
+
+{{< puntual >}}

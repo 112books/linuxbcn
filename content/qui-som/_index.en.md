@@ -3,19 +3,29 @@ title: "Who we are"
 seo_title: "About: Joan Linux, digital consultant in Barcelona | LinuxBCN"
 slug: "qui-som"
 description: "Technology consultancy in Barcelona since 1999: websites, custom applications and infrastructure with free software for artists, collectives and businesses."
-lastmod: "2026-12-30"
+lastmod: "2027-01-02"
 draft: false
 ---
 
-## LinuxBCN
+LinuxBCN is a team, led by [Joan Linux](https://about.pocallum.cat/), with expert collaborators in everything we offer.
 
-Technology consultancy specialising in digital identity, web development and custom applications.
+We come from typesetting, page layout and newspaper newsrooms. Later we wrote about technology for publishers here and in South America, and made the leap from printing to the digital world when the Internet was just being born.
 
-We work with free software. We host data with European providers, preferably Catalan ones. We design systems that clients can understand, maintain and control.
+A passion for fixing computers and knowing what they do took us to servers. And photography, above all of music and culture, keeps us close to the people we work for.
 
-Since 1999, with no dependency on Google, Meta or the major technology platforms.
+We live among screens, but we still love the smell of ink and being able to touch things. That is why we make books at [112books.eu](https://112books.eu/).
 
-Behind LinuxBCN is Joan «Linux» Martínez, founder and project coordinator, working with a team of specialist collaborators in design, content, infrastructure and digital communication.
+Since 1999.
+
+---
+
+## Where we are
+
+We work from [Nau Bostik](https://naubostik.com/), in La Sagrera, a self-managed cultural space that is also the best context for understanding the projects that trust us with their digital presence.
+
+We share the road with associations, organisations, cooperatives and artists from many disciplines. It is politics, and it is synergies.
+
+[What we think about free software and sovereignty](/el-que-pensem/)
 
 ---
 
@@ -45,39 +55,3 @@ More than twenty-five years supporting cultural, artistic and social projects in
 And also musicians, artists, collectives, small businesses and free macOS tools such as [**Favàritx**](/projectes/favaritx/). [All projects](/projectes/).
 
 Every site we build carries [**Powered by LinuxBCN**](/powered-by-linuxbcn/) in the footer. Not for branding — because we stand behind what we make.
-
----
-
-## How we work
-
-Every project starts with the same question: *What is the minimum system that will solve the real problem?*
-
-{{< proces-en >}}
-
----
-
-## Convictions we don't negotiate
-
-{{< conviccions-en >}}
-
----
-
-## Who we work with
-
-{{< perfils-en >}}
-
-If your project doesn't fit neatly into any of these profiles, get in touch anyway. Every situation is different.
-
----
-
-## Where we are
-
-**Nau Bostik** — Carrer de Ferran Turné, 1-11 · 08027 La Sagrera, Barcelona.
-
-A self-managed sociocultural space where artists, craftspeople, musicians, activists and neighbours converge. The best possible context for the work we do.
-
----
-
-→ [What we offer](/solucions/)
-→ [How we work](/com-treballem/)
-→ [Contact](/contacte/)

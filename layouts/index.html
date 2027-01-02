@@ -1,53 +1,30 @@
 {{ define "main" }}
-
-<section class="hero">
-  <div class="page-label">Consultoria · Identitat digital</div>
-  <div class="hero-copy" data-hero>
-    <h1 data-hero-heading>{{ with .Params.heading }}{{ . | safeHTML }}{{ else }}{{ .Title }}{{ end }}</h1>
-    <p class="subtitle" data-hero-subtitle>{{ .Params.subtitle }}</p>
-  </div>
-
-  {{/* Variants del missatge principal: l'HTML en serveix una (indexable); el JS en
-       tria una a l'atzar en carregar. Vegeu static/js/hero.js. */}}
-  {{ with .Params.hero_variants }}
-  <div class="hero-variants" hidden>
-    {{ range . }}
-    <div class="hero-variant">
-      <div class="hero-variant__heading">{{ .heading | safeHTML }}</div>
-      <div class="hero-variant__subtitle">{{ .subtitle }}</div>
-    </div>
-    {{ end }}
-  </div>
-  {{ end }}
-
-  {{ partial "home-stats.html" . }}
+{{ $t := index hugo.Data.nova .Lang }}{{ $L := hugo.Data.llistes }}
+<section class="nc-w nc-hero">
+  <h1>{{ partial "nc/t.html" $t.hero }}<i aria-hidden="true"></i></h1>
+  <p class="nc-sub">{{ partial "nc/t.html" $t.sub }}</p>
+  <p class="nc-des">{{ $t.des }}</p>
 </section>
-
-<section class="content">
-  {{ partial "content.html" . }}
+<section class="nc-w"><h2 class="nc-h2">{{ $t.quefem }}</h2><div class="nc-portes">
+  {{ range $t.portes }}
+  <a class="nc-porta nc-apareix" href="{{ .url | relLangURL }}">
+    <span class="nc-foto">{{ range first 1 (index $L.destacats .k) }}{{ with partial "nc/projecte.html" . }}{{ $p := . }}{{ with $p.Resources.GetMatch (or $p.Params.card_image $p.Params.image) }}{{ $i := .Fit "640x640 webp" }}<img src="{{ $i.RelPermalink }}" alt="" width="{{ $i.Width }}" height="{{ $i.Height }}">{{ end }}{{ end }}{{ end }}</span>
+    <strong>{{ .t }}</strong><span>{{ partial "nc/t.html" .s }}</span>
+    <ul>{{ range $n, $slug := index $L.destacats .k }}{{ with partial "nc/projecte.html" $slug }}{{ $p := . }}<li{{ if gt $n 2 }} hidden{{ end }}{{ with $p.Resources.GetMatch (or $p.Params.card_image $p.Params.image) }} data-img="{{ (.Fit "640x640 webp").RelPermalink }}"{{ end }}>{{ index hugo.Data.noms $slug | default $p.LinkTitle }}</li>{{ end }}{{ end }}</ul>
+  </a>{{ end }}
+</div></section>
+<section class="nc-w"><h2 class="nc-h2">{{ $t.feina }}</h2>{{ partial "nc/serveis.html" . }}</section>
+<section class="nc-w"><h2 class="nc-h2">{{ $t.relaciona }}</h2><p class="nc-intro">{{ partial "nc/t.html" $t.relintro }}</p>
+  <ul class="nc-xarxa">{{ range $par := $L.portada_rel }}{{ range hugo.Data.relacions }}{{ if and (eq .a (index $par 0)) (eq .b (index $par 1)) }}
+    {{ $x := partial "nc/projecte.html" .a }}{{ $y := partial "nc/projecte.html" .b }}{{ if and $x $y }}
+    <li class="nc-apareix"><a href="{{ $x.RelPermalink }}">{{ index hugo.Data.noms .a | default $x.LinkTitle }}</a><span class="nc-fil" aria-hidden="true"></span><a href="{{ $y.RelPermalink }}">{{ index hugo.Data.noms .b | default $y.LinkTitle }}</a><p>{{ index . $.Lang }}</p></li>
+  {{ end }}{{ end }}{{ end }}{{ end }}</ul>
 </section>
-
-{{ with where .Site.RegularPages "Section" "guies" }}
-<nav class="project-related home-guies" aria-labelledby="home-guies-title">
-  <h2 id="home-guies-title">{{ if eq $.Lang "ca" }}Guies i opinió{{ else }}Guides and opinion{{ end }}</h2>
-  <ul>
-    {{ range first 3 .ByDate.Reverse }}
-    <li>
-      <a href="{{ .RelPermalink }}">
-        <span class="project-related__title">{{ .Title }}</span>
-        {{ with .Params.subtitle }}<span class="project-related__meta">{{ . }}</span>{{ end }}
-      </a>
-    </li>
-    {{ end }}
-  </ul>
-  <p class="home-guies__totes"><a href="{{ "guies/" | relLangURL }}">{{ if eq $.Lang "ca" }}Totes les guies{{ else }}All guides{{ end }}</a></p>
-</nav>
-{{ end }}
-
-{{/* ?v= amb el hash del fitxer: el .htaccess els dona un any de caché */}}
-{{ $heroV := readFile "static/js/hero.js" | sha256 | truncate 8 "" }}
-{{ $counterV := readFile "static/js/home-counter.js" | sha256 | truncate 8 "" }}
-<script src="{{ "js/hero.js" | relURL }}?v={{ $heroV }}" defer></script>
-<script src="{{ "js/home-counter.js" | relURL }}?v={{ $counterV }}" defer></script>
-
+<section class="nc-w"><h2 class="nc-h2">{{ $t.dades }}</h2><p class="nc-historia nc-apareix">{{ partial "nc/t.html" $t.dadeslema }}</p>
+  <div class="nc-tres">{{ range $t.tresdades }}<div class="nc-apareix"><b>{{ .t }}</b><p>{{ partial "nc/t.html" .d }}{{ if .u }} <a href="{{ .u | relLangURL }}">{{ .l }}</a>.{{ end }}</p></div>{{ end }}</div>
+</section>
+<section class="nc-w nc-cita nc-apareix"><blockquote>{{ range $t.cita }}<span>{{ . }}</span> {{ end }}</blockquote><p class="nc-mes"><a href="{{ "el-que-pensem/" | relLangURL }}">{{ $t.perque }}</a></p></section>
+<section class="nc-w"><h2 class="nc-h2">{{ $t.comtreballem }}</h2>{{ partial "nc/passos.html" . }}<p class="nc-mes"><a href="{{ "com-treballem/" | relLangURL }}">{{ $t.proces }}</a></p></section>
+<div class="nc-w nc-text">{{ partial "content.html" . }}</div>
+{{ partial "nc/crida.html" (dict "page" .) }}
 {{ end }}

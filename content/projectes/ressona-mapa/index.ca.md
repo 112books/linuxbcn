@@ -14,8 +14,7 @@ draft: false
 serveis: ["web-a-mida", "cas-propi"]
 etiquetes: ["Python", "DadesObertes", "OpenStreetMap"]
 web: "https://ressona.eu/el-mapa/"
-image: "mapa-portada.png"
-card_image: "mapa-card.png"
+image: "mapa-hd.jpg"
 ---
 
 **Quins concerts hi ha aquest mes a la teva comarca?** El mapa de Ressona ho respon en un sol lloc: concerts i actuacions dels propers mesos a Catalunya, els espais on es pot programar, botigues de discos i fires.

@@ -5,6 +5,12 @@
     <h1>{{ .Title }}</h1>
     {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
   </header>
+{{ $b := index hugo.Data.blocs .Lang }}
+<div class="nc-blocs">
+  <p class="nc-historia">{{ partial "nc/t.html" $b.h }}</p>
+  {{ range $b.p }}<section class="nc-bloc" id="{{ index . 0 }}">{{ index hugo.Data.icones.serveis (int (index . 1)) | safeHTML }}<h2>{{ index . 2 }}</h2><p>{{ partial "nc/t.html" (index . 3) }}</p><ul class="nc-punts">{{ range index . 4 }}<li>{{ partial "nc/t.html" . }}</li>{{ end }}</ul></section>{{ end }}
+</div>
+
 
   <div class="content">
     {{ partial "content.html" . }}
