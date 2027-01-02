@@ -1,248 +1,126 @@
-(function() {
-  var cfgData = {};
-  try {
-    cfgData = JSON.parse(document.getElementById('contacte-form').getAttribute('data-contacte') || '{}') || {};
-  } catch (e) { cfgData = {}; }
-  const isCA = cfgData.lang === 'ca';
-
-  const MSG = isCA ? {
-    tipus:    'Selecciona una opció per continuar.',
-    nom:      'Escriu el teu nom.',
-    email:    'Escriu un correu electrònic vàlid.',
-    missatge: 'Descriu la teva situació.',
-    rgpd:     'Cal acceptar la política de privacitat.',
-    send:     "No hem pogut enviar la consulta. Torna-ho a provar d'aquí una estona."
+// Formulari guiat de contacte: tres passos sobre el mateix enviament (enviar.php).
+(function () {
+  var form = document.getElementById('contacte-form');
+  if (!form) return;
+  var isCA = JSON.parse(form.dataset.contacte || '{}').lang !== 'en';
+  var T = isCA ? {
+    tipus: 'Trieu una opció per continuar.', nom: 'Escriviu el vostre nom.', email: 'Reviseu l’adreça de correu.', missatge: 'Expliqueu-nos el repte.',
+    web: 'Escriviu l’adreça del web.', rgpd: 'Cal acceptar la política de privacitat.', send: 'No hem pogut enviar la consulta. Torneu-ho a provar d’aquí una estona.',
+    guia: {
+      presencia: ['Expliqueu qui sou, què voleu que passi quan algú us trobi i què teniu ara, si teniu res.', ['Encara no tenim web', 'El web que tenim s’ha quedat antic', 'No ens troben a Internet']],
+      web: ['Expliqueu com és el web d’ara i què us costa mantenir.', ['El WordPress ens dona feina', 'No sabem actualitzar el web', 'Volem un web nou i senzill']],
+      programari: ['Penseu en la tasca que ara feu a mà o en tres llocs alhora.', ['Portem les dades en fulls de càlcul', 'Necessitem votar o decidir', 'Volem controlar hores o socis']],
+      wordpress: ['Expliqueu què hauria de fer el vostre web i ara no fa.', ['Volem publicar l’agenda', 'Volem saber les visites sense galetes', 'El tema se’ns ha quedat petit']],
+      nose: ['Cap problema. Expliqueu què us fa perdre temps.', ['Tenim les coses escampades', 'No sabem per on començar', 'Volem una segona opinió']],
+      auditoria: ['Digueu-nos quin web és i què us preocupa.', []]
+    },
+    audit: ['Vull l’auditoria completa', 'Vull que ho arregleu', 'M’interessa far, per a Mac o Linux'], auditTitle: 'Demaneu l’auditoria completa', auditMsg: 'Vull l’auditoria completa del web.', nota: ' Resultat del test: '
   } : {
-    tipus:    'Select an option to continue.',
-    nom:      'Please enter your name.',
-    email:    'Please enter a valid email address.',
-    missatge: 'Please describe your situation.',
-    rgpd:     'You must accept the privacy policy.',
-    send:     "We could not send your enquiry. Please try again in a moment."
+    tipus: 'Choose an option to continue.', nom: 'Please enter your name.', email: 'Please check the email address.', missatge: 'Tell us your challenge.',
+    web: 'Please enter the website address.', rgpd: 'You must accept the privacy policy.', send: 'We could not send your enquiry. Please try again in a while.',
+    guia: {
+      presencia: ['Tell us who you are, what you want to happen when someone finds you and what you have now, if anything.', ['We have no website yet', 'Our website looks dated', 'People cannot find us online']],
+      web: ['Tell us what your site is like and what is hard to maintain.', ['WordPress gives us work', 'We do not know how to update the site', 'We want a new, simple site']],
+      programari: ['Think of the task you now do by hand or in three places at once.', ['We keep the data in spreadsheets', 'We need to vote or decide', 'We want to track hours or members']],
+      wordpress: ['Tell us what your site should do and does not.', ['We want to publish our agenda', 'We want visit figures without cookies', 'We have outgrown our theme']],
+      nose: ['No problem. Tell us what wastes your time.', ['Things are scattered', 'We do not know where to start', 'We want a second opinion']],
+      auditoria: ['Tell us which website and what worries you.', []]
+    },
+    audit: ['I want the full audit', 'I want you to fix it', 'I am interested in far, for Mac or Linux'], auditTitle: 'Request the full audit', auditMsg: 'I want the full audit of the website.', nota: ' Check result: '
   };
+  var $ = function (id) { return document.getElementById(id); };
+  var radios = [].slice.call(form.querySelectorAll('input[name="tipus"]'));
+  var seguent = $('btn-seguent'), textarea = $('missatge'), nom = $('nom'), email = $('email'), rgpd = $('rgpd'), web = $('web_auditar');
+  var auditoria = false;
 
-  const CONFIG = isCA ? {
-    'artista-music': {
-      context: 'Treballem amb músics, bandes i artistes escènics des de fa anys. Alguns exemples: <strong>Bratia</strong>, <strong>Barcelona Bib Blues Band</strong>, <strong>BGKO</strong>, <strong>Ivan Kovačević</strong>. Saben el que necessiten i el que no.',
-      step2title: 'Parla\'ns del teu projecte musical o artístic',
-      placeholder: 'Quina mena de projecte tens? Tens web ara? Quin és el principal problema que vols resoldre?',
-      checks: ['Necessito una web nova o renovada', 'Vull gestionar agenda i concerts', 'Busco integrar discografia i streaming', 'Necessito press kit o seccions tècniques', 'Vull un butlletí per als fans']
-    },
-    'entitat-collectiu': {
-      context: 'Hem treballat amb la <strong>FAVB</strong>, <strong>Nau Bostik</strong>, <strong>Ateneu Popular 9 Barris</strong>, <strong>9 Barris Acull</strong> i molts altres col·lectius. Entenem com funcionen per dins.',
-      step2title: 'Explica\'ns com funciona el vostre col·lectiu digitalment',
-      placeholder: 'Quants sou? Com gestioneu ara la comunicació i la web? Quin és el principal problema que voleu resoldre?',
-      checks: ['La web és difícil de gestionar', 'Depenem massa d\'eines de Google', 'Volem més sobirania digital', 'Necessitem gestió de socis o membres', 'Volem millorar la comunicació interna']
-    },
-    'negoci': {
-      context: 'Hem acompanyat negocis com <strong>Machiroku</strong>, <strong>Hotel Peninsular</strong>, <strong>Marhaba Viatges</strong> o <strong>Family Art Tattoo</strong>. Cadascun amb les seves necessitats, cap amb una plantilla.',
-      step2title: 'Explica\'ns el teu negoci i el que necessites',
-      placeholder: 'A què et dediques? Tens web ara? Vols vendre en línia? Quin és el principal fre digital que tens?',
-      checks: ['Necessito una web nova o renovada', 'Vull vendre en línia (e-commerce)', 'Vull unificar la meva comunicació digital', 'Necessito domini, hosting o correu professional', 'Vull deixar de dependre de plataformes externes']
-    },
-    'altres': {
-      context: 'Si no saps ben bé on encaixes o simplement tens una pregunta, explica\'ns. Ho llegim tot i responem amb honestedat.',
-      step2title: 'Explica\'ns el que necessites',
-      placeholder: 'Explica\'ns la teva situació o la teva pregunta. Sense format, sense pressa.',
-      checks: []
-    }
-  } : {
-    'artista-music': {
-      context: 'We\'ve worked with musicians and performing artists for years. Some examples: <strong>Bratia</strong>, <strong>Barcelona Bib Blues Band</strong>, <strong>BGKO</strong>, <strong>Ivan Kovačević</strong>. We know what they need — and what they don\'t.',
-      step2title: 'Tell us about your musical or artistic project',
-      placeholder: 'What kind of project do you have? Do you have a website now? What\'s the main problem you want to solve?',
-      checks: ['I need a new or redesigned website', 'I want to manage gigs and concerts', 'I want to integrate discography and streaming', 'I need a press kit or technical sections', 'I want a newsletter for my fans']
-    },
-    'entitat-collectiu': {
-      context: 'We\'ve worked with <strong>FAVB</strong>, <strong>Nau Bostik</strong>, <strong>Ateneu Popular 9 Barris</strong>, <strong>9 Barris Acull</strong> and many other collectives. We understand how they work from the inside.',
-      step2title: 'Tell us how your collective manages its digital presence',
-      placeholder: 'How many of you are there? How do you manage communication and the website now? What\'s the main problem you want to solve?',
-      checks: ['The website is hard to manage', 'We rely too much on Google tools', 'We want more digital sovereignty', 'We need member or associate management', 'We want to improve internal communication']
-    },
-    'negoci': {
-      context: 'We\'ve worked with businesses like <strong>Machiroku</strong>, <strong>Hotel Peninsular</strong>, <strong>Marhaba Viatges</strong> and <strong>Family Art Tattoo</strong>. Each with their own needs — no templates.',
-      step2title: 'Tell us about your business and what you need',
-      placeholder: 'What do you do? Do you have a website now? Do you want to sell online? What\'s your main digital obstacle?',
-      checks: ['I need a new or redesigned website', 'I want to sell online (e-commerce)', 'I want to unify my digital communication', 'I need a domain, hosting or professional email', 'I want to stop depending on external platforms']
-    },
-    'altres': {
-      context: 'If you\'re not sure where you fit or just have a question, tell us. We read everything and reply honestly.',
-      step2title: 'Tell us what you need',
-      placeholder: 'Tell us your situation or your question. No format required, no rush.',
-      checks: []
-    }
-  };
+  // Testimoni signat: sense ell, enviar.php descarta l'enviament.
+  fetch(form.getAttribute('action').replace(/enviar\.php(?=($|[?#]))/, 'token.php') + '?_=' + Date.now(), { headers: { Accept: 'application/json' }, cache: 'no-store', credentials: 'same-origin' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) { if (d && d.t) { $('form_ts').value = String(d.t); $('form_sig').value = String(d.s || ''); } })
+    .catch(function () {});
 
-  const form      = document.getElementById('contacte-form');
-  const step1     = document.getElementById('step-1');
-  const step2     = document.getElementById('step-2');
-  const stepDone  = document.getElementById('step-done');
-  const btnSeg    = document.getElementById('btn-seguent');
-  const btnEnr    = document.getElementById('btn-enrere');
-  const ctxEl     = document.getElementById('tipus-context');
-  const s2title   = document.getElementById('step2-title');
-  const textarea  = document.getElementById('missatge');
-  const checksGrp = document.getElementById('checks-group');
-  const checksList= document.getElementById('checks-list');
-  const radios    = form.querySelectorAll('input[type="radio"]');
-  const tipusFieldset = document.getElementById('tipus-fieldset');
-  const nom       = document.getElementById('nom');
-  const email     = document.getElementById('email');
-  const rgpd      = document.getElementById('rgpd');
-  const formStatus= document.getElementById('form-status');
+  function error(camp, id, text) { var e = $(id); if (e) e.textContent = text || ''; if (camp) camp.setAttribute('aria-invalid', text ? 'true' : 'false'); }
+  function tipus() { if (auditoria) return 'auditoria'; var r = radios.filter(function (x) { return x.checked; })[0]; return r ? r.value : ''; }
 
-  // Testimoni anti-spam: el servidor firma un timestamp i el JS el desa als
-  // camps ocults. Sense aquest testimoni, enviar.php descarta l'enviament.
-  (function carregaTestimoni() {
-    const ts  = document.getElementById('form_ts');
-    const sig = document.getElementById('form_sig');
-    if (!ts || !sig || !form) return;
-    const action = form.getAttribute('action') || '/formulari/enviar.php';
-    const tokenURL = action.replace(/enviar\.php(?=($|[?#]))/, 'token.php');
-    fetch(tokenURL + '?_=' + Date.now(), {
-      headers: { 'Accept': 'application/json' },
-      cache: 'no-store',
-      credentials: 'same-origin'
-    })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) {
-        if (d && d.t) { ts.value = String(d.t); sig.value = String(d.s || ''); }
-      })
-      .catch(function () {});
-  })();
-
-  let selectedTipus = null;
-
-  function setError(field, errorId, message) {
-    const el = document.getElementById(errorId);
-    if (el) el.textContent = message || '';
-    if (field) field.setAttribute('aria-invalid', message ? 'true' : 'false');
-  }
-
-  function clearError(field, errorId) {
-    setError(field, errorId, '');
-  }
-
-  radios.forEach(r => {
-    r.addEventListener('change', () => {
-      form.querySelectorAll('.opcio').forEach(o => o.classList.remove('selected'));
-      r.closest('.opcio').classList.add('selected');
-      selectedTipus = r.value;
-      btnSeg.disabled = false;
-      clearError(tipusFieldset, 'tipus-error');
-      const cfg = CONFIG[r.value];
-      ctxEl.innerHTML = '<div class="tipus-hint">' + cfg.context + '</div>';
+  function ajuda() {
+    var g = T.guia[tipus()] || T.guia.nose, idees = $('idees');
+    $('pista').textContent = g[0]; idees.textContent = '';
+    g[1].forEach(function (text) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'nc-chip'; b.textContent = text;
+      b.addEventListener('click', function () { if (textarea.value.indexOf(text) < 0) textarea.value = (textarea.value ? textarea.value.replace(/\s+$/, '') + '\n' : '') + text + '. '; textarea.focus(); error(textarea, 'missatge-error'); });
+      idees.appendChild(b);
     });
-  });
-
-  btnSeg.addEventListener('click', () => {
-    if (!selectedTipus) {
-      setError(tipusFieldset, 'tipus-error', MSG.tipus);
-      const firstRadio = form.querySelector('input[name="tipus"]');
-      if (firstRadio) firstRadio.focus();
-      return;
-    }
-    clearError(tipusFieldset, 'tipus-error');
-    const cfg = CONFIG[selectedTipus];
-    s2title.textContent = cfg.step2title;
-    textarea.placeholder = cfg.placeholder;
-    checksList.innerHTML = '';
-    if (cfg.checks.length) {
-      cfg.checks.forEach((c, i) => {
-        checksList.innerHTML += '<label class="mini-check"><input type="checkbox" name="interes[]" value="' + c + '"><span>' + c + '</span></label>';
-      });
-    }
-    checksGrp.classList.toggle('hidden', cfg.checks.length === 0);
-    step1.classList.remove('active');
-    step2.classList.add('active');
-    s2title.focus();
-  });
-
-  btnEnr.addEventListener('click', () => {
-    step2.classList.remove('active');
-    step1.classList.add('active');
-    btnSeg.focus();
-  });
-
-  function validEmail(value) {
-    if (!value) return false;
-    if (email && email.validity) return email.validity.valid;
-    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+  }
+  function ves(pas, focus) {
+    [1, 2, 3].forEach(function (n) { $('step-' + n).classList.toggle('active', n === pas); });
+    [].forEach.call(form.querySelectorAll('.nc-progres li'), function (li, i) { li.classList.toggle('fet', i < pas); });
+    if (pas === 2) ajuda();
+    if (focus) $('step' + pas + '-title').focus();
+  }
+  function valid2() {
+    var ok = true;
+    if (auditoria && !web.value.trim()) { error(web, 'web_auditar-error', T.web); web.focus(); ok = false; } else error(web, 'web_auditar-error');
+    if (!textarea.value.trim()) { error(textarea, 'missatge-error', T.missatge); if (ok) textarea.focus(); ok = false; } else error(textarea, 'missatge-error');
+    return ok;
+  }
+  function valid3() {
+    var malament = [];
+    [[nom, 'nom-error', T.nom, !!nom.value.trim()], [email, 'email-error', T.email, /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(email.value.trim())], [rgpd, 'rgpd-error', T.rgpd, rgpd.checked]]
+      .forEach(function (c) { error(c[0], c[1], c[3] ? '' : c[2]); if (!c[3]) malament.push(c[0]); });
+    rgpd.closest('.form-check').classList.toggle('error', !rgpd.checked);
+    if (malament.length) malament[0].focus();
+    return !malament.length;
   }
 
-  function validate() {
-    let firstInvalid = null;
+  radios.forEach(function (r) { r.addEventListener('change', function () { seguent.disabled = false; error(null, 'tipus-error'); }); });
+  seguent.addEventListener('click', function () { if (!tipus()) return error(null, 'tipus-error', T.tipus); ves(2, true); });
+  $('btn-seguent-2').addEventListener('click', function () { if (valid2()) ves(3, true); });
+  [].forEach.call(form.querySelectorAll('.btn-enrere'), function (b) { b.addEventListener('click', function () { ves(Number(b.dataset.pas), true); }); });
+  [nom, email, textarea, web].forEach(function (c) { c.addEventListener('input', function () { error(c, c.id + '-error'); }); });
+  rgpd.addEventListener('change', function () { error(rgpd, 'rgpd-error'); });
 
-    if (!selectedTipus) {
-      setError(tipusFieldset, 'tipus-error', MSG.tipus);
-      firstInvalid = firstInvalid || form.querySelector('input[name="tipus"]');
-    } else {
-      clearError(tipusFieldset, 'tipus-error');
-    }
-
-    if (!nom.value.trim()) {
-      setError(nom, 'nom-error', MSG.nom);
-      firstInvalid = firstInvalid || nom;
-    } else {
-      clearError(nom, 'nom-error');
-    }
-
-    if (!validEmail(email.value.trim())) {
-      setError(email, 'email-error', MSG.email);
-      firstInvalid = firstInvalid || email;
-    } else {
-      clearError(email, 'email-error');
-    }
-
-    if (!textarea.value.trim()) {
-      setError(textarea, 'missatge-error', MSG.missatge);
-      firstInvalid = firstInvalid || textarea;
-    } else {
-      clearError(textarea, 'missatge-error');
-    }
-
-    if (!rgpd.checked) {
-      setError(rgpd, 'rgpd-error', MSG.rgpd);
-      rgpd.closest('.form-check').classList.add('error');
-      firstInvalid = firstInvalid || rgpd;
-    } else {
-      clearError(rgpd, 'rgpd-error');
-      rgpd.closest('.form-check').classList.remove('error');
-    }
-
-    if (firstInvalid) {
-      firstInvalid.focus();
-      return false;
-    }
-    return true;
-  }
-
-  [nom, email, textarea].forEach(function (input) {
-    input.addEventListener('input', function () {
-      clearError(input, input.id + '-error');
-    });
-  });
-
-  rgpd.addEventListener('change', function () {
-    clearError(rgpd, 'rgpd-error');
-  });
-
-  form.addEventListener('submit', function(e) {
+  form.addEventListener('submit', function (e) {
     e.preventDefault();
-    formStatus.textContent = '';
-    if (!validate()) return;
-    const data = new FormData(form);
-    fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
-      .then(r => {
-        if (r.ok) {
-          step2.classList.remove('active');
-          stepDone.classList.add('active');
-          if (window.goatcounter && typeof window.goatcounter.count === 'function') {
-            window.goatcounter.count({ path: '/formulari-enviat', title: 'Formulari enviat', event: true });
-          }
-        }
-        else { formStatus.textContent = MSG.send; }
+    $('form-status').textContent = '';
+    // La tecla Retorn en un pas anterior no envia: avança.
+    if (!auditoria && $('step-1').classList.contains('active')) return seguent.click();
+    if (!auditoria && $('step-2').classList.contains('active')) return $('btn-seguent-2').click();
+    if (!valid2() || !valid3()) return;
+    var boto = form.querySelector('.btn-enviar'); boto.disabled = true;
+    function falla() { boto.disabled = false; $('form-status').textContent = T.send; }
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) return falla();
+        [1, 2, 3].forEach(function (n) { $('step-' + n).classList.remove('active'); });
+        $('step-done').classList.add('active');
+        if (window.goatcounter && typeof window.goatcounter.count === 'function') window.goatcounter.count({ path: '/formulari-enviat', title: 'Formulari enviat', event: true });
       })
-      .catch(() => { formStatus.textContent = MSG.send; });
+      .catch(falla);
   });
+
+  // La família pot arribar triada des d'una pàgina: /contacte/?porta=wordpress
+  var porta = new URLSearchParams(location.search).get('porta');
+  radios.forEach(function (r) { if (r.value === porta) { r.checked = true; seguent.disabled = false; } });
+
+  // Qui ve del test demana l'auditoria: sense triar res, amb el repte i les dades a la mateixa pantalla.
+  if (location.hash === '#auditoria') {
+    auditoria = true;
+    radios.forEach(function (r) { r.required = false; r.checked = false; });
+    var oculta = document.createElement('input'); oculta.type = 'hidden'; oculta.name = 'tipus'; oculta.value = 'auditoria'; form.appendChild(oculta);
+    var tast = {};
+    try { tast = JSON.parse(sessionStorage.getItem('tast') || '{}') || {}; } catch (e) {}
+    web.value = tast.url || web.value;
+    textarea.value = T.auditMsg + (tast.nota !== undefined ? T.nota + tast.nota + '/100.' : '');
+    $('web-group').classList.remove('hidden'); $('checks-group').classList.remove('hidden');
+    T.audit.forEach(function (c, i) {
+      var l = document.createElement('label'); l.className = 'mini-check';
+      var x = document.createElement('input'); x.type = 'checkbox'; x.name = 'interes[]'; x.value = c; x.checked = i === 0;
+      var s = document.createElement('span'); s.textContent = c; l.append(x, s); $('checks-list').appendChild(l);
+    });
+    $('step-1').classList.remove('active'); $('step-2').classList.add('active'); $('step-3').classList.add('active');
+    $('accions-2').hidden = true; form.querySelector('#step-3 .btn-enrere').hidden = true;
+    form.querySelector('.nc-progres').hidden = true;
+    $('step2-title').textContent = T.auditTitle; $('step3-title').textContent = isCA ? 'Qui sou?' : 'Who are you?';
+    ajuda();
+  }
 })();

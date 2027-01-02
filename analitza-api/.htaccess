@@ -1,0 +1,5 @@
+# Envia les peticions al servei d'anàlisi, que només escolta dins del servidor.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(.*)$ http://127.0.0.1:8310/$1 [P,QSA,L]
+</IfModule>

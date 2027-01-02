@@ -108,9 +108,11 @@ document.querySelectorAll('.pg-btn').forEach(btn => {
     updatePagesPeriodUI(globalData);
     renderSections(globalData);
     renderPages(globalData);
+    renderProjects(globalData);
     renderPaginesInsight(globalData);
     animateWidths(document.getElementById('sections-wrap'));
     animateWidths(document.getElementById('pages-wrap'));
+    animateWidths(document.getElementById('projects-wrap'));
   });
 });
 
@@ -158,8 +160,8 @@ document.getElementById('btn-refresh').addEventListener('click', async () => {
     await loadCache();
   } catch (e) {
     setBanner('error',
-      'Error actualitzant les dades: ' + esc(e.message) +
-      '. Comprova que el servidor té PHP i permisos d\'escriptura a /admin/.'
+      'No s\'han pogut llegir dades noves: ' + esc(e.message) +
+      '. Si parla de connexió, sol ser GoatCounter; torneu-ho a provar més tard.'
     );
   } finally {
     btnLabel.textContent = 'actualitzar';
@@ -187,10 +189,18 @@ function _renderAllBase(data) {
   setText('kpi-7d',    fmt(set7));
   setText('kpi-30d',   fmt(mes30));
   setText('kpi-total', fmt(total));
-  setText('sub-total', p.start && p.end ? fmtPeriod(p.start, p.end) : '');
 
-  const daysWithData = hbd.filter(d => d.count > 0).length;
-  setText('kpi-pps', daysWithData > 0 ? (total / daysWithData).toFixed(1) : '—');
+  // Mitjana per dia = total / dies naturals del tram amb dades (del primer dia
+  // amb visites fins avui). Dividir pels dies que tenen alguna visita, com es
+  // feia abans, n'infla el resultat.
+  const first = hbd.find(d => d.count > 0);
+  const days  = first ? Math.round((new Date(today + 'T12:00:00') - new Date(first.date + 'T12:00:00')) / 86400000) + 1 : 0;
+  setText('kpi-pps', days > 0 ? (total / days).toFixed(1) : '—');
+  setText('sub-pps', days > 0
+    ? 'des del ' + fmtDateLong(first.date) + ' (' + fmt(days) + ' dies)'
+    : 'sense dades');
+  setText('sub-total', first ? 'del ' + fmtDateLong(first.date) + ' al ' + fmtDateLong(today)
+                             : (p.start && p.end ? fmtPeriod(p.start, p.end) : ''));
   setText('kpi-consultes', fmt(data.consultes || 0));
 
   setTopbarGen(data.generated);
@@ -475,16 +485,40 @@ function renderPages(data) {
 }
 
 function renderProjects(data) {
-  const hits = data.hits || [];
-  const grouped = {};
-  hits.forEach(h => {
-    if (!h.path || !h.path.includes('/projectes/') || h.path.endsWith('/projectes/')) return;
-    const name = h.path.replace(/\/(ca|en)\/projectes\//, '').replace(/\/$/, '') || h.path;
-    grouped[name] = (grouped[name] || 0) + h.count;
-  });
-  const items = Object.entries(grouped)
-    .map(([name, count]) => ({ name, count }))
-    .sort((a, b) => b.count - a.count);
+  const range = pagesPeriodRange(pagesPeriod);
+  let items;
+
+  if (Array.isArray(data.projects) && data.projects.length) {
+    // Totes les fitxes de projecte del web: les que tenen visites i les que encara
+    // no en tenen (projectes nous, que no arriben al top 100 de GoatCounter).
+    items = data.projects.map(p => {
+      let count = p.count || 0;
+      if (pagesPeriod !== 'all' && p.daily) {
+        count = 0;
+        Object.entries(p.daily).forEach(([date, c]) => {
+          if (!range.from || (date >= range.from && date <= range.to)) count += (c || 0);
+        });
+      }
+      const nou = String(p.lastmod || '').slice(0, 10);
+      return { name: p.slug, count: count, lastmod: nou, last: p.last || '' };
+    });
+  } else {
+    // Cache antic (sense 'projects'): només les pàgines que retorna /stats/hits
+    const grouped = {};
+    (data.hits || []).forEach(h => {
+      if (!h.path) return;
+      const m = String(h.path).match(/\/(ca|en)\/projectes\/([a-z0-9-]+)\/?$/);
+      if (!m) return;
+      grouped[m[2]] = (grouped[m[2]] || 0) + h.count;
+    });
+    items = Object.entries(grouped).map(([name, count]) => ({ name, count, lastmod: '' }));
+  }
+
+  items.sort((a, b) =>
+    (b.count - a.count) ||
+    String(b.lastmod).localeCompare(String(a.lastmod)) ||
+    String(a.name).localeCompare(String(b.name)));
+
   renderBars('projects-wrap', items, 'name');
 }
 
@@ -754,6 +788,11 @@ function fmtDateShort(str) {
   const d = new Date(str + 'T12:00:00');
   return d.toLocaleDateString('ca-ES', { day: 'numeric', month: 'short' });
 }
+function fmtDateLong(str) {
+  if (!str) return '';
+  const d = new Date(str + 'T12:00:00');
+  return d.toLocaleDateString('ca-ES', { day: 'numeric', month: 'short', year: 'numeric' });
+}
 function fmtMonth(ym) {
   const [y, m] = ym.split('-');
   return new Date(+y, +m - 1, 1).toLocaleDateString('ca-ES', { month: 'short', year: '2-digit' });
@@ -784,11 +823,11 @@ function renderTemporalInsight(data) {
   const today = isoToday();
 
   // Tendència: últimes 2 setmanes vs les 2 anteriors
-  const s14 = sumDays(hbd, daysAgo(14), today);
+  const s14 = sumDays(hbd, daysAgo(14), daysAgo(1)); // 14 dies sencers, sense avui
   const s28  = sumDays(hbd, daysAgo(28), daysAgo(15));
   if (s28 > 0) {
     const delta = Math.round((s14 - s28) / s28 * 100);
-    if (delta > 10)       lines.push(`Les visites han <em>crescut un ${delta}%</em> en les últimes 2 setmanes respecte a les anteriors.`);
+    if (delta > 10)       lines.push(`Les visites han <em>crescut un ${delta}%</em> en les últimes 2 setmanes respecte a les 2 anteriors.`);
     else if (delta < -10) lines.push(`Les visites han <em>baixat un ${Math.abs(delta)}%</em> en les últimes 2 setmanes respecte a les anteriors.`);
     else                  lines.push(`El trànsit s'ha mantingut estable (±${Math.abs(delta)}%) en les últimes 4 setmanes.`);
   }
@@ -796,7 +835,7 @@ function renderTemporalInsight(data) {
   // Pic de visites
   const max = hbd.reduce((a, b) => a.count > b.count ? a : b, { count: 0 });
   if (max.count > 0) {
-    lines.push(`El pic va ser <em>${fmtDateShort(max.date)}</em> amb <em>${fmt(max.count)} visites</em>.`);
+    lines.push(`El dia amb més visites de tot el període va ser el <em>${fmtDateShort(max.date)}</em>: <em>${fmt(max.count)}</em>.`);
   }
 
   // Dia de la setmana més actiu
@@ -807,8 +846,9 @@ function renderTemporalInsight(data) {
   if (byDow[maxDow] > 0) lines.push(`El <em>${dowNames[maxDow]}</em> és el dia amb més trànsit habitualment.`);
 
   // Dies sense visites
-  const daysNoVisit = hbd.filter(d => d.count === 0).length;
-  if (daysNoVisit > 0) lines.push(`${daysNoVisit} dies sense cap visita registrada — normal en un lloc en creixement.`);
+  const closed = hbd.filter(d => d.date < today);
+  const daysNoVisit = closed.filter(d => d.count === 0).length;
+  if (daysNoVisit > 0) lines.push(`De tot el període (${closed.length} dies), ${daysNoVisit} no tenen cap visita registrada.`);
 
   ins.style.display = lines.length ? 'block' : 'none';
   body.innerHTML = lines.map(l => `<div>— ${l}</div>`).join('');
@@ -849,12 +889,27 @@ function renderPaginesInsight(data) {
   const contacteHits = hits.filter(h => h.path && h.path.includes('/contacte')).reduce((s, h) => s + h.count, 0);
   if (contacteHits > 0) lines.push(`<em>${fmt(contacteHits)} visites</em> al formulari de contacte.`);
 
-  // Projecte amb més interès
-  const projectHits = hits.filter(h => h.path && h.path.includes('/projectes/') && !h.path.endsWith('/projectes/'));
-  if (projectHits.length) {
-    const top = projectHits.reduce((a, b) => a.count > b.count ? a : b);
-    const name = top.path.replace(/\/(ca|en)\/projectes\//, '').replace(/\/$/, '');
-    lines.push(`El projecte amb més interès és <em>${esc(name)}</em> (${fmt(top.count)} visites).`);
+  // Projecte amb més interès (de la llista completa, si el cache la porta)
+  let projectList = [];
+  if (Array.isArray(data.projects) && data.projects.length) {
+    projectList = data.projects.map(p => ({ name: p.slug, count: p.count || 0, lastmod: p.lastmod || '' }));
+  } else {
+    projectList = hits
+      .map(h => ({ m: String(h.path || '').match(/\/(ca|en)\/projectes\/([a-z0-9-]+)\/?$/), count: h.count }))
+      .filter(x => x.m)
+      .map(x => ({ name: x.m[2], count: x.count, lastmod: '' }));
+  }
+  if (projectList.length) {
+    const top = projectList.reduce((a, b) => a.count >= b.count ? a : b);
+    if (top.count > 0) {
+      lines.push(`El projecte amb més interès és <em>${esc(top.name)}</em> (${fmt(top.count)} visites).`);
+    }
+    const sense = projectList.filter(p => (p.count || 0) === 0);
+    if (sense.length) {
+      const recents = sense.slice().sort((a, b) => String(b.lastmod).localeCompare(String(a.lastmod))).slice(0, 3);
+      lines.push(`${fmt(sense.length)} projectes encara no han tingut cap visita` +
+        (recents.length ? ` — els més recents: ${recents.map(p => '<em>' + esc(p.name) + '</em>').join(', ')}.` : '.'));
+    }
   }
 
   // Refs: cercadors vs social vs directe

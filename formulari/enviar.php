@@ -109,10 +109,45 @@ $email = str_replace(array("\r", "\n"), '', $email);
 $nom   = str_replace(array("\r", "\n"), ' ', $nom);
 
 // El tipus ha de ser un dels valors del formulari
-$tipus_valids = array('artista-music', 'entitat-collectiu', 'negoci', 'altres');
+$tipus_valids = array('presencia', 'web', 'programari', 'wordpress', 'nose', 'artista-music', 'entitat-collectiu', 'negoci', 'altres', 'auditoria');
 if (!in_array($tipus, $tipus_valids, true)) $tipus = '';
 
-if ($nom === '' || $missatge === '' || !$rgpd || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+// Comanda d'Envelat: els mateixos filtres que el contacte, amb els camps de la factura.
+// El preu el decideix el servidor; del navegador només arriba quin pla s'ha triat.
+$comanda = array();
+if ((isset($_POST['comanda']) ? $_POST['comanda'] : '') === 'envelat') {
+    $camp = function($k) { return trim(str_replace(array("\r", "\n", "\t"), ' ', (string)(isset($_POST[$k]) && is_string($_POST[$k]) ? $_POST[$k] : ''))); };
+    $plans = array('petita' => array('Entitat petita sense ànim de lucre', 90), 'general' => array('Resta d\'entitats', 180));
+    $pla = $camp('pla');
+    $domini = strtolower(preg_replace('#^https?://|^www\.|/.*$#i', '', $camp('domini')));
+    $dev = strtolower(preg_replace('#^https?://|^www\.|/.*$#i', '', $camp('domini_dev')));
+    $esDomini = '/\A([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}\z/';
+    if (!isset($plans[$pla]) || $camp('entitat') === '' || $camp('nif') === '' || $camp('adreca') === ''
+        || !preg_match($esDomini, $domini) || ($dev !== '' && !preg_match($esDomini, $dev))
+        || strlen($camp('entitat') . $camp('nif') . $camp('adreca')) > 600) {
+        out(422, array('error' => 'Falten dades o no son valides'));
+    }
+    $posada = !empty($_POST['posada']);
+    $comanda = array(
+        'Entitat' => $camp('entitat'),
+        'NIF' => $camp('nif'),
+        'Adreça' => $camp('adreca'),
+        'Llicència' => $plans[$pla][0] . ': ' . $plans[$pla][1] . ' € + IVA l\'any',
+        'Posada en marxa' => $posada ? '250 € + IVA' : 'No',
+        'Total del primer any' => ($plans[$pla][1] + ($posada ? 250 : 0)) . ' € + IVA',
+        'Domini' => $domini,
+        'Domini de proves' => $dev !== '' ? $dev : '-',
+        // Queda als dos correus quina versió s'ha acceptat.
+        'Condicions acceptades' => 'versió 29/12/2026, https://linuxbcn.com/' . ($lang === 'en' ? 'en' : 'ca') . '/condicions-envelat/',
+    );
+    $tipus = '';
+    $interes = array();
+    if ($missatge === '') $missatge = '-';
+}
+
+if ($nom === '' || $missatge === '' || !$rgpd || !filter_var($email, FILTER_VALIDATE_EMAIL)
+    // Només caràcters corrents a l'adreça.
+    || !preg_match('/\A[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\z/', $email)) {
     out(422, array('error' => 'Falten dades o no son valides'));
 }
 if (strlen($nom) > 200 || strlen($email) > 200 || strlen($missatge) > 5000) {
@@ -139,6 +174,10 @@ foreach ($interes as $i) {
     if ($i !== '' && strlen($i) <= 200) $interes_net[] = $i;
 }
 
+// Adreça del web que es vol auditar (formulari d'auditoria)
+$web_auditar = trim(str_replace(array("\r", "\n", "\t"), ' ', (string)(isset($_POST['web_auditar']) && is_string($_POST['web_auditar']) ? $_POST['web_auditar'] : '')));
+if (strlen($web_auditar) > 200) $web_auditar = '';
+
 $esc = function($v) { return htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8'); };
 
 $fila = function($label, $valor) use ($esc) {
@@ -151,34 +190,53 @@ $fila = function($label, $valor) use ($esc) {
 $rows  = $fila($lang === 'en' ? 'Name' : 'Nom', $nom);
 $rows .= $fila($lang === 'en' ? 'Email' : 'Correu', $email);
 if ($tipus !== '') $rows .= $fila($lang === 'en' ? 'Type' : 'Tipus', $tipus);
+if ($web_auditar !== '') $rows .= $fila($lang === 'en' ? 'Website' : 'Web', $web_auditar);
+// Camps opcionals del formulari guiat
+$extra = array();
+foreach (array('ara' => ($lang === 'en' ? 'Uses now' : 'Fa servir ara'), 'termini' => ($lang === 'en' ? 'Deadline' : 'Termini')) as $k => $etiqueta) {
+    $v = trim(str_replace(array("\r", "\n", "\t"), ' ', (string)(isset($_POST[$k]) && is_string($_POST[$k]) ? $_POST[$k] : '')));
+    if ($v !== '' && strlen($v) <= 400) { $extra[$etiqueta] = $v; $rows .= $fila($etiqueta, $v); }
+}
 if ($interes_net) $rows .= $fila($lang === 'en' ? 'Interests' : 'Interessos', implode(', ', $interes_net));
+
+foreach ($comanda as $k => $v) $rows .= $fila($k, $v);
+$comandaText = '';
+foreach ($comanda as $k => $v) $comandaText .= "$k: $v\n";
 
 $priv = $lang === 'en' ? 'https://linuxbcn.com/en/privacitat/' : 'https://linuxbcn.com/ca/privacitat/';
 $legalText = $lang === 'en'
     ? 'LinuxBCN · hola@linuxbcn.com · Barcelona<br>This email confirms your enquiry through linuxbcn.com. We use your data only to reply to you. See the <a href="' . $priv . '" style="color:#ad5209;">privacy policy</a>.'
-    : 'LinuxBCN · hola@linuxbcn.com · Barcelona<br>Aquest correu &eacute;s la confirmaci&oacute; de la teva consulta a linuxbcn.com. Fem servir les teves dades nom&eacute;s per respondre&#39;t. Consulta la <a href="' . $priv . '" style="color:#ad5209;">pol&iacute;tica de privacitat</a>.';
+    : 'LinuxBCN · hola@linuxbcn.com · Barcelona<br>Aquest correu &eacute;s la confirmaci&oacute; de la vostra consulta a linuxbcn.com. Fem servir les vostres dades nom&eacute;s per respondre-us. Consulteu la <a href="' . $priv . '" style="color:#ad5209;">pol&iacute;tica de privacitat</a>.';
 $legal = '<p style="color:#6f6f6a;font-size:11px;line-height:1.6;margin:0;">' . $legalText . '</p>';
 
 $msgEsc = $esc($missatge);
 
 // Notificacio interna
-$titleUs = $lang === 'en' ? 'New enquiry from the website' : 'Nova consulta des del web';
+$titleUs = $comanda ? 'Comanda d\'Envelat Memòries' : ($lang === 'en' ? 'New enquiry from the website' : 'Nova consulta des del web');
 $htmlUs = email_frame($lang, $titleUs, '', $rows, $msgEsc, $legal);
-$textUs = ($lang === 'en' ? "New enquiry from the website" : "Nova consulta des del web") . "\n\n"
+$textUs = $titleUs . "\n\n" . $comandaText
     . "Nom: $nom\nCorreu: $email\n"
     . ($tipus !== '' ? "Tipus: $tipus\n" : '')
+    . ($web_auditar !== '' ? "Web: $web_auditar\n" : '')
+    . implode('', array_map(function ($k, $v) { return "$k: $v\n"; }, array_keys($extra), $extra))
     . ($interes_net ? "Interessos: " . implode(', ', $interes_net) . "\n" : '')
     . "\nMissatge:\n$missatge\n";
 send_mail('hola@linuxbcn.com', $titleUs . ' - LinuxBCN', $nom, $email, $htmlUs, $textUs);
 
 // Confirmacio al visitant (nomes si el POST ve del nostre web)
 if ($ref === 'linuxbcn.com' || $ref === 'www.linuxbcn.com') {
-    $titleYou = $lang === 'en' ? 'We have received your enquiry' : 'Hem rebut la teva consulta';
+    $titleYou = $lang === 'en' ? 'We have received your enquiry' : 'Hem rebut la vostra consulta';
     $introYou = $lang === 'en'
         ? 'Thank you for writing to us. We have received your enquiry and will reply by email, usually within 48 hours. Here is a copy of what you sent us:'
-        : 'Gràcies per escriure\'ns. Hem rebut la teva consulta i et respondrem per correu, normalment en menys de 48 hores. Aquí tens una còpia del que ens has enviat:';
+        : 'Gràcies per escriure\'ns. Hem rebut la vostra consulta i us respondrem per correu, normalment en menys de 48 hores. Aquí teniu una còpia del que ens heu enviat:';
+    if ($comanda) {
+        $titleYou = $lang === 'en' ? 'We have received your order' : 'Hem rebut la vostra comanda';
+        $introYou = $lang === 'en'
+            ? 'Thank you. We will email you the invoice; once the bank transfer arrives we will send the licence key and the plugin. Here is a copy of your order:'
+            : 'Gràcies. Us enviarem la factura per correu i, quan hàgim rebut la transferència, la clau de llicència i l\'extensió. Aquesta és la còpia de la comanda:';
+    }
     $htmlYou = email_frame($lang, $titleYou, $introYou, $rows, $msgEsc, $legal);
-    $textYou = ($lang === 'en' ? "Thank you for writing to us. We have received your enquiry and will reply by email, usually within 48 hours." : "Gracies per escriure'ns. Hem rebut la teva consulta i et respondrem per correu, normalment en menys de 48 hores.") . "\n\nMissatge:\n$missatge\n\nLinuxBCN - hola@linuxbcn.com";
+    $textYou = $comanda ? $introYou . "\n\n" . $comandaText . "\nLinuxBCN - hola@linuxbcn.com" : ($lang === 'en' ? "Thank you for writing to us. We have received your enquiry and will reply by email, usually within 48 hours." : "Gracies per escriure'ns. Hem rebut la vostra consulta i us respondrem per correu, normalment en menys de 48 hores.") . "\n\nMissatge:\n$missatge\n\nLinuxBCN - hola@linuxbcn.com";
     send_mail($email, $titleYou . ' - LinuxBCN', 'LinuxBCN', 'hola@linuxbcn.com', $htmlYou, $textYou);
 }
 

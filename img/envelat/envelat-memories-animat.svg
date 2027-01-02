@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="informes animat">
+
+  <style>
+    .env-memories-line{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+    .env-memories-soft{fill:currentColor;fill-opacity:.07;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .env-memories-accent{fill:none;stroke:#ff7a00;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+
+  <style>
+    .env-memories-bar1{transform-origin:41px 94px;animation:env-memories-rise 2.8s ease-in-out infinite}
+    .env-memories-bar2{transform-origin:59px 94px;animation:env-memories-rise 2.8s .2s ease-in-out infinite}
+    .env-memories-bar3{transform-origin:77px 94px;animation:env-memories-rise 2.8s .4s ease-in-out infinite}
+    .env-memories-bar4{transform-origin:95px 94px;animation:env-memories-rise 2.8s .6s ease-in-out infinite}
+    @keyframes env-memories-rise{0%,100%{transform:scaleY(.75)}50%{transform:scaleY(1)}}
+    .env-memories-trend{stroke-dasharray:100;stroke-dashoffset:100;animation:env-memories-draw 2.8s ease-in-out infinite}
+    @keyframes env-memories-draw{0%,10%{stroke-dashoffset:100}65%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
+</style>
+  <g>
+  <rect class="env-memories-line" x="24" y="18" width="80" height="94" rx="9"/>
+  <path class="env-memories-line env-memories-bar1" d="M41 94V82"/><path class="env-memories-line env-memories-bar2" d="M59 94V72"/><path class="env-memories-line env-memories-bar3" d="M77 94V64"/><path class="env-memories-line env-memories-bar4" d="M95 94V56"/>
+  <path class="env-memories-accent env-memories-trend" d="M38 66l18-13 17 4 21-21"/>
+  <path class="env-memories-accent" d="M84 36h10v10"/>
+</g>
+  <style>
+    svg:root{color:#111110}
+    @media (prefers-color-scheme:dark){svg:root{color:#fff}}
+    @media (prefers-reduced-motion:reduce){.env-memories-star,.env-memories-spark,.env-memories-check,.env-memories-event,.env-memories-trend,.env-memories-bar1,.env-memories-bar2,.env-memories-bar3,.env-memories-bar4{animation:none;stroke-dashoffset:0;opacity:1}}
+  </style>
+</svg>
