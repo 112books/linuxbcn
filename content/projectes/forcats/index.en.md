@@ -8,7 +8,7 @@ year: 2026
 date: 2026-12-27
 client: "own project"
 sector: "photography"
-description: "A darkroom notebook for film development and pushes: keep your tested combinations, work out stops pushed, note your results and develop with a timer and sounds. Free software, no server."
+description: "A darkroom notebook for development and pushes: save recipes, work out stops and develop with a timer. Free software, no server."
 lastmod: "2026-12-27"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]

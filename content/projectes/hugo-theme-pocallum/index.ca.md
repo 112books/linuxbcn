@@ -9,7 +9,7 @@ date: 2026-12-21
 client: "Pocallum / LinuxBCN"
 sector: "programari lliure"
 perfils: ["microempreses","mitjans-editorials"]
-description: "hugo-theme-pocallum: el tema Hugo del blog de Pocallum, publicat amb llicència MIT. Mosaic cronològic, taxonomies de càmeres i òptiques, cerca Pagefind, SEO complet, llms.txt i marca parametritzada."
+description: "El tema Hugo del blog de Pocallum, amb llicència MIT: mosaic cronològic, càmeres i òptiques, cerca estàtica i SEO complet."
 lastmod: "2026-12-21"
 draft: false
 serveis: ["cas-propi"]

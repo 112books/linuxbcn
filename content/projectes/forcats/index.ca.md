@@ -8,7 +8,7 @@ year: 2026
 date: 2026-12-27
 client: "projecte propi"
 sector: "fotografia"
-description: "Quadern de revelats i forçats de negatiu per a la cambra fosca: deseu les vostres combinacions provades, calculeu els passos forçats, apunteu els resultats i reveleu amb cronòmetre i sons. Programari lliure, sense servidor."
+description: "Quadern de revelats i forçats per a la cambra fosca: deseu receptes, calculeu passos i reveleu amb cronòmetre. Lliure i sense servidor."
 lastmod: "2026-12-27"
 draft: false
 serveis: ["aplicacio-web", "cas-propi"]

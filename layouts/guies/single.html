@@ -15,7 +15,7 @@
     {{ with .Date }}<div class="meta">{{ .Format "2/1/2006" }}</div>{{ end }}
   </header>
 
-  {{ with .Params.description }}
+  {{ with .Description }}
     <section class="project-intro">
       <p>{{ . }}</p>
     </section>

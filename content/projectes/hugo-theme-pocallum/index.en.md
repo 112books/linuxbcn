@@ -9,7 +9,7 @@ date: 2026-12-21
 client: "Pocallum / LinuxBCN"
 sector: "open source"
 perfils: ["microempreses","mitjans-editorials"]
-description: "hugo-theme-pocallum: the Hugo theme behind the Pocallum blog, released under the MIT licence. Chronological mosaic, camera taxonomies, Pagefind search, full SEO, llms.txt and a parameterised brand."
+description: "The Hugo theme of the Pocallum blog, MIT licensed: chronological mosaic, camera and lens pages, static search and full SEO."
 lastmod: "2026-12-21"
 draft: false
 serveis: ["cas-propi"]

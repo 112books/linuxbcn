@@ -8,7 +8,7 @@ date: 2026-09-15
 client: "Pocallum / Joan Linux Martínez"
 sector: "fotografia"
 perfils: ["microempreses","mitjans-editorials"]
-description: "Blog.pocallum.cat: de Blogger a WordPress i, ara, a Hugo estàtic. 2.353 posts migrats amb paritat total d'URLs, sense base de dades ni dependències, amb el tema publicat en obert (MIT). LinuxBCN."
+description: "De Blogger a WordPress i ara a Hugo: 2.353 posts migrats amb les mateixes adreces, sense base de dades, i el tema publicat en obert."
 lastmod: "2026-12-21"
 draft: false
 serveis: ["migracio-wordpress"]

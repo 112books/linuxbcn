@@ -12,7 +12,7 @@
   <li class="lbcn-app">
     <a class="lbcn-app-nom" href="{{ .RelPermalink }}">{{ index (split .Title " — ") 0 }}</a>
     <span class="lbcn-app-info">
-      <span class="lbcn-app-desc">{{ with .Params.description }}{{ . | plainify }}{{ end }}</span>
+      <span class="lbcn-app-desc">{{ with .Description }}{{ . | plainify }}{{ end }}</span>
       <span class="lbcn-app-meta">{{ if in $s "macos-app" }}app d'escriptori · macOS{{ else }}aplicació web{{ end }}{{ with .Params.client }} · {{ . }}{{ end }}</span>
     </span>
   </li>

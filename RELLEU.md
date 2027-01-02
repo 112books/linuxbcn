@@ -1,7 +1,7 @@
 # RELLEU — on som i què toca ara
 
 > Fitxer curt de traspàs entre sessions i agents. **Màxim 120 línies.**
-> Última actualització: **2027-01-01**.
+> Última actualització: **2027-01-02**.
 >
 > **En acabar una sessió:** actualitza aquí l'estat i els pendents (esborra els que estiguin fets) i escriu el relat al final de [`HISTORIAL.md`](HISTORIAL.md).
 
@@ -15,14 +15,16 @@
 
 | Què | Estat |
 |---|---|
-| Producció | Desplegada el 2027-01-01 (test gratuït, fitxa de far, avís, formulari d’auditoria, privacitat i galetes) |
+| Producció | Desplegada el 2027-01-02: cara nova (tornar enrere: `HISTORIAL.md`) |
 | Staging | `gh-pages` del 2026-12-13: endarrerit respecte de producció |
-| Contingut | 41 fitxes de projecte, `/serveis/analitza/`, `/llicencies/` i 6 guies (CA + EN) |
+| Contingut | 42 fitxes de projecte, `/webs/`, `/programari/`, `/wordpress/`, `/el-que-pensem/` i 6 guies (CA + EN) |
 | Pla SEO | Fases 0–4 fetes. Fase 5: falta la revisió de Search Console |
 
 ## 3. Pendents
 
 ### Només Joan
+- **Cara nova:** revisar els textos en anglès nous; decidir si «LinuxBCN soc jo» (firma) es manté amb el discurs d’equip.
+- **Captures:** substituir logotips i cartells per captures homogènies als projectes.
 - **Test i far (01/01):** provar «Demana l'auditoria completa» amb un enviament real; revisió legal dels textos nous de privacitat i galetes.
 - **Test:** el motor és al servidor (`~/far-servei`), del repo privat `far`; vegeu el seu `RELLEU.md`.
 - **Instagram:** publicar l'anunci de les Guies de Barcelona (text i captures a Telegram).
@@ -79,7 +81,7 @@ print('blocs',n,'errors',len(bad)); [print(b) for b in bad[:10]]
 EOF
 ```
 
-Esperat (2026-12-23): `blocs 348 errors 0`.
+Esperat (2027-01-02): `blocs 394 errors 0`.
 
 - Pàgines noves: 200, sense `noindex`, parella hreflang i al sitemap.
 - Cap enllaç intern trencat ni `<a href>` buit.

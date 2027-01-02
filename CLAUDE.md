@@ -18,6 +18,7 @@
 ## 2. Arquitectura
 
 - **Hugo** amb tema 100 % propi, configuració TOML a `config/{_default,staging,production}/`. `[taxonomies]` buit expressament: `sector` i `serveis` són paràmetres.
+- **Cara nova (2027):** classes `nc-`; textos d’interfície a `data/{nova,pagines,blocs}/`, fitxes a `data/fitxes/` (cada projecte nou hi necessita entrada CA i EN) i famílies a `data/llistes.json`. To en «vosaltres».
 - **CSS:** només `assets/css/main.css` (Hugo Pipes). **JS:** fitxers propis a `static/js/`, sense llibreries externes (Chart.js self-hosted, només al panell).
 - **CMS:** cap al repo actualment (Decap era el pla inicial).
 - **Formulari:** `static/formulari/` (PHP propi, testimoni HMAC, rate limit, camps trampa). Descarta la brossa en silenci.

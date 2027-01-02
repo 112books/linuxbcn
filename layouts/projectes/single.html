@@ -82,7 +82,7 @@
   </details>
 
   {{ $lang := .Site.Language.Lang }}
-  {{ $slug := .Params.slug }}
+  {{ $slug := .Slug }}
   {{ with index hugo.Data.resolt $lang }}
     {{ with index . $slug }}
     <section class="project-resolt" aria-labelledby="resolt-title">
