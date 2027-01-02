@@ -3364,3 +3364,18 @@ body { font-weight: 400; }
 .content h3, .project-content h3 { font-family: var(--mono); font-weight: 500; font-size: 1rem; }
 .page-header .subtitle { font-family: var(--sans); font-weight: 400; color: var(--nc-dim); }
 main .nc-relat a { text-decoration: underline; text-decoration-color: var(--accent); }
+
+/* ── Pàgines de segon nivell: serveis, solucions, guies, legals, contacte, cerca ── */
+body:not(.nc-ample) main { max-width: 1120px; padding: clamp(36px, 7vw, 84px) clamp(22px, 6vw, 72px) 0; }
+body:not(.nc-ample) main > * { max-width: 780px; margin-inline: 0; }
+body:not(.nc-ample) main > article:has(.contacte-wrap), body:not(.nc-ample) main > .contacte-wrap { max-width: none; }
+main .nc-seccio { margin: 0 0 22px; }
+main .nc-seccio a { color: var(--nc-dim); text-decoration: none; }
+body:not(.nc-ample) main .page-header, body:not(.nc-ample) main .project-hero { text-align: left; margin-inline: 0; padding-inline: 0; }
+body:not(.nc-ample) main .page-header h1, body:not(.nc-ample) main .project-hero h1 { font-size: clamp(32px, 5vw, 60px); line-height: 1.18; max-width: 19ch; margin: 0 0 22px; color: var(--ink); }
+body:not(.nc-ample) main .page-header .subtitle, body:not(.nc-ample) main .project-hero .subtitle { font: 400 clamp(20px, 2.2vw, 25px)/1.5 var(--sans); color: var(--nc-dim); max-width: 38rem; text-wrap: balance; }
+body:not(.nc-ample) main .content, body:not(.nc-ample) main .project-content, body:not(.nc-ample) main .project-intro { margin-inline: 0; padding-inline: 0; }
+.nc-crida--peu { margin-top: 56px; }
+.nc-crida--peu p { color: var(--ink); }
+body:not(.nc-ample) main h2:not([class]) { font-family: var(--sans); font-weight: 400; letter-spacing: -.01em; border-bottom-color: var(--nc-line); }
+body:not(.nc-ample) main .contacte-wrap ~ * p, body:not(.nc-ample) main article .content p { font-size: max(1em, 16px); }

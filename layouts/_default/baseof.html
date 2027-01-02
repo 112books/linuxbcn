@@ -9,6 +9,8 @@
   <a class="skip-link" href="#main-content">{{ i18n "skip_to_content" }}</a>
   {{ partial "header.html" . }}
   <main id="main-content">
+    {{ $ampla := or .IsHome (in (slice "porta" "programari" "pensem" "comtreballem" "quisom") .Layout) (and (ne .Kind "page") (in (slice "projectes" "serveis") .Section)) }}
+    {{ if not $ampla }}{{ if and .IsPage (ne .Section "guies") (ne .Section "contacte") }}{{ with .CurrentSection }}{{ if not .IsHome }}<p class="nc-h2 nc-seccio"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></p>{{ end }}{{ end }}{{ end }}{{ end }}
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
