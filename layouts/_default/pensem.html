@@ -1,6 +1,7 @@
 {{ define "main" }}{{ $t := index hugo.Data.nova .Lang }}
 <section class="nc-w nc-cap"><h1>{{ .Title }}</h1></section>
 <div class="nc-w nc-peca">{{ partial "content.html" . }}</div>
+<div class="nc-w nc-firma">{{ partial "firma-autor.html" . }}</div>
 <section class="nc-w"><h2 class="nc-h2">{{ $t.guies }}</h2><ul class="nc-guies">{{ range where .Site.RegularPages "Section" "guies" }}<li><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b><span>{{ .Description }}</span></a></li>{{ end }}</ul></section>
 <section class="nc-w"><h2 class="nc-h2">{{ $t.conviccions }}</h2><div class="nc-conv">{{ partial "nc/conviccions.html" . }}</div></section>
 {{ partial "nc/crida.html" (dict "page" .) }}
