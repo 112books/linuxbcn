@@ -14,6 +14,8 @@ For us freedom comes first: being able to choose your tools, understand what the
 
 It is very comfortable to keep everything in the cloud of a large multinational, one of those that pay hardly any tax anywhere. But do you want to give up control of your data? Do you know what AI does there with your documents: quotes, suppliers, invoices?
 
+With everything in a corporation’s cloud, they hold the control and the power. You depend on them completely: if the Internet goes down, you cannot even look at your own files.
+
 At LinuxBCN we are not paranoid, but we prefer to keep control of our tools without giving anything up.
 
 When tools are free, the code is public. Someone has been able to check whether it does what it says, and whether it sends your data somewhere you have not authorised.

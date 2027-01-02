@@ -14,6 +14,8 @@ Per a nosaltres la llibertat és el primer: poder triar les eines, entendre què
 
 És molt còmode tenir-ho tot al núvol d’una gran multinacional, d’aquelles que gairebé no paguen impostos enlloc. Però voleu renunciar al control de les vostres dades? Sabeu què hi fa la IA, amb els vostres documents: pressupostos, proveïdors, factures?
 
+Amb tot al núvol d’una corporació, el control i el poder els tenen ells. Vosaltres en depeneu del tot: si cau Internet, no podeu ni consultar els vostres propis fitxers.
+
 A LinuxBCN no som paranoics, però preferim tenir el control de les nostres eines sense renunciar a res.
 
 Quan les eines són lliures, el codi és públic. Algú ha pogut revisar si fa el que diu que fa, i si envia les vostres dades on no heu autoritzat.
