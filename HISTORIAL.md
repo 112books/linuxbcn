@@ -2586,3 +2586,11 @@ servei de tercers ni galetes.
 - Portada: «100% programari lliure» substituït per «0 galetes de seguiment» (far és comercial).
 - Al servidor, `far servei` actualitzat: esborra anàlisis i comptadors passats 30 dies.
 - Textos sense revisió legal.
+
+## 2/1/2027 — Cara nova publicada
+
+Portada, capçalera, peu, fitxes unificades (`data/fitxes/`), pàgines `/webs/`, `/programari/`, `/wordpress/` i `/el-que-pensem/`, aprovades per en Joan. Estils amb prefix `nc-` al final de `main.css`; textos nous a `data/nova/`. Cap adreça anterior perduda (144 → 154).
+
+**Tornar enrere:** codi a l'etiqueta `abans-redisseny-2027-01-02`; còpia del servidor a `~/Backups/linuxbcn/2027-01-02_1010/www/` (pujar-la amb rsync sense `--delete`).
+
+**Pendent:** unificar el to en «vosaltres» als textos antics.
