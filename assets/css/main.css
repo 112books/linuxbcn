@@ -73,8 +73,8 @@
   --ink-head:    #262626;
   --ink2:        #555550;
   --ink3:        #6f6f6a;
-  --accent:      #d4600a;
-  --accent-text: #ad5209;
+  --accent:      #ff7a00;
+  --accent-text: #111110; /* el taronja viu no es llegeix com a lletra: el text va en tinta */
   --accent-faint:#fef0e6;
   --accent-faint-2: #fbe3d2;
   --border:      #ddddd8;
@@ -3439,3 +3439,14 @@ main .nc-peca h2 { font-family: var(--sans); font-weight: 400; letter-spacing: -
 .family-link { border-bottom: 1px solid var(--accent); }
 /* Text de les portes: a la mateixa columna que el títol */
 .nc-porta-text > * { margin-left: 0; }
+/* Botons i estats seleccionats: taronja viu amb lletra negra */
+.nc-boto, .nc-dalt, .btn-enviar, .btn-seguent, .filter-btn.active, .nc-filtres button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #111110; }
+.nc-boto:hover, .nc-dalt:hover, .btn-enviar:hover, .btn-seguent:not(:disabled):hover { background: #111110; border-color: #111110; color: #fff; opacity: 1; }
+.nc-boto.clar { background: none; border-color: var(--ink); }
+.nc-boto.clar:hover { background: var(--ink); border-color: var(--ink); color: var(--nc-bg); }
+.opcio.selected .opcio-inner { background: var(--accent); border-color: var(--accent); color: #111110; }
+.opcio.selected .opcio-inner * { color: #111110; }
+.nav-link::before { background: var(--accent); }
+.nav-link:hover { color: #111110; }
+.nc-signatura a b { color: var(--accent); }
+.check-label a, .contacte-note a, .contacte-mail { text-decoration-color: var(--accent); }
