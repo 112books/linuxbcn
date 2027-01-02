@@ -1,0 +1,7 @@
+{{ define "main" }}{{ $p := (index hugo.Data.pagines .Lang).qui }}
+<section class="nc-w nc-cap"><p class="nc-h2">{{ .Title }}</p><h1>{{ partial "nc/t.html" $p.h }}</h1></section>
+<div class="nc-w nc-relat">{{ partial "content.html" . }}</div>
+<section class="nc-w"><h2 class="nc-h2">{{ $p.guia }}</h2><div class="nc-tres">{{ range $p.guies }}<div class="nc-apareix"><b>{{ index . 0 }}</b><p>{{ partial "nc/t.html" (index . 1) }}</p></div>{{ end }}</div></section>
+{{ with .Params.trajectoria }}<section class="nc-w"><details class="nc-detall"><summary>{{ $p.tray }}</summary><div class="content">{{ . | $.Page.RenderString (dict "display" "block") }}</div></details></section>{{ end }}
+{{ partial "nc/crida.html" (dict "page" . "text" $p.crida) }}
+{{ end }}

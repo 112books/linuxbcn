@@ -1,45 +1,14 @@
-{{ define "main" }}
-
-<header class="page-header">
-  <h1>{{ .Title }}</h1>
-  {{ with .Params.subtitle }}
-    <p class="subtitle">{{ . }}</p>
-  {{ end }}
-  {{ with .Params.intro }}
-    <p class="page-intro">{{ . }}</p>
-  {{ end }}
-</header>
-
-<nav class="projects-filter" aria-label="{{ i18n "filter_by_service" | default "Filtra per servei" }}">
-  <button class="filter-btn active" data-filter="*">{{ i18n "filter_all" | default "Tots" }}</button>
-  <button class="filter-btn" data-filter="web-a-mida">{{ i18n "servei_web_a_mida" | default "Web nova i redisseny" }}</button>
-  <button class="filter-btn" data-filter="migracio-wordpress">{{ i18n "servei_migracio" | default "Migració a estàtic" }}</button>
-  <button class="filter-btn" data-filter="plataforma-editorial">{{ i18n "servei_editorial" | default "Plataforma editorial" }}</button>
-  <button class="filter-btn" data-filter="aplicacio-web">{{ i18n "servei_aplicacio" | default "Aplicació web" }}</button>
-  <button class="filter-btn" data-filter="tema-wordpress">{{ i18n "servei_tema" | default "Tema WordPress" }}</button>
-  <button class="filter-btn" data-filter="cas-propi">{{ i18n "servei_cas_propi" | default "Laboratori propi" }}</button>
-  <button class="filter-btn" data-filter="macos-app">{{ i18n "servei_macos" | default "MacOSX Apps" }}</button>
-</nav>
-
-<div class="projects-grid" id="projects-grid">
-  {{/* Destacats primer, per weight; la resta per date desc (empats per weight). sort és estable */}}
-  {{ $all := sort .Pages.ByWeight "Date" "desc" }}
-  {{ range sort (where $all "Params.featured" true) "Weight" "asc" }}
-  {{ partial "project-card.html" . }}
-  {{ end }}
-  {{ range where $all "Params.featured" "!=" true }}
-  {{ partial "project-card.html" . }}
-  {{ end }}
-</div>
-
-{{ with .Params.cta_url }}
-<div class="projects-cta">
-  <a href="{{ strings.TrimPrefix "/" . | relLangURL }}">→ {{ $.Params.cta_label | default "Parlem" }}</a>
-</div>
-{{ end }}
-
-<div class="content">{{ partial "content.html" . }}</div>
-
-<script src="{{ "js/projectes-filter.js" | relURL }}" defer></script>
-
+{{ define "main" }}{{ $p := (index hugo.Data.pagines .Lang).projectes }}{{ $t := index hugo.Data.nova .Lang }}{{ $f := hugo.Data.llistes.families }}
+<section class="nc-w nc-cap"><p class="nc-h2">{{ .Title }}</p><h1>{{ partial "nc/t.html" $p.h }}</h1></section>
+<section class="nc-w nc-llista" data-un="{{ $p.un }}" data-molts="{{ $p.molts }}" data-cap="{{ $p.cap }}">
+<div class="nc-filtres" role="group" aria-label="{{ .Title }}"><button type="button" class="nc-chip" data-f="" aria-pressed="true">{{ $p.tots }}</button>{{ range $t.portes }}<button type="button" class="nc-chip" data-f="{{ .k }}" aria-pressed="false">{{ .t }}</button>{{ end }}</div>
+<label class="nc-cercador">{{ $p.cerca }}<input type="search" id="nc-cerca" autocomplete="off"></label><p class="nc-compte" role="status"></p>
+<div class="nc-cards">
+{{ $all := sort .Pages.ByWeight "Date" "desc" }}
+{{ $passats := slice }}{{ $vius := slice }}{{ range $all }}{{ if eq (path.Base (path.Dir .File.Path)) "family-art-tattoo" }}{{ $passats = $passats | append . }}{{ else }}{{ $vius = $vius | append . }}{{ end }}{{ end }}
+{{ range $vius | append $passats }}{{ $slug := path.Base (path.Dir .File.Path) }}{{ $fam := "" }}{{ range $k, $l := $f }}{{ if in $l $slug }}{{ $fam = $k }}{{ end }}{{ end }}
+<div class="nc-item" data-f="{{ $fam }}" data-t="{{ lower (printf "%s %s %s" .Title (index hugo.Data.noms $slug) .Description) }}">{{ partial "nc/targeta.html" . }}</div>{{ end }}
+</div></section>
+<section class="nc-w"><details class="nc-detall"><summary>{{ .Title }}</summary><div class="content">{{ partial "content.html" . }}</div></details></section>
+{{ partial "nc/crida.html" (dict "page" . "text" $p.crida) }}
 {{ end }}

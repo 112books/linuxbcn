@@ -40,3 +40,17 @@
     scrollTo({top:seg,behavior:quiet.matches?'auto':'smooth'});
   });
 })();
+// Projectes: filtre per família i cercador.
+(function(){
+  var box=document.querySelector('.nc-llista');if(!box)return;
+  var items=[].slice.call(box.querySelectorAll('.nc-item')),chips=[].slice.call(box.querySelectorAll('.nc-chip')),cerca=box.querySelector('#nc-cerca'),compte=box.querySelector('.nc-compte');
+  var fam=new URLSearchParams(location.search).get('f')||'';
+  function filtra(){
+    var q=cerca.value.trim().toLowerCase(),n=0;
+    items.forEach(function(i){var ok=(!fam||i.dataset.f===fam)&&(!q||i.dataset.t.indexOf(q)>-1);i.hidden=!ok;if(ok)n++});
+    chips.forEach(function(c){c.setAttribute('aria-pressed',String(c.dataset.f===fam))});
+    compte.textContent=n?n+' '+(n===1?box.dataset.un:box.dataset.molts):box.dataset.cap;
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){fam=c.dataset.f;filtra()})});
+  cerca.addEventListener('input',filtra);filtra();
+})();

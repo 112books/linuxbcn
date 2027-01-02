@@ -5,9 +5,10 @@ subtitle: "Acompanyament, no intervenció"
 description: "Metodologia LinuxBCN: escolta, diagnosi i construcció a mida. Bossa d'hores, programari lliure i independència tecnològica per a projectes a Barcelona."
 lastmod: "2026-06-24"
 draft: false
+layout: "comtreballem"
 ---
 
-{{< proces >}}
+
 
 Cada projecte comença des de zero perquè cada situació és diferent.
 La tecnologia ve al final de la conversa, no al principi.
@@ -20,7 +21,7 @@ Tenim una base sòlida construïda i depurada al llarg dels anys. La personalitz
 
 Ens encarreguem de tot el que envolta un projecte digital:
 
-{{< base-tecnica >}}
+
 
 Quan el projecte ho demana, aquesta base es converteix en [programari a mida](/serveis/web-a-mida/): més codi, les mateixes regles d'accessibilitat, seguretat i control de les dades.
 

@@ -5,9 +5,10 @@ subtitle: "Accompaniment, not intervention"
 description: "LinuxBCN methodology: listening, diagnosis and custom-built systems. Hours packages, free software and technological independence. Barcelona."
 lastmod: "2026-06-24"
 draft: false
+layout: "comtreballem"
 ---
 
-{{< proces-en >}}
+
 
 Every project starts from scratch because every situation is different.
 Technology comes at the end of this conversation, not at the beginning.
@@ -18,7 +19,7 @@ Technology comes at the end of this conversation, not at the beginning.
 
 We handle everything surrounding a digital project:
 
-{{< base-tecnica-en >}}
+
 
 When the project asks for it, that foundation becomes [custom software](/serveis/web-a-mida/): more code, the same rules on accessibility, security and data control.
 

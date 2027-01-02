@@ -1,20 +1,8 @@
-{{ define "main" }}
-
-<article>
-  <header class="page-header">
-    <h1>{{ .Title }}</h1>
-    {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
-  </header>
-{{ $b := index hugo.Data.blocs .Lang }}
-<div class="nc-blocs">
-  <p class="nc-historia">{{ partial "nc/t.html" $b.h }}</p>
-  {{ range $b.p }}<section class="nc-bloc" id="{{ index . 0 }}">{{ index hugo.Data.icones.serveis (int (index . 1)) | safeHTML }}<h2>{{ index . 2 }}</h2><p>{{ partial "nc/t.html" (index . 3) }}</p><ul class="nc-punts">{{ range index . 4 }}<li>{{ partial "nc/t.html" . }}</li>{{ end }}</ul></section>{{ end }}
-</div>
-
-
-  <div class="content">
-    {{ partial "content.html" . }}
-  </div>
-</article>
-
+{{ define "main" }}{{ $p := (index hugo.Data.pagines .Lang).serveis }}{{ $b := index hugo.Data.blocs .Lang }}
+<section class="nc-w nc-cap"><p class="nc-h2">{{ .Title }}</p><h1>{{ partial "nc/t.html" $p.h }}</h1><p class="nc-lead">{{ partial "nc/t.html" $p.lead }}</p>
+<nav class="nc-index" aria-label="{{ .Title }}">{{ range $b.p }}<a href="#{{ index . 0 }}">{{ index . 2 }}</a>{{ end }}</nav></section>
+{{ range $b.p }}<section class="nc-w nc-servei" id="{{ index . 0 }}"><div class="nc-apareix"><div class="nc-servei-titol">{{ index hugo.Data.icones.serveis (int (index . 1)) | safeHTML }}<h2>{{ index . 2 }}</h2></div><p class="nc-historia">{{ partial "nc/t.html" (index . 3) }}</p><ul class="nc-punts">{{ range index . 4 }}<li>{{ partial "nc/t.html" . }}</li>{{ end }}</ul></div></section>{{ end }}
+<section class="nc-w"><h2 class="nc-h2">{{ $p.paga }}</h2><p class="nc-historia">{{ partial "nc/t.html" $p.pagat }}</p><p class="nc-mes"><a href="{{ "serveis/analitza/" | relLangURL }}">{{ $p.tast }}</a></p></section>
+<section class="nc-w"><details class="nc-detall"><summary>{{ $p.mes }}</summary><div class="content">{{ partial "content.html" . }}</div></details></section>
+{{ partial "nc/crida.html" (dict "page" . "text" $p.crida) }}
 {{ end }}

@@ -1,0 +1,96 @@
+{
+ "serveis": {
+  "h": "The work you don’t see, which holds everything up",
+  "lead": "It is not the flashiest part, but it is what keeps everything working tomorrow.",
+  "paga": "How you pay",
+  "pagat": "By the hour: you pay for the work done, itemised. Response times are agreed in writing. We do not sell round-the-clock support we cannot deliver.",
+  "tast": "Try the free check of your website",
+  "mes": "Every service, one by one",
+  "crida": "Is anyone watching whether your certificate expires or whether there is a backup? If you don’t know, write to us."
+ },
+ "projectes": {
+  "h": "Our own tools and work for others",
+  "tots": "All",
+  "cerca": "Search",
+  "un": "project",
+  "molts": "projects",
+  "cap": "No project matches this search.",
+  "crida": "Does any of this look like what you need?"
+ },
+ "com": {
+  "h": "Technology comes at the end of the conversation, not the beginning",
+  "cami": "The path",
+  "passos": [
+   [
+    "You tell us in writing",
+    "What you do, what you have now, what bothers you and whether there are deadlines."
+   ],
+   [
+    "A person replies",
+    "Whether we can help and how. And if we are not the right team, where to look."
+   ],
+   [
+    "A quote by the hour",
+    "Agreed after understanding what is needed. You pay for work done, itemised."
+   ],
+   [
+    "We build and show you",
+    "With training and written notes so you do not depend on us."
+   ],
+   [
+    "We maintain it, if you wish",
+    "Backups off the server, monitoring and updates."
+   ]
+  ],
+  "base": "The basis of every project",
+  "resta": "Audit, GDPR and the other services",
+  "detall": "How we work, in detail",
+  "crida": "Let’s start by listening to you.",
+  "icones": [
+   [
+    "Domain",
+    "We choose and manage it: redirects, certificate and reputation."
+   ],
+   [
+    "Hosting",
+    "The server each project needs, for performance, location and values."
+   ],
+   [
+    "Professional email",
+    "On your own domain, without servers that read your messages."
+   ],
+   [
+    "Networks and platforms",
+    "We integrate them if needed and tell you which make sense and which do not."
+   ],
+   [
+    "Backups",
+    "Automatic and monitored, so a problem is not a loss."
+   ],
+   [
+    "Basic security",
+    "HTTPS by default, security headers and protection against common attacks."
+   ]
+  ]
+ },
+ "qui": {
+  "h": "A team that has spent years opening things to understand how they work",
+  "guia": "What guides us",
+  "guies": [
+   [
+    "Free software",
+    "Systems you can understand, maintain and take with you."
+   ],
+   [
+    "Data close by",
+    "European providers, preferably Catalan."
+   ],
+   [
+    "Culture and community",
+    "Cultural centres, musicians, organisations and collectives."
+   ]
+  ],
+  "tray": "Track record",
+  "crida": "Can you see yourselves here? Let’s talk in writing."
+ }
+}

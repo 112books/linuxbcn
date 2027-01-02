@@ -1,0 +1,96 @@
+{
+ "serveis": {
+  "h": "La feina que no es veu i que ho aguanta tot",
+  "lead": "No és la part més lluïda, però és la que fa que demà tot continuï funcionant.",
+  "paga": "Com es paga",
+  "pagat": "Per hores: pagueu la feina feta, amb el detall. Els temps de resposta els acordem per escrit. No venem una atenció de 24 hores que no podem complir.",
+  "tast": "Feu el tast gratuït del vostre web",
+  "mes": "Tots els serveis, un per un",
+  "crida": "Algú vigila si us caduca el certificat o si hi ha còpia? Si no ho sabeu, escriviu-nos."
+ },
+ "projectes": {
+  "h": "Eines pròpies i feines per a altres",
+  "tots": "Tots",
+  "cerca": "Cerqueu",
+  "un": "projecte",
+  "molts": "projectes",
+  "cap": "Cap projecte amb aquesta cerca.",
+  "crida": "Us sembla que alguna cosa s’assembla al que necessiteu?"
+ },
+ "com": {
+  "h": "La tecnologia ve al final de la conversa, no al principi",
+  "cami": "El camí",
+  "passos": [
+   [
+    "Ens ho expliqueu per escrit",
+    "Què feu, què teniu ara, què us molesta i si hi ha terminis."
+   ],
+   [
+    "Us responem una persona",
+    "Si us podem ajudar i com. I si no som l’equip adequat, cap a on mirar."
+   ],
+   [
+    "Pressupost per hores",
+    "Es tanca després d’entendre què cal. Pagueu la feina feta, amb el detall."
+   ],
+   [
+    "Construïm i us ho ensenyem",
+    "Amb formació i notes escrites perquè no depengueu de nosaltres."
+   ],
+   [
+    "Ho mantenim, si voleu",
+    "Còpies fora del servidor, vigilància i actualitzacions."
+   ]
+  ],
+  "base": "La base de cada projecte",
+  "resta": "Auditoria, RGPD i la resta de serveis",
+  "detall": "Com treballem, amb detall",
+  "crida": "Comencem per escoltar-vos.",
+  "icones": [
+   [
+    "Domini",
+    "El triem i el gestionem: redireccions, certificat i reputació."
+   ],
+   [
+    "Allotjament",
+    "El servidor que li convé a cada projecte, per rendiment, ubicació i valors."
+   ],
+   [
+    "Correu professional",
+    "Amb el vostre domini, sense passar per servidors que llegeixin els missatges."
+   ],
+   [
+    "Xarxes i plataformes",
+    "Les integrem si cal i us diem quines té sentit fer servir i quines no."
+   ],
+   [
+    "Còpies de seguretat",
+    "Automàtiques i vigilades, perquè un problema no sigui una pèrdua."
+   ],
+   [
+    "Seguretat bàsica",
+    "HTTPS per defecte, capçaleres de seguretat i protecció davant els atacs habituals."
+   ]
+  ]
+ },
+ "qui": {
+  "h": "Un equip que fa anys que obre coses per entendre com funcionen",
+  "guia": "El que ens guia",
+  "guies": [
+   [
+    "Programari lliure",
+    "Sistemes que podeu entendre, mantenir i endur-vos."
+   ],
+   [
+    "Dades a prop",
+    "Proveïdors europeus, preferentment catalans."
+   ],
+   [
+    "Cultura i comunitat",
+    "Ateneus, músics, entitats i col·lectius."
+   ]
+  ],
+  "tray": "Trajectòria",
+  "crida": "Us hi veieu? Parlem-ne per escrit."
+ }
+}

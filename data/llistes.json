@@ -40,5 +40,48 @@
    "taro-photo-app",
    "votacio-public"
   ]
- ]
+ ],
+ "families": {
+  "soft": [
+   "konsento",
+   "cuida",
+   "far",
+   "taro-photo-app",
+   "votacio-public",
+   "gestor-hores",
+   "app-estenop",
+   "app-positivador",
+   "forcats",
+   "rellotge-laboratori",
+   "setmefree",
+   "favaritx",
+   "goatcounter-dashboard",
+   "ressona-mapa",
+   "9-barris-acull",
+   "malditasmaquinas"
+  ],
+  "wp": [
+   "envelat",
+   "linuxbcn-analytics-for-goatcounter",
+   "112books-theme",
+   "112books",
+   "banderoles-carrer"
+  ],
+  "web": [
+   "guies-barcelona",
+   "barcelona-big-blues-band",
+   "ivan-kovacevic",
+   "blog-pocallum",
+   "bratia",
+   "machiroku",
+   "pocallum",
+   "pocallum-estatic",
+   "terra-i-foc",
+   "llumatics",
+   "linuxbcn",
+   "40anysblues",
+   "hugo-theme-pocallum",
+   "migracio-blogger-9barrisimatge"
+  ]
+ }
 }

@@ -4,7 +4,7 @@
   {{ partial "head.html" . }}
 </head>
 
-<body class="{{ if or .IsHome (in (slice "porta" "programari" "pensem") .Layout) }}nc-ample{{ end }}{{ if .IsHome }} nc-parades{{ end }}">
+<body class="{{ if or .IsHome (in (slice "porta" "programari" "pensem" "comtreballem" "quisom") .Layout) (and (ne .Kind "page") (in (slice "projectes" "serveis") .Section)) }}nc-ample{{ end }}{{ if .IsHome }} nc-parades{{ end }}">
   <div id="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">{{ i18n "skip_to_content" }}</a>
   {{ partial "header.html" . }}

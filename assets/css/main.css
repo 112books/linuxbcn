@@ -3334,3 +3334,33 @@ footer.nc-peu { display: grid; grid-template-columns: 1fr auto; grid-template-ar
 .nc-bloc > p { margin-top: 14px; }
 /* La firma d'autor manté els seus colors sobre negre a les pàgines noves */
 .nc-ample main .firma-autor__text p:not([class]) { color: #e8e8e8; }
+
+/* ── Serveis, Projectes, Com treballem i Qui som al disseny nou ── */
+.nc-index { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+.nc-index a, .nc-chip { font: 13px var(--mono); border: 1px solid var(--nc-line); background: none; color: var(--ink); padding: 10px 16px; cursor: pointer; }
+.nc-chip[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--nc-bg); }
+.nc-servei { scroll-margin-top: 20px; }
+.nc-servei > div { border-top: 1px solid var(--nc-line); padding-top: 24px; max-width: 52rem; }
+.nc-servei-titol { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.nc-servei-titol svg { flex: none; color: var(--ink); }
+main .nc-servei-titol h2 { margin: 0; border: 0; padding: 0; font: 500 18px/1.4 var(--mono); }
+.nc-servei .nc-historia { margin: 0; }
+.nc-filtres { display: flex; flex-wrap: wrap; gap: 10px; }
+.nc-cercador { display: block; max-width: 22rem; margin-top: 24px; font: 13px var(--mono); }
+.nc-cercador input { display: block; width: 100%; margin-top: 6px; padding: 12px; border: 1px solid var(--field-border); background: var(--nc-card); color: var(--ink); font: 16px var(--sans); }
+.nc-compte { font: 12px var(--mono); color: var(--nc-dim); }
+.nc-item { display: flex; } .nc-item > .nc-card { width: 100%; } .nc-item[hidden] { display: none; }
+.nc-cami { list-style: none; counter-reset: p; margin: 0; padding: 0; max-width: 40rem; }
+.nc-cami li { counter-increment: p; position: relative; margin: 0 0 0 14px; padding: 0 0 30px 42px; border-left: 1px solid var(--nc-line); }
+.nc-cami li::before { content: counter(p); position: absolute; left: -15px; top: 0; width: 29px; height: 29px; display: grid; place-items: center; background: var(--nc-bg); border: 1px solid var(--ink); font: 12px var(--mono); }
+.nc-cami li:last-child { border-color: transparent; }
+.nc-cami b { font: 500 17px var(--mono); } .nc-cami p { margin: 6px 0 0; }
+.nc-ample main .nc-cami p { color: var(--nc-dim); }
+.nc-relat { max-width: 780px; margin-top: 40px; }
+/* La resta de pàgines: mateixos títols i text */
+body { font-weight: 400; }
+.page-header h1, .project-hero h1, article > header h1 { font-family: var(--sans); font-weight: 400; font-size: clamp(30px, 4.4vw, 50px); line-height: 1.24; letter-spacing: -.012em; text-wrap: balance; }
+.content h2, .project-content h2 { font-family: var(--sans); font-weight: 400; letter-spacing: -.01em; border-bottom-color: var(--nc-line); }
+.content h3, .project-content h3 { font-family: var(--mono); font-weight: 500; font-size: 1rem; }
+.page-header .subtitle { font-family: var(--sans); font-weight: 400; color: var(--nc-dim); }
+main .nc-relat a { text-decoration: underline; text-decoration-color: var(--accent); }
