@@ -54,3 +54,11 @@
   chips.forEach(function(c){c.addEventListener('click',function(){fam=c.dataset.f;filtra()})});
   cerca.addEventListener('input',filtra);filtra();
 })();
+// Títols i titolets: les paraules curtes van enganxades a la següent, a qualsevol pàgina.
+(function(){
+  var CURTA=/(^|[\s\u00a0(«“])(a|i|o|de|del|al|la|el|els|les|en|un|una|que|amb|per|si|us|no|és|ser|se|ho|hi|ens|to|of|the|and|an|in|on|is|it|we|you) /gi;
+  [].forEach.call(document.querySelectorAll('h1,h2,h3,h4,summary,blockquote,.nc-llegenda,.nc-historia,.subtitle'),function(t){
+    var w=document.createTreeWalker(t,NodeFilter.SHOW_TEXT),n;
+    while((n=w.nextNode())){var s=n.nodeValue.replace(CURTA,'$1$2\u00a0').replace(CURTA,'$1$2\u00a0');if(s!==n.nodeValue)n.nodeValue=s}
+  });
+})();
