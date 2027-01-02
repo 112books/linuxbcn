@@ -3326,3 +3326,9 @@ footer.nc-peu { display: grid; grid-template-columns: 1fr auto; grid-template-ar
 .nc-ample main .nc-sub, .nc-ample main .nc-intro, .nc-ample main .nc-des, .nc-ample main .nc-tres p, .nc-ample main .nc-serveis p, .nc-ample main .nc-xarxa p { color: var(--nc-dim); }
 .project-content, .nc-detall { overflow-wrap: anywhere; }
 .project-hero h1, .page-header h1 { overflow-wrap: anywhere; }
+/* Serveis: la icona, a la mateixa línia que el títol */
+.nc-bloc { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; align-items: center; }
+.nc-bloc > * { grid-column: 1 / -1; }
+.nc-bloc > svg { grid-column: 1; grid-row: 1; }
+.nc-bloc > h2 { grid-column: 2; grid-row: 1; margin: 0; border: 0; padding: 0; }
+.nc-bloc > p { margin-top: 14px; }
