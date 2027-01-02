@@ -8,7 +8,7 @@ lastmod: "2027-01-02"
 draft: false
 ---
 
-## Per a qui treballem a Barcelona i Catalunya {#per-a-qui-treballem}
+## Per a qui treballem {#per-a-qui-treballem}
 
 {{< perfils >}}
 
