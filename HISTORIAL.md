@@ -2593,4 +2593,4 @@ Portada, capçalera, peu, fitxes unificades (`data/fitxes/`), pàgines `/webs/`,
 
 **Tornar enrere:** codi a l'etiqueta `abans-redisseny-2027-01-02`; còpia del servidor a `~/Backups/linuxbcn/2027-01-02_1010/www/` (pujar-la amb rsync sense `--delete`).
 
-**Pendent:** unificar el to en «vosaltres» als textos antics.
+To en «vosaltres» publicat el mateix dia.
